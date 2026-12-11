@@ -1,0 +1,11 @@
+# Anlagenprofil – Grundlage für "brauen anpassen".
+# BITTE MIT DEINEN WERTEN ERSETZEN (die Zahlen hier sind Platzhalter).
+name: Hausanlage
+ausschlag_l: 20               # Würze nach dem Kochen (kalt), Zielmenge
+sha: 65                       # Sudhausausbeute in % (Extrakt in Ausschlagwürze / Schüttung)
+verdampfung_l_h: 3.0          # Verdampfung beim Kochen
+treberverlust_l_pro_kg: 0.9   # Wasser, das im Treber bleibt
+totvolumen_l: 1.0             # Totvolumen Läuterbottich/Kessel
+hauptguss_l_pro_kg: 3.5       # Verhältnis Hauptguss zu Schüttung
+gaerverlust_l: 1.5            # Hefe/Trub im Gärbehälter
+hefe_liter_pro_packung: 23    # 1 Packung Trockenhefe (11,5 g) bzw. Flüssighefe je … L

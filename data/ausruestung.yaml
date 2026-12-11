@@ -1,0 +1,19 @@
+# Inventar der Brauausrüstung
+# kategorie: kochen, maischen, laeutern, gaerung, abfuellung, messen, reinigung, sonstiges
+- name: Einkocher / Braukessel
+  kategorie: kochen
+  volumen_l: null
+  anzahl: 1
+  notiz: Bitte ergänzen
+- name: Gäreimer
+  kategorie: gaerung
+  volumen_l: null
+  anzahl: 1
+  notiz: Bitte ergänzen
+- name: Refraktometer
+  kategorie: messen
+  anzahl: 1
+- name: Bügelflaschen
+  kategorie: abfuellung
+  volumen_l: 0.33
+  anzahl: null

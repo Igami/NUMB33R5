@@ -1,0 +1,16 @@
+# Hefe im Lager – eine Zeile je Sorte und MHD (zwei Packungen mit verschiedenem MHD = zwei Zeilen).
+# Spalten mit Tabulator trennen. Leere Zellen sind erlaubt.
+# packungen: Anzahl · netto: Inhalt je Packung, z. B. 11,5 g oder 125 ml
+# mhd: 2027-03-31, 2027-03, 03/2027 oder 31.03.2027 (nur Monat → Monatsende)
+# gekauft: Datum · preis: € je Packung · Sortendaten (Hersteller, Beschreibung …) stehen in data/katalog/hefe.tsv
+name	packungen	netto	mhd	charge	gekauft	preis	notiz
+US-05	1		09/2027				
+US-05	1		03/2028				
+Bavarian Wheat 11	1		10/2027				
+M42	2		11/2026				
+BRY-97	1		01/2027				
+W-34/70	1		03/2025				
+M76	1		12/2022				
+K-97	1		01/2028				
+Nottingham	1		07/2026				
+OGA9	1		11/2027				

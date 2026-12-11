@@ -1,0 +1,34 @@
+# Malzkatalog: Farbe (EBC), Kategorie (für Ersatzvorschläge) und Bezeichnung auf der Banderole (zutat).
+# Kategorien: basis, hell-spezial, caramel, roest, weizen, roggen, dinkel, sauer, rauch, rohfrucht
+- {name: Pilsner Malz, aliase: [Pilsener Malz, Pils Malz, Pilsner], kategorie: basis, ebc: 3.5, zutat: Gerstenmalz}
+- {name: Pale Ale Malz, aliase: [Pale Ale, Maris Otter], kategorie: basis, ebc: 6, zutat: Gerstenmalz}
+- {name: Wiener Malz, aliase: [Wiener], kategorie: hell-spezial, ebc: 8, zutat: Gerstenmalz}
+- {name: Münchner Malz I, aliase: [Münchner Malz, Münchner hell, Münchner I], kategorie: hell-spezial, ebc: 15, zutat: Gerstenmalz}
+- {name: Münchner Malz II, aliase: [Münchner dunkel, Münchner II], kategorie: hell-spezial, ebc: 25, zutat: Gerstenmalz}
+- {name: Melanoidinmalz, aliase: [Melanoidin], kategorie: hell-spezial, ebc: 70, zutat: Gerstenmalz}
+- {name: Biscuit Malz, aliase: [Biscuit], kategorie: hell-spezial, ebc: 50, zutat: Gerstenmalz}
+- {name: Carapils, aliase: [Carafoam, Cara Pils], kategorie: caramel, ebc: 4, zutat: Caramelmalz}
+- {name: Carahell, aliase: [Cara hell], kategorie: caramel, ebc: 25, zutat: Caramelmalz}
+- {name: Caramünch I, aliase: [Caramunich I, Caramünch], kategorie: caramel, ebc: 90, zutat: Caramelmalz}
+- {name: Caramünch II, aliase: [Caramunich II], kategorie: caramel, ebc: 120, zutat: Caramelmalz}
+- {name: Caramünch III, aliase: [Caramunich III], kategorie: caramel, ebc: 150, zutat: Caramelmalz}
+- {name: Carared, aliase: [Cara Red], kategorie: caramel, ebc: 50, zutat: Caramelmalz}
+- {name: Caraamber, aliase: [Cara Amber], kategorie: caramel, ebc: 70, zutat: Caramelmalz}
+- {name: Caraaroma, aliase: [Cara Aroma], kategorie: caramel, ebc: 400, zutat: Caramelmalz}
+- {name: Crystal Malz, aliase: [Crystal], kategorie: caramel, ebc: 150, zutat: Caramelmalz}
+- {name: Carafa Spezial I, aliase: [Carafa Special I], kategorie: roest, ebc: 900, zutat: Gerstenröstmalz}
+- {name: Carafa Spezial II, aliase: [Carafa Special II], kategorie: roest, ebc: 1100, zutat: Gerstenröstmalz}
+- {name: Carafa Spezial III, aliase: [Carafa Special III], kategorie: roest, ebc: 1400, zutat: Gerstenröstmalz}
+- {name: Chocolate Malz, aliase: [Chocolate, Schokoladenmalz], kategorie: roest, ebc: 900, zutat: Gerstenröstmalz}
+- {name: Röstgerste, aliase: [Roasted Barley], kategorie: roest, ebc: 1200, zutat: Röstgerste}
+- {name: Weizenmalz hell, aliase: [Weizen Malz, Weizenmalz, Weizen hell], kategorie: weizen, ebc: 4, zutat: Weizenmalz}
+- {name: Weizenmalz dunkel, aliase: [Weizen dunkel], kategorie: weizen, ebc: 15, zutat: Weizenmalz}
+- {name: Caraweizen, aliase: [Cara Weizen], kategorie: caramel, ebc: 110, zutat: Weizenmalz}
+- {name: Roggenmalz, aliase: [Roggen], kategorie: roggen, ebc: 7, zutat: Roggenmalz}
+- {name: Dinkelmalz, aliase: [Dinkel], kategorie: dinkel, ebc: 4, zutat: Dinkelmalz}
+- {name: Sauermalz, aliase: [Sauer, Acidulated], kategorie: sauer, ebc: 4, zutat: Sauermalz}
+- {name: Rauchmalz, aliase: [Buchenrauchmalz], kategorie: rauch, ebc: 6, zutat: Rauchmalz}
+- {name: Haferflocken, aliase: [Hafer], kategorie: rohfrucht, ebc: 2, zutat: Haferflocken}
+- {name: Maisflocken, aliase: [Mais], kategorie: rohfrucht, ebc: 2, zutat: Maisflocken}
+- {name: Reisflocken, aliase: [Reis], kategorie: rohfrucht, ebc: 2, zutat: Reisflocken}
+- {name: 6-Korn Mischung, aliase: [DM 6-Korn Mischung, 6-Korn], kategorie: rohfrucht, ebc: 3, zutat: Getreideflocken}

@@ -1,0 +1,23 @@
+# Hefekatalog: Sortendaten, unabhängig vom Lager. Spalten mit Tabulator trennen.
+# name: Kurzname für den Abgleich · aliase: weitere Namen, mit Komma getrennt
+# gruppe: eigene Einteilung für Ersatzvorschläge · temp: Standard-Gärtemperatur °C fürs Brauprotokoll
+# Übrige Spalten wie bei braureka.de (Hefe-Liste) – übernehmen mit: python -m brauen hefe-import -
+name	aliase	gruppe	temp	typ	form	labor	produktnummer	voller_name	herkunft	temp_bereich	evg	ausflockung	geeignet_fuer	ersatzsorten	link	braureka_id	beschreibung_de	beschreibung_en
+US-05	Safale US-05	ale-neutral	18	Obergärig	trocken	Fermentis												
+BRY-97	Lallemand BRY-97	ale-neutral	19	Obergärig	trocken	Lallemand												
+Nottingham	LalBrew Nottingham Ale	ale-neutral	18	Obergärig	trocken	Lallemand	Nottingham	LalBrew Nottingham Ale	England	10–22°C	75–85	hoch	Amerikanisches Brown Ale, Amerikanisches helles Ale, Amerikanisches IPA, Amerikanisches Porter, Amerikanisches Porter und Stout, Amerikanisches Standard-Bier, Amerikanisches Weizenbier, Baltic Porter, Belgisches Ale, Britisches Bitter, Britisches dunkles Ale, British Brown Ale, British Strong Ale, Englischer Barleywine, Englisches Porter, English IPA, Fruchtbiere, Gewürz-, Kräuter- oder Gemüsebier, Gewürzbier, Helles Commonwealth Bier, Imperial Stout, Irish Extra Stout, Irish Stout, Schottisches Ale, Specialty IPA - Black IPA, Spezialbier, Starkes Amerikanisches Ale	Brauwerkstatt Nottingham Ale, White Labs WLP039 Nottingham Ale	https://www.lallemandbrewing.com/docs/products/tds/TDS_LALBREW_PREM_NOTTINGHAM_ENGLISH_DIGITAL.pdf	65	Wenn Sie nach einer erstaunlich vielseitigen obergärigen Hefe suchen, haben Sie sie in der Nottingham Trockenhefe gefunden. Nottingham bietet großartige Leistungen bei jdem Sud und ermöglicht es dem Brauer, eine große Auswahl von Biertypen mit einem einzigen Hefetyp abzudecken. Der Nottingham Stamm wurde wegen seiner guten Ausflockung und des relativ hohen Vergärungsgrades selektiert. Er erzeugt nur geringe Konzentrationen von Frucht- und Esteraromen und wurde als für eine Ale-Hefe neutral beschrieben, was die Entwicklung des vollen natürlichen Malz- und Hopfengeschmacks ermöglicht.	
+M42	Mangrove Jack's M42	ale-neutral	19	Obergärig	trocken	Mangrove Jack's												
+K-97	Safale K-97	koelsch-alt	18	Obergärig	trocken	Fermentis												
+OGA9		koelsch-alt	16	Obergärig	flüssig													
+Wyeast 1007	WY1007, German Ale	koelsch-alt	17	Obergärig	flüssig	Wyeast												
+Wyeast 1318	WY1318, London Ale III	ale-fruchtig	19	Obergärig	flüssig	Wyeast												
+Conan	Vermont Ale	ale-fruchtig	19	Obergärig	flüssig													
+S-04	Safale S-04	ale-fruchtig	18	Obergärig	trocken	Fermentis												
+BE-134	Safale BE-134	saison-diastaticus	22	Obergärig	trocken	Fermentis												
+WLP300	Hefeweizen Ale	weizen	20	Weizen	flüssig	White Labs												
+WB-06	Safbrew WB-06	weizen	20	Weizen	trocken	Fermentis												
+S-189	Saflager S-189	lager	11	Untergärig	trocken	Fermentis												
+W-34/70	Saflager W-34/70, 34/70	lager	12	Untergärig	trocken	Fermentis												
+WLP940	Mexican Lager	lager	11	Untergärig	flüssig	White Labs												
+Bavarian Wheat 11	Gozdawa Bavarian Wheat11, Gozdawa Bavarian Wheat 11	weizen	20	Weizen	trocken	Gozdawa												
+M76	Mangrove Jack's M76, Bavarian Lager	lager	12	Untergärig	trocken	Mangrove Jack's												

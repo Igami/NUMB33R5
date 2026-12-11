@@ -1,0 +1,13 @@
+# Angaben für Banderolen (übernommen aus "neue Banderole.ods")
+name: "#ℕUMB33R5"
+slogan: Hausbrauerei seit 2017
+absender: [M. Prange, Ottilienstr. 4, D-33332 GT]
+website: numbeers.de
+hinweis:
+  - Kritik und Spenden erwünscht
+  - "PayPal: prost@numbeers.de"
+pfand: 0.15            # € pro Flasche
+preis_pro_ml: 0.01105  # UVP = Preis × Füllmenge (330 ml → 3,65 €)
+mhd_wochen: 42         # mindestens haltbar bis = Abfülldatum + 42 Wochen
+flasche_ml: 330        # Standard-Flaschengröße
+malz_bio: true         # alle Malze aus ökologischem Anbau (Stern auf der Banderole)

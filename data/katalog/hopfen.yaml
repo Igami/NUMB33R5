@@ -1,0 +1,39 @@
+# Hopfenkatalog: typisches Alpha (%) und Aromagruppe (für Ersatzvorschläge).
+# Gruppen: bitter, deutsch-klassisch, deutsch-neu, us-zitrus, us-tropisch, nz-aus, uk-erdig
+- {name: Magnum, alpha: 13, gruppe: bitter}
+- {name: Herkules, aliase: [Herkules DE], alpha: 16, gruppe: bitter}
+- {name: Polaris, alpha: 20, gruppe: bitter}
+- {name: Nugget, alpha: 13, gruppe: bitter}
+- {name: Taurus, alpha: 15, gruppe: bitter}
+- {name: Perle, alpha: 7, gruppe: deutsch-klassisch}
+- {name: Hallertauer Mittelfrüh, aliase: [Mittelfrüh, Hallertau Mittelfrüh], alpha: 4, gruppe: deutsch-klassisch}
+- {name: Hallertauer Tradition, aliase: [Tradition], alpha: 6, gruppe: deutsch-klassisch}
+- {name: Spalter Select, alpha: 5, gruppe: deutsch-klassisch}
+- {name: Spalter, alpha: 4, gruppe: deutsch-klassisch}
+- {name: Tettnanger, alpha: 4.5, gruppe: deutsch-klassisch}
+- {name: Saphir, alpha: 3.5, gruppe: deutsch-klassisch}
+- {name: Saazer, aliase: [Saaz], alpha: 3.5, gruppe: deutsch-klassisch}
+- {name: Hersbrucker, alpha: 3, gruppe: deutsch-klassisch}
+- {name: Hallertau Blanc, aliase: [Halltertau Blanc, Hallertauer Blanc], alpha: 9, gruppe: deutsch-neu}
+- {name: Mandarina Bavaria, alpha: 8.5, gruppe: deutsch-neu}
+- {name: Huell Melon, alpha: 7, gruppe: deutsch-neu}
+- {name: Solero, alpha: 9.5, gruppe: deutsch-neu}
+- {name: Lilly, alpha: 4.5, gruppe: deutsch-neu}
+- {name: Cascade, aliase: [Cascade DE, Cascade US], alpha: 7, gruppe: us-zitrus}
+- {name: Centennial, alpha: 10, gruppe: us-zitrus}
+- {name: Chinook, alpha: 12.5, gruppe: us-zitrus}
+- {name: Amarillo, alpha: 9, gruppe: us-zitrus}
+- {name: Ahtanum, aliase: [Athanum], alpha: 5.5, gruppe: us-zitrus}
+- {name: Simcoe, alpha: 13, gruppe: us-tropisch}
+- {name: Mosaic, alpha: 12, gruppe: us-tropisch}
+- {name: Citra, alpha: 13, gruppe: us-tropisch}
+- {name: Strata, alpha: 13, gruppe: us-tropisch}
+- {name: Sorachi Ace, aliase: [Soraci Ace], alpha: 12, gruppe: us-tropisch}
+- {name: Galaxy, alpha: 14.5, gruppe: nz-aus}
+- {name: Vic Secret, alpha: 16, gruppe: nz-aus}
+- {name: Nelson Sauvin, alpha: 12, gruppe: nz-aus}
+- {name: Motueka, alpha: 7, gruppe: nz-aus}
+- {name: Nectaron, alpha: 11, gruppe: nz-aus}
+- {name: Riwaka, alpha: 5.5, gruppe: nz-aus}
+- {name: East Kent Goldings, aliase: [EKG, Goldings], alpha: 5, gruppe: uk-erdig}
+- {name: Fuggles, aliase: [Fuggle], alpha: 4.5, gruppe: uk-erdig}

@@ -1,0 +1,13 @@
+# Feste Ersatzregeln, haben Vorrang vor den automatischen Vorschlägen aus den Katalogen.
+# Format: Originalname: [Ersatz 1, Ersatz 2, ...]  (in dieser Reihenfolge geprüft)
+hopfen:
+  Herkules: [Magnum, Polaris, Nugget]
+  Perle: [Hallertauer Tradition, Spalter Select]
+  Mosaic: [Citra, Simcoe]
+  Cascade: [Centennial, Amarillo]
+malz:
+  Münchner Malz II: [Münchner Malz I, Wiener Malz]
+  Carafa Spezial II: [Carafa Spezial I, Carafa Spezial III]
+hefe:
+  OGA9: [K-97, Wyeast 1007]
+  US-05: [BRY-97, Nottingham]
