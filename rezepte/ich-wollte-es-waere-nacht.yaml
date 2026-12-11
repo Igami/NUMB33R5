@@ -1,0 +1,59 @@
+# Importiert aus Ich_wollte__es_w_re_Nacht___.json – Originalrezept, nicht von Hand ändern.
+name: Ich wollte, es wäre Nacht...
+sorte: '...außer Kategorie'
+autor: jemo
+quelle: www.maischemalzundmehr.de
+datum: 04.09.2015
+beschreibung: Preußisches Kartoffelbier. Darf südlich des Mains nicht gebraut werden! ;-)
+anmerkung: "Die Kartoffeln waschen, Fehlstellen entfernen und mit Schale fein reiben. Nicht auspressen,\
+  \ sondern mit dem Kartoffelsaft einmaischen. Da Kartoffeln zu ca. 80% aus Wasser bestehen, muß der Hauptguss\
+  \ entsprechend angepasst werden. Im Rezept ist das bereits berücksichtigt, d.h. 13,8 Liter Wasser +\
+  \ geriebene Kartoffeln ergibt Pi-mal-Daumen 17 Liter Hauptguss.\nDas Läutern klappt problemlos. \nMehlige\
+  \ Kartoffeln enthalten mehr Stäke als festkochende Kartoffeln, die Ausbeute dürfte damit etwas höher\
+  \ sein."
+ausschlag_l: 26.0
+sha: 39.3
+stammwuerze: 12.0
+ibu: 25.0
+ebc: 18.0
+alkohol: 4.8
+restextrakt: null
+co2: 5.0
+malze:
+- name: Pilsener Malz
+  kg: 3.0
+- name: Wiener Malz
+  kg: 1.0
+- name: Kartoffeln
+  kg: 4.0
+maischen:
+  form: infusion
+  hauptguss_l: 13.8
+  einmaisch_c: 40.0
+  rasten:
+  - c: 65.0
+    min: 30.0
+  - c: 72.0
+    min: 30.0
+  - c: 78.0
+    min: 5.0
+  abmaisch_c: 78.0
+  nachguss_l: 17.0
+kochzeit_min: 70.0
+hopfen:
+- sorte: Hallertauer Mittelfrüh
+  g: 35.0
+  alpha: 3.5
+  typ: vorderwuerze
+  min: 70.0
+- sorte: Hallertauer Mittelfrüh
+  g: 35.0
+  alpha: 3.5
+  typ: kochen
+  min: 70.0
+stopfhopfen: []
+sonstiges: []
+hefe: Wyeast 1007 German Ale
+gaertemperatur: '20'
+annahmen: []
+import_datei: Ich_wollte__es_w_re_Nacht___.json

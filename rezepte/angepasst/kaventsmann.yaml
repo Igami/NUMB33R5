@@ -1,0 +1,89 @@
+# Von Hand gepflegte Fassung zum Sud vom 16.05.2026.
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Kaventsmann
+sorte: Barley Wine
+autor: thomsen
+quelle: www.maischemalzundmehr.de
+datum: 12.03.2019
+beschreibung: "American Barleywine, gelagert auf Cognacfass-Eichenholzchips,\r\n\r\n1. Platz Publikumspreis\
+  \ Heimbrau-Convention 2019"
+anmerkung: |-
+  Mit Doppelmaische gebraut: Halbe Menge der Malze in 37 l eingemaischt, Rast bei 65°C. Dann direkt Läutern. Dabei Vorderwürze ablaufen lassen und Nachgüsse aufbringen, bis ca. 40 l Würze erreicht sind. Zweite Hälfte der Schüttung damit einmaischen, erneute Rast bei 65°C, Abmaischen, Nachguss aufbringen, bis ca. 60 l Würze erreicht sind. Unbedingt Jodnormalität prüfen; habe ich bei der zweiten Maische tw. nur durch lange zusätzliche Rasten erreicht.
+
+  Nach Hauptgärung und Hopfenstopfen ca. 6 Wochen auf Cognacfass-Eichenholzchips gelagert (6g/l).
+
+  Bei Flaschennachgärung erneut etwas Hefe zugeben, der hohe Alkoholgehalt erschwert die Karbonisierung.
+
+  Wir probieren ihn frühestens nach etwa 6 Monaten. Die preisgekrönte Version auf der HBCon 2019 war 13 Monate alt und bereits sehr weich und rund. Sehr gut lagerfähig mit interessanter Geschmacksentwicklung auch noch nach mehreren Jahren.
+ausschlag_l: 18.0
+sha: 48.0
+stammwuerze: 24.5
+ibu: 90.4
+ebc: null
+alkohol: 10.5
+restextrakt: 6.6
+co2: 4.5
+malze:
+- name: Münchner Malz II
+  kg: 8.62
+- name: Pale Ale Malz
+  kg: 0.64
+- name: Caramünch
+  kg: 0.48
+maischen:
+  form: infusion
+  hauptguss_l: 14.8
+  einmaisch_c: 58.0
+  rasten:
+  - c: 65.0
+    min: 60.0
+  - c: 65.0
+    min: 60.0
+  abmaisch_c: 78.0
+  nachguss_l: 18.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Summit
+  g: 35.0
+  alpha: 17.0
+  typ: kochen
+  min: 90.0
+  erntejahr: 2017
+- sorte: Summit
+  g: 20.0
+  alpha: 17.0
+  typ: kochen
+  min: 45.0
+  erntejahr: 2017
+- sorte: Ahtanum
+  g: 45.0
+  alpha: 4.0
+  typ: kochen
+  min: 30.0
+  erntejahr: 2017
+- sorte: Summit
+  g: 4.0
+  alpha: 17.0
+  typ: kochen
+  min: 30.0
+  erntejahr: 2017
+stopfhopfen:
+- sorte: Summit
+  g: 120.0
+sonstiges:
+- name: Cognacfass-Holzchips
+  menge: 80.0
+  einheit: g
+  zeitpunkt: gaerung
+hefe: US-05
+gaertemperatur: 18-21
+annahmen: []
+import_datei: Kaventsmann.json
+aenderungen:
+- Mit MMuM von 45 L / 47,7 % auf 18 L Ausschlagwürze bei 48 % Sudhausausbeute umgerechnet.
+- 'Schüttung: Münchner (mit 23 EBC angenommen) 8,62 kg, Pale Ale 0,64 kg, Caramünch (mit 400 EBC angenommen)
+  0,48 kg (Original: Pale Ale und Caraaroma).'
+- 'Doppelmaische: Hauptguss 14,8 L, 1. Nachguss 5,6 L, 2. Nachguss nach dem zweiten Maischen 12,4 L.'
+- Whirlpool 10 min nach Flameout, Hopfenseihen 40 min nach Whirlpool.
+- 'Hopfen (alle Ernte 2017): Summit 35 g 90 min, Summit 20 g 45 min, Ahtanum 45 g und Summit 4 g 30 min.'
+- 'Stopfen: 120 g Summit (Original: Ahtanum), 80 g Cognacfass-Holzchips.'

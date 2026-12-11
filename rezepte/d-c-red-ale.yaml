@@ -1,0 +1,76 @@
+# Importiert aus D_C_Red_Ale.json – Originalrezept, nicht von Hand ändern.
+name: D|C Red Ale
+sorte: Amber Ale
+autor: DerDallmann
+quelle: www.maischemalzundmehr.de
+datum: 06.02.2022
+beschreibung: US Red Ale mit dem ich beim Maisel Hobbybrauer Wettbewerb 2022 den 2. Platz belegen konnte.
+anmerkung: |-
+  Ein geringer Anteil Eichenrauch Weizenmalz ist bei mir obligatorisch. Es gibt einen interessanten Twist, ohne dass man es überhaupt raus schmecken kann. Den Judges ist es nicht aufgefallen.
+
+  Ich habe dem Bier ausreichend Zeit gegeben, klar zu werden und habe erst nach ca. 3 Wochen (4 Tage CC) abgefüllt. Karbonisiert wurde mit Traubenzucker auf ca. 4,2 g/l Co2.
+
+
+  Gebraut wurde per BIAB. Nachgüsse im klassischen Sinne gab es also nicht. Bitte das Rezept nicht 1:1 übernehmen, sondern an eure Anlage anpassen.
+ausschlag_l: 40.0
+sha: 52.0
+stammwuerze: 13.7
+ibu: 36.0
+ebc: 38.0
+alkohol: 5.8
+restextrakt: 2.7
+co2: 4.2
+malze:
+- name: Pilsner Malz
+  kg: 5.4
+- name: Best Red X
+  kg: 3.0
+- name: Münchener Malz Typ 1
+  kg: 1.4
+- name: Cara Amber/hell (50:50)
+  kg: 1.0
+- name: Special X
+  kg: 0.15
+- name: Cara Aroma
+  kg: 0.12
+- name: Eichenrauch Weizenmalz
+  kg: 0.12
+maischen:
+  form: infusion
+  hauptguss_l: 32.0
+  einmaisch_c: 71.0
+  rasten:
+  - c: 66.0
+    min: 60.0
+  abmaisch_c: 66.0
+  nachguss_l: 16.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Magnum
+  g: 21.0
+  alpha: 15.5
+  typ: kochen
+  min: 60.0
+- sorte: Strata
+  g: 35.0
+  alpha: 15.4
+  typ: kochen
+  min: 10.0
+- sorte: Strata
+  g: 40.0
+  alpha: 15.4
+  typ: whirlpool
+  min: 0.0
+stopfhopfen:
+- sorte: Strata
+  g: 80.0
+sonstiges:
+- name: Hefenahrung
+  menge: 2.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 10.0
+hefe: Gozdawa Conan
+gaertemperatur: '18'
+annahmen: []
+import_datei: D_C_Red_Ale.json

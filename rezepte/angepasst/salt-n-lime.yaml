@@ -1,0 +1,85 @@
+# Von Hand gepflegte Fassung zum Sud vom 25.04.2026 (Sud 03).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Salt n' Lime
+sorte: '...außer Kategorie'
+autor: Thogeback
+quelle: www.maischemalzundmehr.de
+datum: 22.03.2024
+beschreibung: Das Siegerbier des Kreativwettbewerbs der 7. Deutschen Meisterschaft der Hobbybrauer. Spritzig
+  und fruchtig - das perfekte Sommerbier!
+anmerkung: "Stopfhopfen, Limetten und Zitronen für 2 Tage bei Lagertemperatur ziehen lassen.\nAufgrund\
+  \ des hohen Flockenanteils könnten Reisflocken beim Läutern helfen. \nSalzgehalt ist entscheidend bei\
+  \ dem Bier! Lieber tief ansetzen und nachher aufsalzen beim Lagern, bis zum gewünschten Geschmack."
+ausschlag_l: 18.0
+sha: 55.0
+stammwuerze: 11.9
+ibu: 15.7
+ebc: 7.0
+alkohol: 4.7
+restextrakt: 3.0
+co2: 5.0
+malze:
+- name: Pilsner Malz
+  kg: 2.48
+- name: Polenta
+  kg: 0.75
+- name: Sauermalz
+  kg: 0.37
+- name: Caramalz Hell
+  kg: 0.17
+maischen:
+  form: infusion
+  hauptguss_l: 12.0
+  einmaisch_c: 57.0
+  rasten:
+  - c: 57.0
+    min: 5.0
+  - c: 63.0
+    min: 40.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 11.4
+kochzeit_min: 60.0
+hopfen:
+- sorte: Saphir
+  g: 21.0
+  alpha: 3.0
+  typ: vorderwuerze
+  min: 60.0
+  erntejahr: 2024
+- sorte: Saphir
+  g: 47.0
+  alpha: 3.0
+  typ: kochen
+  min: 10.0
+  erntejahr: 2024
+stopfhopfen:
+- sorte: Saphir
+  g: 36.0
+  erntejahr: 2024
+sonstiges:
+- name: Meersalz
+  menge: 9.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 10.0
+- name: Limetten
+  menge: 2.0
+  einheit: Stück
+  zeitpunkt: gaerung
+- name: Zitronen
+  menge: 1.0
+  einheit: Stück
+  zeitpunkt: gaerung
+hefe: S-189
+gaertemperatur: '12'
+annahmen: []
+import_datei: Salt_n_Lime.json
+aenderungen:
+- Von 60 L / 67 % auf 18 L Ausschlagwürze bei 55 % Sudhausausbeute umgerechnet.
+- 'Schüttung: Pilsner 2,48 kg, Polenta 0,75 kg (statt Maisflocken), Sauermalz 0,37 kg, Caramalz 0,17 kg.'
+- 'Hopfen: Saphir 2024 statt Motueka – Vorderwürze 21 g, 10 min 47 g, Stopfen 36 g.'
+- Hefe S-189 statt WLP940.
+- High Gravity 2 L.
+- Whirlpool 10 min nach Flameout, Hopfenseihen 20 min nach Whirlpool.

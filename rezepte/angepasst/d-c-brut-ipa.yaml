@@ -1,0 +1,112 @@
+# Von Hand gepflegte Fassung zum Sud vom 22.02.2026 (Sud 02).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: D|C Brut IPA
+sorte: India Pale Ale (sonstige)
+autor: DerDallmann
+quelle: www.maischemalzundmehr.de
+datum: 01.08.2025
+beschreibung: Brut IPA mit Hopfen von 3 Kontinenten. Hohe Vergärung über Maischearbeit und Hefe, anstatt
+  Enzyme. Trocken, fruchtig, leicht, lecker.
+anmerkung: "Das Rezept übernimmt die Schüttung des Original Rezepts von Social Kitchen, der Rest ist anders.\
+  \ \nHier der Link zum Original-Rezept:\nhttps://www.brewersfriend.com/homebrew/recipe/view/1345409/social-kitchen-and-brewery-brut-ipa\n\
+  \nAnstatt auf Enzyme zu setzen, habe ich eine hochvergärende Hefe genommen und relativ kühl gemaischt\
+  \ um weit runter zu kommen. Bei 90% war Ende.\n\nIch habe ganz andere Hopfen genommen und zum Ende der\
+  \ HG für 2 Tage gestopft, einen Tag CC, dann gleich abgefüllt. Die Hopfen Kombination ist geil, das\
+  \ Original sieht nur Mosaic vor. Die gewählten Hopfensorten ergeben ein komplex fruchtiges, vielschichtiges\
+  \ Hopfenprofil. Die Bittere ist gefühlt etwas höher als errechnet.\n\nSchnell-Kommentar meines Bier-Sommelier-Kollegen:\n\
+  \"Richtig gut. Leichte Säure in der Nase, dann tropische Früchte, Maracuja. Das wurde von Schluck zu\
+  \ Schluck besser.\"\n\nSud #120 ist wohl mein bisher bestes Bier geworden, denke ich!\n\nGebraut wurde\
+  \ per BIAB.\n\nWichtig:\nBitte das Rezept nicht 1:1 übernehmen, sondern an eure Brauanlage, sowie eure\
+  \ Sudhausausbeute anpassen. Ebenso sind die Mengen zu Haupt-, und Nachguss an euer System anzupassen."
+ausschlag_l: 23.0
+sha: 70.0
+stammwuerze: 13.1
+ibu: 28.8
+ebc: 6.0
+alkohol: 6.6
+restextrakt: 1.4
+co2: 5.5
+malze:
+- name: Pilsner Malz
+  kg: 3.2
+- name: Sauermalz
+  kg: 0.54
+- name: Polenta
+  kg: 0.4
+- name: Reisflocken
+  kg: 0.4
+maischen:
+  form: infusion
+  hauptguss_l: 17.0
+  einmaisch_c: 65.0
+  rasten:
+  - c: 65.0
+    min: 60.0
+  - c: 72.0
+    min: 30.0
+  abmaisch_c: 78.0
+  nachguss_l: 20.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Amarillo
+  g: 27.0
+  alpha: 10.2
+  typ: kochen
+  min: 90.0
+  erntejahr: 2020
+- sorte: Lilly
+  g: 21.0
+  alpha: 7.5
+  typ: whirlpool
+  min: 0.0
+  erntejahr: 2023
+- sorte: Galaxy
+  g: 21.0
+  alpha: 17.2
+  typ: whirlpool
+  min: 0.0
+  erntejahr: 2024
+- sorte: Cascade
+  g: 21.0
+  alpha: 7.9
+  typ: whirlpool
+  min: 0.0
+  erntejahr: 2025
+stopfhopfen:
+- sorte: Lilly
+  g: 27.0
+  erntejahr: 2023
+- sorte: Amarillo
+  g: 59.0
+  erntejahr: 2020
+- sorte: Simcoe
+  g: 50.0
+  erntejahr: 2023
+- sorte: Sorachi Ace
+  g: 50.0
+  erntejahr: 2024
+sonstiges:
+- name: Irish Moos
+  menge: 5.6
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+- name: Ascorbinsäure
+  menge: 0.85
+  einheit: g
+  zeitpunkt: gaerung
+hefe: BE-134
+gaertemperatur: '22'
+annahmen: []
+import_datei: D_C_Brut_IPA.json
+aenderungen:
+- Menge, Sudhausausbeute und Stammwürze sind die tatsächlich erreichten Werte (Original 40 L, 53 %, 13,8
+  °P).
+- 'Schüttung: Pilsner 2,9 kg + 0,3 kg nachträglich, Sauermalz 0,54 kg, Polenta 0,4 kg (statt Maisflocken),
+  Reisflocken 0,4 kg.'
+- 'Nicht jodnormal geworden: 65 °C um 30 min verlängert, +100 g Pilsner 60 min, +200 g Pilsner 60 min,
+  über Nacht bei 65 °C, 30 min bei 72 °C. Vermutung: Polenta muss vorher aufgekocht werden.'
+- Kochzeit 90 min statt 60 min.
+- 'Hopfen: 90 min Amarillo 27 g; Whirlpool je 21 g Lilly, Galaxy, Cascade; Stopfen Lilly 27 g, Amarillo
+  59 g, Simcoe 50 g, Sorachi Ace 50 g.'
+- Irish Moos 5,6 g (15 min), Ascorbinsäure 0,85 g beim Stopfen.

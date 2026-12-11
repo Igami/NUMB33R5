@@ -1,0 +1,131 @@
+# Von Hand gepflegte Fassung zum Sud vom 29.08.2026.
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Polar Pils
+sorte: Deutsches Pilsner
+autor: London Rain
+quelle: www.maischemalzundmehr.de
+datum: 12.03.2019
+beschreibung: Trockenes, bitteres Pils norddeutscher Brauart mit Twist. 1. Platz im BJCP-Brauwettbewerb
+  auf der HBCon 2019 in Romrod.
+anmerkung: |-
+  Idee
+  Grundlage der Bieridee war das Polaris Pils von Boludo, was ich letztes Jahr gebraut hatte und das sich hier findet:
+  https://www.maischemalzundmehr.de/index.php?id=381&inhaltmitte=rezept
+
+  Für mich muss ein Pils vor allem trocken, schlank, bitter und aromahopfenreich sein. So hatte ich dieses Jahr eine eigene Variante im Kopf.
+
+  Parameter
+  Ich habe das Bier hier mit den Parametern gelistet, wie es dann im Wettbewerb auch eingereicht wurde. Durch eine feinere Einstellung meiner Malzmühle hatte ich eine entschieden höhere Sudhausausbeute als üblich und so ist es etwas stärker und weniger bitter geworden als geplant.
+
+  Wenn ich es noch mal brauen würde, würde ich die Bittere wieder auf die geplanten 38 IBUs und die Stammwürze auf die geplanten 12 °P anpassen. Wenn man Flaschengärung macht, und dadurch noch Alkohol hinzukommt, so wie ich, bieten sich vielleicht auch nur 11,5 °P an. Ein Kritikpunkt war, dass es eine leichte, etwas zu alkoholische Note hätte. Das würde ich mal auf die ungeplant hohe Stammwürze schieben.
+
+  Wasser
+  Zum Berechnen meines Wasserprofils nutze ich Bru'n Water. Das Wasser in Essen ist gut zum Bierbrauen geeignet und so hat bei mir eine Anpassung mit Milchsäure und Braugips ausgereicht.
+
+  Eingestellt habe ich folgendes Ionenprofil: Ca 59 ppm, Mg 7 ppm, Na 36 ppm, SO4 82 ppm, Cl 52 ppm. Ergibt ein Sulfat-Chlorid-Verhältnis von 1,6. Das zusätzliche Sulfat betont die Crispiness und Hopfigkeit des Bierstils. Den Maische-pH habe ich auf 5,3 eingestellt, den des Nachgusswassers auf 5,5.
+
+  Folgende Links fand ich dazu hilfreich:
+  http://braumagazin.de/article/von-der-wasseranalyse-zum-brauwasser/#22_Zielwerte_nach_Bierstil
+  https://www.homebrewersassociation.org/forum/index.php?topic=18067.0
+  https://www.homebrewersassociation.org/forum/index.php?topic=28043.0
+  http://braukaiser.com/wiki/index.php?title=Various_water_recipes#Pilsner_water
+
+  Maischen
+  Ich habe bewusst 100% Pilsener Malz genutzt und kein zusätzliches CaraPils – trocken soll es sein. Dazu habe ich ein Maischprogramm gewählt, was eine möglichst hoch vergärbare Würze hervorbringen sollte. Die Idee dazu stammt von Braufwolfs Atlantik Ale Clone.
+
+  Hier zwei Links dazu:
+  https://hobbybrauer.de/forum/viewtopic.php?p=209274#p209274
+  https://hobbybrauer.de/forum/viewtopic.php?p=245546#p245546
+
+  Hopfen
+  Bei den Hopfengaben ist zu beachten, dass die Aromahopfengabe bei Flameout bei mir auch noch viel Bittere beigetragen haben wird. Als Nicht-Kühler rechne ich mit 30 Minuten Nachisomerisierungszeit. Im Kleinen Brauhelfer habe ich die beiden Hopfengaben nach IBU aufgeteilt und 2/3 für die Vorderwürzehopfung und 1/3 für die Flameout-Gabe berechnet. Wenn ihr kühlt, müsst ihr das entsprechend bei der Neuberechnung der Hopfengaben berücksichtigen.
+
+  Gärung
+  Ich habe mich für die Fermentis S-189 entschieden. Der W34/70 werden weniger schlanke Biere nachgesagt.
+
+  Hier steht ein wenig was dazu:
+  https://hobbybrauer.de/forum/viewtopic.php?f=17&t=16691
+  https://hobbybrauer.de/forum/viewtopic.php?f=17&t=14181
+
+  Ich habe im Winter im kalten Keller vergoren und mit der normal rehydrierten Hefe bei 8,5 °C Kellertemperatur angestellt. Ich habe 2 Päckchen auf gut 20 Liter verwendet. Später habe ich die Raumtemperatur auf 11 °C steigen lassen. Nach 30 Stunden waren erste kleine Hefe-Schaum-Flecken zu sehen, einen weiteren Tag später schon Hochkräusen.
+
+  Ein Bild des Gärverlaufs findet sich hier:
+  https://hobbybrauer.de/forum/viewtopic.php?p=315028#p315028
+
+  Nach 16 Tagen habe ich den Gäreimer in die Wohnung geholt. Am 22. Tag war es noch ein ganzes Grad Plato weiter runter vergoren und ich habe am nächsten Tag gestopft.
+
+  Stopfen
+  Das Pils wurde sehr dezent mit Polaris gestopft (1,3 g/l). Das hat für eine durch die Judges angemerkte leichte Fruchtigkeit gesorgt. Will man es hundertprozentig klassisch, kann man den Schritt sicherlich einfach weglassen. Werde ich sicher auch noch mal probieren. Es wurde drei Tage lang gestopft, davon die letzten 24 Stunden vor dem Abfüllen als Cold Crash auf dem winterlich kalten Balkon.
+
+  Braumischung
+  Seit November 2022 gibt es das Bier als Braumischung bei braumischung.de:
+  https://braumischung.de/brauzutaten/braumischungen/polar-pils/
+ausschlag_l: 18.0
+sha: 55.0
+stammwuerze: 12.5
+ibu: 25.0
+ebc: null
+alkohol: null
+restextrakt: 2.5
+co2: 5.5
+malze:
+- name: Pilsner Malz
+  kg: 3.685
+- name: Sauermalz
+  kg: 0.455
+maischen:
+  form: infusion
+  hauptguss_l: 13.5
+  einmaisch_c: 61.0
+  rasten:
+  - c: 57.0
+    min: 5.0
+  - c: 64.0
+    min: 30.0
+  - c: 67.0
+    min: 15.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 11.25
+kochzeit_min: 90.0
+hopfen:
+- sorte: Hallertauer Mittelfrüh
+  g: 7.0
+  alpha: 3.8
+  typ: vorderwuerze
+  min: 90.0
+  erntejahr: 2024
+- sorte: Perle
+  g: 20.0
+  alpha: 7.0
+  typ: vorderwuerze
+  min: 90.0
+  erntejahr: 2024
+- sorte: Hallertauer Mittelfrüh
+  g: 29.0
+  alpha: 3.8
+  typ: kochen
+  min: 0.0
+  erntejahr: 2024
+stopfhopfen:
+- sorte: Polaris
+  g: 20.0
+  erntejahr: 2024
+sonstiges:
+- name: Irish Moos
+  menge: 3.6
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: S-189
+gaertemperatur: '9'
+annahmen: []
+import_datei: Polar_Pils.json
+aenderungen:
+- Mit MMuM von 24 L / 65,8 % auf 18 L Ausschlagwürze bei 55 % Sudhausausbeute umgerechnet.
+- 'Schüttung: Pilsner 3,685 kg + Sauermalz 0,455 kg (Original 4,62 kg Pilsner).'
+- Hauptguss 13,5 L, Nachguss 11,25 L, High Gravity 3 L.
+- 'Hopfen: Vorderwürze Mittelfrüh 2024 7 g + Perle 2024 20 g, 0 min Mittelfrüh 2024 29 g, Stopfen Polaris
+  2024 20 g.'
+- 'Irish Moos: 0,2 g/L für 15 min, bei 18 L also 3,6 g (Original 2,4 g, 5 min).'

@@ -1,0 +1,108 @@
+# An Anlage/Lager angepasst am 28.11.2026. Neu erzeugen mit: python -m brauen anpassen …
+name: Hier kommt Alex
+sorte: Altbier
+autor: Vogge
+quelle: www.maischemalzundmehr.de
+datum: 14.03.2023
+beschreibung: 2.Platz in der Kategorie Altbier beim BJCP Wettbewerb der HBCon 2023.
+anmerkung: Karbonisiert mit Zucker ohne 4,5% Alkohol
+ausschlag_l: 20.0
+sha: 65.0
+stammwuerze: 12.9
+ibu: 31.0
+ebc: 42.0
+alkohol: 4.8
+restextrakt: 4.7
+co2: 4.8
+malze:
+- name: Pilsner Malz
+  kg: 1.11
+- name: Münchner Malz II
+  kg: 2.52
+- name: Weizen Malz
+  kg: 0.48
+- name: Carafa Spezial II
+  kg: 0.06
+maischen:
+  form: infusion
+  hauptguss_l: 14.6
+  einmaisch_c: 59.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 63.0
+    min: 35.0
+  - c: 73.0
+    min: 20.0
+  abmaisch_c: 76.0
+  nachguss_l: 13.2
+kochzeit_min: 60.0
+hopfen:
+- sorte: Herkules
+  g: 13.0
+  alpha: 17.7
+  typ: kochen
+  min: 60.0
+- sorte: Perle
+  g: 13.0
+  alpha: 11.0
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges: []
+hefe: OGA9
+gaertemperatur: '16'
+annahmen:
+- 'Ausschlagwürze fehlte – aus 31 IBU (Tinseth) zurückgerechnet: 23.7 L.'
+- 'Sudhausausbeute fehlte – aus Schüttung/Stammwürze/Volumen berechnet: 57.1 %.'
+- '''Endvergaerungsgrad'' 4.7 als Restextrakt in °P gedeutet (= 64 % scheinbarer EVG).'
+import_datei: Hier_kommt_Alex.json
+pfannevoll_l: 23.0
+hefe_packungen: 1
+fehlmengen:
+- art: malz
+  name: Pilsner Malz
+  menge: 1.11
+  einheit: kg
+- art: malz
+  name: Münchner Malz II
+  menge: 2.52
+  einheit: kg
+- art: malz
+  name: Weizen Malz
+  menge: 0.48
+  einheit: kg
+- art: malz
+  name: Carafa Spezial II
+  menge: 0.06
+  einheit: kg
+- art: hopfen
+  name: Herkules
+  menge: 13.0
+  einheit: g
+ersatzvorschlaege:
+- art: hopfen
+  fuer: Herkules
+  menge: 13.0
+  einheit: g
+  ersatz:
+  - Magnum
+  - Polaris
+berechnet:
+  ibu: 31.9
+  ebc: 29.0
+  alkohol: 4.4
+  zucker_g: 113.0
+  zucker_g_pro_l: 5.6
+angepasst:
+  am: '2026-11-28'
+  basis: Hier kommt Alex
+  liter: 20.0
+  sha: 65.0
+  ersatz_uebernommen: false
+aenderungen:
+- Schüttung 5.63 kg → 4.18 kg (23.7 L/57.1 % SHA → 20 L/65 % SHA, Anteile unverändert)
+- Hauptguss 20.0 → 14.6 L, Nachguss 17.0 → 13.2 L
+- 'Hopfen Herkules 60 min: 15 g → 13 g für 25.3 IBU'
+- 'Hopfen Perle 10 min: 15 g → 13 g für 5.7 IBU'
+hefe_reserve: null

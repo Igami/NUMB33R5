@@ -1,0 +1,77 @@
+# Von Hand gepflegte Fassung zum Sud vom 08.11.2026.
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Ich wollte, es wäre Nacht...
+sorte: '...außer Kategorie'
+autor: jemo
+quelle: www.maischemalzundmehr.de
+datum: 04.09.2015
+beschreibung: Preußisches Kartoffelbier. Darf südlich des Mains nicht gebraut werden! ;-)
+anmerkung: "Die Kartoffeln waschen, Fehlstellen entfernen und mit Schale fein reiben. Nicht auspressen,\
+  \ sondern mit dem Kartoffelsaft einmaischen. Da Kartoffeln zu ca. 80% aus Wasser bestehen, muß der Hauptguss\
+  \ entsprechend angepasst werden. Im Rezept ist das bereits berücksichtigt, d.h. 13,8 Liter Wasser +\
+  \ geriebene Kartoffeln ergibt Pi-mal-Daumen 17 Liter Hauptguss.\nDas Läutern klappt problemlos. \nMehlige\
+  \ Kartoffeln enthalten mehr Stäke als festkochende Kartoffeln, die Ausbeute dürfte damit etwas höher\
+  \ sein."
+ausschlag_l: 18.0
+sha: 55.0
+stammwuerze: 12.0
+ibu: 26.9
+ebc: 18.0
+alkohol: 4.8
+restextrakt: null
+co2: 5.0
+malze:
+- name: Pilsener Malz
+  kg: 1.48
+- name: Wiener Malz
+  kg: 0.49
+- name: Kartoffeln
+  kg: 2.5
+maischen:
+  form: infusion
+  hauptguss_l: 9.55
+  einmaisch_c: 40.0
+  rasten:
+  - c: 65.0
+    min: 30.0
+  - c: 72.0
+    min: 30.0
+  - c: 78.0
+    min: 5.0
+  abmaisch_c: 78.0
+  nachguss_l: 11.77
+kochzeit_min: 70.0
+hopfen:
+- sorte: Hallertauer Mittelfrüh
+  g: 14.0
+  alpha: 3.8
+  typ: vorderwuerze
+  min: 70.0
+  erntejahr: 2024
+- sorte: Spalter Select
+  g: 8.0
+  alpha: 4.0
+  typ: vorderwuerze
+  min: 70.0
+  erntejahr: 2025
+- sorte: Herkules
+  g: 7.0
+  alpha: 15.2
+  typ: kochen
+  min: 70.0
+  erntejahr: 2019
+stopfhopfen: []
+sonstiges: []
+hefe: OGA9
+gaertemperatur: '18'
+annahmen: []
+import_datei: Ich_wollte__es_w_re_Nacht___.json
+aenderungen:
+- Von 26 L / 39,3 % auf 18 L Ausschlagwürze bei 55 % Sudhausausbeute umgerechnet.
+- 'Schüttung: Pilsner 1,48 kg, Wiener 0,49 kg, Kartoffeln 2,5 kg (Original 3 / 1 / 4 kg).'
+- 'Hopfen: Vorderwürze Mittelfrüh 2024 14 g + Spalter Select 2025 8 g, 70 min Herkules 2019 7 g (Original
+  2 × 35 g Mittelfrüh).'
+- Hefe OGA9 statt Wyeast 1007.
+- Hauptguss 9,55 L, Nachguss 11,77 L.
+- 15 min Läuterruhe; Whirlpool nach 10 min.
+- 'Druckgärung im Keg: 1,9 bar bei 18 °C (Original: 20 °C).'

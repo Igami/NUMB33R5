@@ -1,0 +1,83 @@
+# Von Hand gepflegte Fassung zum Sud vom 08.02.2026 (Sud 01).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: D|C Red Ale
+sorte: Amber Ale
+autor: DerDallmann
+quelle: www.maischemalzundmehr.de
+datum: 06.02.2022
+beschreibung: US Red Ale mit dem ich beim Maisel Hobbybrauer Wettbewerb 2022 den 2. Platz belegen konnte.
+anmerkung: |-
+  Ein geringer Anteil Eichenrauch Weizenmalz ist bei mir obligatorisch. Es gibt einen interessanten Twist, ohne dass man es überhaupt raus schmecken kann. Den Judges ist es nicht aufgefallen.
+
+  Ich habe dem Bier ausreichend Zeit gegeben, klar zu werden und habe erst nach ca. 3 Wochen (4 Tage CC) abgefüllt. Karbonisiert wurde mit Traubenzucker auf ca. 4,2 g/l Co2.
+
+
+  Gebraut wurde per BIAB. Nachgüsse im klassischen Sinne gab es also nicht. Bitte das Rezept nicht 1:1 übernehmen, sondern an eure Anlage anpassen.
+ausschlag_l: 20.95
+sha: 61.0
+stammwuerze: 13.3
+ibu: 28.5
+ebc: null
+alkohol: 5.8
+restextrakt: 2.7
+co2: 4.2
+malze:
+- name: Pilsner Malz
+  kg: 2.3
+- name: Münchner Malz
+  kg: 1.28
+- name: Carared
+  kg: 1.145
+- name: Rauchmalz
+  kg: 0.051
+maischen:
+  form: infusion
+  hauptguss_l: 19.12
+  einmaisch_c: 71.0
+  rasten:
+  - c: 66.0
+    min: 60.0
+  abmaisch_c: 78.0
+  nachguss_l: 14.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Magnum
+  g: 14.0
+  alpha: 12.7
+  typ: kochen
+  min: 60.0
+  erntejahr: 2018
+- sorte: Mosaic
+  g: 20.0
+  alpha: 12.4
+  typ: kochen
+  min: 10.0
+  erntejahr: 2024
+- sorte: Mosaic
+  g: 22.0
+  alpha: 12.4
+  typ: whirlpool
+  min: 0.0
+  erntejahr: 2024
+stopfhopfen:
+- sorte: Mosaic
+  g: 36.0
+  erntejahr: 2024
+sonstiges:
+- name: Irish Moos
+  menge: 4.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: Gozdawa Conan
+gaertemperatur: '18'
+annahmen: []
+import_datei: D_C_Red_Ale.json
+aenderungen:
+- Menge, Sudhausausbeute und Stammwürze sind die tatsächlich erreichten Werte (Original 40 L, 52 %, 13,7
+  °P).
+- 'Schüttung: Pilsner 2,3 kg, Münchner 1,28 kg (statt Red X), Carared 1,145 kg (statt Münchner I, Cara
+  Amber/hell, Special X, Cara Aroma), Rauchmalz 51 g (statt Eichenrauch-Weizenmalz).'
+- 'Hopfen: 60 min Magnum 2018 14 g; Mosaic 2024 statt Strata – 10 min 20 g, Whirlpool 22 g, Stopfen 36
+  g.'
+- Hauptguss 19,12 L (4 L/kg), Nachguss 14 L, High Gravity 3,7 L.

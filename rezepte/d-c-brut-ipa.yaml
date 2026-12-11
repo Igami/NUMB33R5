@@ -1,0 +1,94 @@
+# Importiert aus D_C_Brut_IPA.json – Originalrezept, nicht von Hand ändern.
+name: D|C Brut IPA
+sorte: India Pale Ale (sonstige)
+autor: DerDallmann
+quelle: www.maischemalzundmehr.de
+datum: 01.08.2025
+beschreibung: Brut IPA mit Hopfen von 3 Kontinenten. Hohe Vergärung über Maischearbeit und Hefe, anstatt
+  Enzyme. Trocken, fruchtig, leicht, lecker.
+anmerkung: "Das Rezept übernimmt die Schüttung des Original Rezepts von Social Kitchen, der Rest ist anders.\
+  \ \nHier der Link zum Original-Rezept:\nhttps://www.brewersfriend.com/homebrew/recipe/view/1345409/social-kitchen-and-brewery-brut-ipa\n\
+  \nAnstatt auf Enzyme zu setzen, habe ich eine hochvergärende Hefe genommen und relativ kühl gemaischt\
+  \ um weit runter zu kommen. Bei 90% war Ende.\n\nIch habe ganz andere Hopfen genommen und zum Ende der\
+  \ HG für 2 Tage gestopft, einen Tag CC, dann gleich abgefüllt. Die Hopfen Kombination ist geil, das\
+  \ Original sieht nur Mosaic vor. Die gewählten Hopfensorten ergeben ein komplex fruchtiges, vielschichtiges\
+  \ Hopfenprofil. Die Bittere ist gefühlt etwas höher als errechnet.\n\nSchnell-Kommentar meines Bier-Sommelier-Kollegen:\n\
+  \"Richtig gut. Leichte Säure in der Nase, dann tropische Früchte, Maracuja. Das wurde von Schluck zu\
+  \ Schluck besser.\"\n\nSud #120 ist wohl mein bisher bestes Bier geworden, denke ich!\n\nGebraut wurde\
+  \ per BIAB.\n\nWichtig:\nBitte das Rezept nicht 1:1 übernehmen, sondern an eure Brauanlage, sowie eure\
+  \ Sudhausausbeute anpassen. Ebenso sind die Mengen zu Haupt-, und Nachguss an euer System anzupassen."
+ausschlag_l: 40.0
+sha: 53.0
+stammwuerze: 13.8
+ibu: 26.0
+ebc: 6.0
+alkohol: 6.6
+restextrakt: 1.4
+co2: 5.5
+malze:
+- name: Pilsner Malz (Ireks)
+  kg: 8.5
+- name: Maisflocken
+  kg: 1.0
+- name: Reisflocken
+  kg: 1.0
+maischen:
+  form: infusion
+  hauptguss_l: 32.0
+  einmaisch_c: 65.0
+  rasten:
+  - c: 65.0
+    min: 60.0
+  abmaisch_c: 65.0
+  nachguss_l: 16.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Solero
+  g: 45.0
+  alpha: 9.5
+  typ: kochen
+  min: 60.0
+- sorte: Solero
+  g: 40.0
+  alpha: 9.5
+  typ: whirlpool
+  min: 0.0
+- sorte: Galaxy
+  g: 40.0
+  alpha: 14.5
+  typ: whirlpool
+  min: 0.0
+- sorte: Cascade DE
+  g: 40.0
+  alpha: 9.5
+  typ: whirlpool
+  min: 0.0
+stopfhopfen:
+- sorte: Solero
+  g: 60.0
+- sorte: Galaxy
+  g: 60.0
+- sorte: Nectaron
+  g: 100.0
+- sorte: Sorachi Ace
+  g: 100.0
+sonstiges:
+- name: Hefenahrung
+  menge: 2.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 10.0
+- name: Irish Moss
+  menge: 2.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 10.0
+- name: Ascorbinsäure
+  menge: 1.0
+  einheit: g
+  zeitpunkt: gaerung
+hefe: BE-134
+gaertemperatur: '22'
+annahmen:
+- '''Sorachi Ace'' aus ''Weitere Zutaten Gärung'' als Stopfhopfen übernommen.'
+import_datei: D_C_Brut_IPA.json

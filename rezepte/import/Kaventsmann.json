@@ -1,0 +1,83 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Kaventsmann",
+    "Datum": "12.03.2019",
+    "Sorte": "Barley Wine",
+    "Autor": "thomsen",
+    "Ausschlagwuerze": 45,
+    "Sudhausausbeute": 47.7,
+    "Stammwuerze": 24.5,
+    "Bittere": 67,
+    "Farbe": 65,
+    "Alkohol": 10.5,
+    "Kurzbeschreibung": "American Barleywine, gelagert auf Cognacfass-Eichenholzchips,\r\n\r\n1. Platz Publikumspreis Heimbrau-Convention 2019",
+    "Malze": [
+        {
+            "Name": "Pale Ale",
+            "Menge": 23.3,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Caraaroma",
+            "Menge": 1.2,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 37,
+    "Einmaischtemperatur": 58,
+    "Rasten": [
+        {
+            "Temperatur": 65,
+            "Zeit": 60
+        },
+        {
+            "Temperatur": 65,
+            "Zeit": 60
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Kochzeit_Wuerze": 90,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Summit",
+            "Menge": 80,
+            "Alpha": 14.9,
+            "Zeit": 90,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Summit",
+            "Menge": 45,
+            "Alpha": 14.9,
+            "Zeit": 45,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Ahtanum",
+            "Menge": 100,
+            "Alpha": 4.9,
+            "Zeit": 30,
+            "Typ": "Standard"
+        }
+    ],
+    "Stopfhopfen": [
+        {
+            "Sorte": "Ahtanum",
+            "Menge": 300
+        }
+    ],
+    "WeitereZutatGaerung": [
+        {
+            "Name": "Cognacfass-Holzchips",
+            "Menge": 200,
+            "Einheit": "g"
+        }
+    ],
+    "Hefe": "US-05",
+    "Gaertemperatur": "18-21",
+    "Endvergaerungsgrad": 73,
+    "Karbonisierung": 4.5,
+    "Anmerkung_Autor": "Mit Doppelmaische gebraut: Halbe Menge der Malze in 37 l eingemaischt, Rast bei 65\u00b0C. Dann direkt L\u00e4utern. Dabei Vorderw\u00fcrze ablaufen lassen und Nachg\u00fcsse aufbringen, bis ca. 40 l W\u00fcrze erreicht sind. Zweite H\u00e4lfte der Sch\u00fcttung damit einmaischen, erneute Rast bei 65\u00b0C, Abmaischen, Nachguss aufbringen, bis ca. 60 l W\u00fcrze erreicht sind. Unbedingt Jodnormalit\u00e4t pr\u00fcfen; habe ich bei der zweiten Maische tw. nur durch lange zus\u00e4tzliche Rasten erreicht.\r\n\r\nNach Hauptg\u00e4rung und Hopfenstopfen ca. 6 Wochen auf Cognacfass-Eichenholzchips gelagert (6g\/l).\r\n\r\nBei Flaschennachg\u00e4rung erneut etwas Hefe zugeben, der hohe Alkoholgehalt erschwert die Karbonisierung.\r\n\r\nWir probieren ihn fr\u00fchestens nach etwa 6 Monaten. Die preisgekr\u00f6nte Version auf der HBCon 2019 war 13 Monate alt und bereits sehr weich und rund. Sehr gut lagerf\u00e4hig mit interessanter Geschmacksentwicklung auch noch nach mehreren Jahren."
+}

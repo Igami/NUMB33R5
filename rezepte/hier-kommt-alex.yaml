@@ -1,0 +1,59 @@
+# Importiert aus Hier_kommt_Alex.json – Originalrezept, nicht von Hand ändern.
+name: Hier kommt Alex
+sorte: Altbier
+autor: Vogge
+quelle: www.maischemalzundmehr.de
+datum: 14.03.2023
+beschreibung: 2.Platz in der Kategorie Altbier beim BJCP Wettbewerb der HBCon 2023.
+anmerkung: Karbonisiert mit Zucker ohne 4,5% Alkohol
+ausschlag_l: 23.7
+sha: 57.1
+stammwuerze: 12.9
+ibu: 31.0
+ebc: 42.0
+alkohol: 4.8
+restextrakt: 4.7
+co2: 4.8
+malze:
+- name: Pilsner Malz
+  kg: 1.5
+- name: Münchner Malz II
+  kg: 3.4
+- name: Weizen Malz
+  kg: 0.65
+- name: Carafa Spezial II
+  kg: 0.08
+maischen:
+  form: infusion
+  hauptguss_l: 20.0
+  einmaisch_c: 59.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 63.0
+    min: 35.0
+  - c: 73.0
+    min: 20.0
+  abmaisch_c: 76.0
+  nachguss_l: 17.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Herkules
+  g: 15.0
+  alpha: 17.7
+  typ: kochen
+  min: 60.0
+- sorte: Perle
+  g: 15.0
+  alpha: 11.0
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges: []
+hefe: OGA9
+gaertemperatur: '16'
+annahmen:
+- 'Ausschlagwürze fehlte – aus 31 IBU (Tinseth) zurückgerechnet: 23.7 L.'
+- 'Sudhausausbeute fehlte – aus Schüttung/Stammwürze/Volumen berechnet: 57.1 %.'
+- '''Endvergaerungsgrad'' 4.7 als Restextrakt in °P gedeutet (= 64 % scheinbarer EVG).'
+import_datei: Hier_kommt_Alex.json

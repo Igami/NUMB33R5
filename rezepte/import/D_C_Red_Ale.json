@@ -1,0 +1,106 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "D|C Red Ale",
+    "Datum": "06.02.2022",
+    "Sorte": "Amber Ale",
+    "Autor": "DerDallmann",
+    "Ausschlagwuerze": 40,
+    "Sudhausausbeute": 52,
+    "Stammwuerze": 13.7,
+    "Bittere": 36,
+    "Farbe": 38,
+    "Alkohol": 5.8,
+    "Kurzbeschreibung": "US Red Ale mit dem ich beim Maisel Hobbybrauer Wettbewerb 2022 den 2. Platz belegen konnte.",
+    "Malze": [
+        {
+            "Name": "Pilsner Malz",
+            "Menge": 5400,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Best Red X",
+            "Menge": 3000,
+            "Einheit": "g"
+        },
+        {
+            "Name": "M\u00fcnchener Malz Typ 1",
+            "Menge": 1400,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Cara Amber\/hell (50:50)",
+            "Menge": 1000,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Special X",
+            "Menge": 150,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Cara Aroma",
+            "Menge": 120,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Eichenrauch Weizenmalz",
+            "Menge": 120,
+            "Einheit": "g"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 32,
+    "Einmaischtemperatur": 71,
+    "Rasten": [
+        {
+            "Temperatur": 66,
+            "Zeit": 60
+        }
+    ],
+    "Abmaischtemperatur": 66,
+    "Nachguss": 16,
+    "Kochzeit_Wuerze": 60,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Magnum",
+            "Menge": 21,
+            "Alpha": 15.5,
+            "Zeit": 60,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Strata",
+            "Menge": 35,
+            "Alpha": 15.4,
+            "Zeit": 10,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Strata",
+            "Menge": 40,
+            "Alpha": 15.4,
+            "Zeit": 0,
+            "Typ": "Whirlpool"
+        }
+    ],
+    "Gewuerze_etc": [
+        {
+            "Name": "Hefenahrung",
+            "Menge": 2,
+            "Einheit": "g",
+            "Kochzeit": 10
+        }
+    ],
+    "Stopfhopfen": [
+        {
+            "Sorte": "Strata",
+            "Menge": 80
+        }
+    ],
+    "Hefe": "Gozdawa Conan",
+    "Gaertemperatur": "18",
+    "Endvergaerungsgrad": 80,
+    "Karbonisierung": 4.2,
+    "Anmerkung_Autor": "Ein geringer Anteil Eichenrauch Weizenmalz ist bei mir obligatorisch. Es gibt einen interessanten Twist, ohne dass man es \u00fcberhaupt raus schmecken kann. Den Judges ist es nicht aufgefallen.\r\n\r\nIch habe dem Bier ausreichend Zeit gegeben, klar zu werden und habe erst nach ca. 3 Wochen (4 Tage CC) abgef\u00fcllt. Karbonisiert wurde mit Traubenzucker auf ca. 4,2 g\/l Co2.\r\n\r\n\r\nGebraut wurde per BIAB. Nachg\u00fcsse im klassischen Sinne gab es also nicht. Bitte das Rezept nicht 1:1 \u00fcbernehmen, sondern an eure Anlage anpassen.\r\n\r\n"
+}

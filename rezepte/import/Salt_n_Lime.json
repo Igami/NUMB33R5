@@ -1,0 +1,99 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Salt n' Lime",
+    "Datum": "22.03.2024",
+    "Sorte": "...au\u00dfer Kategorie",
+    "Autor": "Thogeback",
+    "Ausschlagwuerze": 60,
+    "Sudhausausbeute": 67,
+    "Stammwuerze": 11.9,
+    "Bittere": 22,
+    "Farbe": 7,
+    "Alkohol": 4.7,
+    "Kurzbeschreibung": "Das Siegerbier des Kreativwettbewerbs der 7. Deutschen Meisterschaft der Hobbybrauer. Spritzig und fruchtig - das perfekte Sommerbier!",
+    "Malze": [
+        {
+            "Name": "Pilsner Malz",
+            "Menge": 8.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Maisflocken",
+            "Menge": 2.25,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Caramalz Hell",
+            "Menge": 0.5,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 40,
+    "Einmaischtemperatur": 57,
+    "Rasten": [
+        {
+            "Temperatur": 57,
+            "Zeit": 5
+        },
+        {
+            "Temperatur": 63,
+            "Zeit": 40
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 20
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 38,
+    "Kochzeit_Wuerze": 60,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Motueka",
+            "Menge": 25,
+            "Alpha": 7.9,
+            "Zeit": 60,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Motueka",
+            "Menge": 60,
+            "Alpha": 7.9,
+            "Zeit": 10,
+            "Typ": "Standard"
+        }
+    ],
+    "Gewuerze_etc": [
+        {
+            "Name": "Meersalz",
+            "Menge": 30,
+            "Einheit": "g",
+            "Kochzeit": 10
+        }
+    ],
+    "Stopfhopfen": [
+        {
+            "Sorte": "Motueka",
+            "Menge": 120
+        }
+    ],
+    "WeitereZutatGaerung": [
+        {
+            "Name": "Limetten (Schale und Saft)",
+            "Menge": 6,
+            "Einheit": "St\u00fcck"
+        },
+        {
+            "Name": "Zitronen (Schale und Saft)",
+            "Menge": 3,
+            "Einheit": "St\u00fcck"
+        }
+    ],
+    "Hefe": "WLP940 Mexican Lager",
+    "Gaertemperatur": "12",
+    "Endvergaerungsgrad": 75,
+    "Karbonisierung": 5,
+    "Anmerkung_Autor": "Stopfhopfen, Limetten und Zitronen f\u00fcr 2 Tage bei Lagertemperatur ziehen lassen.\r\nAufgrund des hohen Flockenanteils k\u00f6nnten Reisflocken beim L\u00e4utern helfen. \r\nSalzgehalt ist entscheidend bei dem Bier! Lieber tief ansetzen und nachher aufsalzen beim Lagern, bis zum gew\u00fcnschten Geschmack.\r\n"
+}

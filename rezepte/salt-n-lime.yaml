@@ -1,0 +1,72 @@
+# Importiert aus Salt_n_Lime.json – Originalrezept, nicht von Hand ändern.
+name: Salt n' Lime
+sorte: '...außer Kategorie'
+autor: Thogeback
+quelle: www.maischemalzundmehr.de
+datum: 22.03.2024
+beschreibung: Das Siegerbier des Kreativwettbewerbs der 7. Deutschen Meisterschaft der Hobbybrauer. Spritzig
+  und fruchtig - das perfekte Sommerbier!
+anmerkung: "Stopfhopfen, Limetten und Zitronen für 2 Tage bei Lagertemperatur ziehen lassen.\nAufgrund\
+  \ des hohen Flockenanteils könnten Reisflocken beim Läutern helfen. \nSalzgehalt ist entscheidend bei\
+  \ dem Bier! Lieber tief ansetzen und nachher aufsalzen beim Lagern, bis zum gewünschten Geschmack."
+ausschlag_l: 60.0
+sha: 67.0
+stammwuerze: 11.9
+ibu: 22.0
+ebc: 7.0
+alkohol: 4.7
+restextrakt: 3.0
+co2: 5.0
+malze:
+- name: Pilsner Malz
+  kg: 8.5
+- name: Maisflocken
+  kg: 2.25
+- name: Caramalz Hell
+  kg: 0.5
+maischen:
+  form: infusion
+  hauptguss_l: 40.0
+  einmaisch_c: 57.0
+  rasten:
+  - c: 57.0
+    min: 5.0
+  - c: 63.0
+    min: 40.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 38.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Motueka
+  g: 25.0
+  alpha: 7.9
+  typ: vorderwuerze
+  min: 60.0
+- sorte: Motueka
+  g: 60.0
+  alpha: 7.9
+  typ: kochen
+  min: 10.0
+stopfhopfen:
+- sorte: Motueka
+  g: 120.0
+sonstiges:
+- name: Meersalz
+  menge: 30.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 10.0
+- name: Limetten (Schale und Saft)
+  menge: 6.0
+  einheit: Stück
+  zeitpunkt: gaerung
+- name: Zitronen (Schale und Saft)
+  menge: 3.0
+  einheit: Stück
+  zeitpunkt: gaerung
+hefe: WLP940 Mexican Lager
+gaertemperatur: '12'
+annahmen: []
+import_datei: Salt_n_Lime.json
