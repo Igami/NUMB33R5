@@ -1,0 +1,89 @@
+# Von Hand gepflegte Fassung zum Sud vom 20.09.2021 (Sud 03/2021).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Light Sunset
+sorte: Dunkles Lager
+autor: markus.nogara
+quelle: www.maischemalzundmehr.de
+datum: 02.06.2020
+beschreibung: "Ein Traum von einem Bier. Inspiriert von der belgischen Braukunst. Adaptiert auf den Sommer\
+  \ 2020.\r\n\r\nHard Sunset, DAS rote Lagerbier ist mild gehopft, untergärig vergoren und hat eine sehr\
+  \ hohe drinkability. Sein Anspruch ist einzig und allein, dir zu gefallen. \r\nSein leichter aber ausdrucksstarker\
+  \ Körper kommt bernsteinfarben bis kupferrot daher. Der erste Schluck lässt deine Sinne aufhorchen und\
+  \ das Erlebnis «Bier» neu erfahren. \r\n\r\nErlesene, farbgebende Malze geben ihm seine unverkennbare\
+  \ Farbe. Drei edle Hopfen \r\nschmeicheln deinem Gaumen in einer zurückhaltenden Art. \r\n\r\nAntrunk:\r\
+  \nDas milde Geschmacksprofil im Antrunk mit einer ausgewogenen Restsüsse lassen ein vollmundiges Aromabouquet\
+  \ entstehen. Es erreicht deine Geschmacksrezeptoren in einer vollen Breite, doch ohne wuchtig daherzukommen.\r\
+  \n\r\nSein Bouquet ist voll und erhaben und lässt einen Hauch von lauen Sommerabenden und guten Freundschaften\
+  \ aufkommen.\r\n\r\nDas Bouquet bleibt im Nachtrunk lange erhaltenmund lässt die Vorfreude auf den\r\
+  \nnächsten Schluck langsam -aber konstant entstehen."
+anmerkung: 'PH_Wert Maische nach 15 min:  5.3 (sonst korrigieren)'
+ausschlag_l: 28.0
+sha: 59.0
+stammwuerze: 7.3
+ibu: 16.9
+ebc: null
+alkohol: null
+restextrakt: null
+co2: 5.5
+malze:
+- name: Münchner Malz
+  kg: 1.51
+- name: Carared
+  kg: 0.937
+- name: Weizenmalz hell
+  kg: 0.75
+- name: Sauermalz
+  kg: 0.128
+- name: Caramünch
+  kg: 0.105
+maischen:
+  form: infusion
+  hauptguss_l: 19.5
+  einmaisch_c: 69.0
+  rasten:
+  - c: 65.0
+    min: 60.0
+  - c: 72.0
+    min: 10.0
+  abmaisch_c: 72.0
+  nachguss_l: 32.0
+kochzeit_min: 80.0
+hopfen:
+- sorte: Amarillo
+  g: 11.0
+  alpha: 8.9
+  typ: kochen
+  min: 80.0
+- sorte: Vic Secret
+  g: 3.0
+  alpha: 15.5
+  typ: kochen
+  min: 80.0
+- sorte: Amarillo
+  g: 4.0
+  alpha: 8.9
+  typ: kochen
+  min: 10.0
+- sorte: Styrian Goldings
+  g: 4.0
+  alpha: 3.3
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moss
+  menge: 6.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: W34/70
+gaertemperatur: 9-10
+annahmen: []
+import_datei: Hard_Sunset.json
+aenderungen:
+- 'Leichte Fassung von „Hard Sunset“: mit MMuM von 150 L auf 28 L Ausschlagwürze bei 59 % Sudhausausbeute
+  umgerechnet, aber ohne Tafel- und Candiszucker (nicht notiert; die gemessene Stammwürze passt nur ohne).'
+- 'Schüttung: Best Red X und Caraamber ersetzt durch Münchner 1510 g, Carared 937 g (statt 220 g), Caramünch
+  105 g und Sauermalz 128 g.'
+- Hauptguss 19,5 L, Nachguss 32 L. Hopfen, Rasten, Irish Moss und Hefe sind nicht notiert und aus der
+  Umrechnung übernommen.

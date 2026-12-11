@@ -1,0 +1,90 @@
+# Importiert aus Hard_Sunset.json – Originalrezept, nicht von Hand ändern.
+name: Hard Sunset
+sorte: Dunkles Lager
+autor: markus.nogara
+quelle: www.maischemalzundmehr.de
+datum: 02.06.2020
+beschreibung: "Ein Traum von einem Bier. Inspiriert von der belgischen Braukunst. Adaptiert auf den Sommer\
+  \ 2020.\r\n\r\nHard Sunset, DAS rote Lagerbier ist mild gehopft, untergärig vergoren und hat eine sehr\
+  \ hohe drinkability. Sein Anspruch ist einzig und allein, dir zu gefallen. \r\nSein leichter aber ausdrucksstarker\
+  \ Körper kommt bernsteinfarben bis kupferrot daher. Der erste Schluck lässt deine Sinne aufhorchen und\
+  \ das Erlebnis «Bier» neu erfahren. \r\n\r\nErlesene, farbgebende Malze geben ihm seine unverkennbare\
+  \ Farbe. Drei edle Hopfen \r\nschmeicheln deinem Gaumen in einer zurückhaltenden Art. \r\n\r\nAntrunk:\r\
+  \nDas milde Geschmacksprofil im Antrunk mit einer ausgewogenen Restsüsse lassen ein vollmundiges Aromabouquet\
+  \ entstehen. Es erreicht deine Geschmacksrezeptoren in einer vollen Breite, doch ohne wuchtig daherzukommen.\r\
+  \n\r\nSein Bouquet ist voll und erhaben und lässt einen Hauch von lauen Sommerabenden und guten Freundschaften\
+  \ aufkommen.\r\n\r\nDas Bouquet bleibt im Nachtrunk lange erhaltenmund lässt die Vorfreude auf den\r\
+  \nnächsten Schluck langsam -aber konstant entstehen."
+anmerkung: 'PH_Wert Maische nach 15 min:  5.3 (sonst korrigieren)'
+ausschlag_l: 150.0
+sha: 59.0
+stammwuerze: 15.5
+ibu: 20.0
+ebc: 16.0
+alkohol: 6.3
+restextrakt: 6.25
+co2: 5.5
+malze:
+- name: Best Red X
+  kg: 12.0
+- name: Weizenmalz Hell
+  kg: 4.0
+- name: Cara Red
+  kg: 1.2
+- name: Caraamber
+  kg: 1.2
+maischen:
+  form: infusion
+  hauptguss_l: 105.0
+  einmaisch_c: 69.0
+  rasten:
+  - c: 65.0
+    min: 60.0
+  - c: 72.0
+    min: 10.0
+  abmaisch_c: 72.0
+  nachguss_l: 170.0
+kochzeit_min: 80.0
+hopfen:
+- sorte: Amarillo
+  g: 60.0
+  alpha: 8.9
+  typ: kochen
+  min: 80.0
+- sorte: Vic Secret
+  g: 15.0
+  alpha: 15.5
+  typ: kochen
+  min: 80.0
+- sorte: Amarillo
+  g: 22.0
+  alpha: 8.9
+  typ: kochen
+  min: 10.0
+- sorte: Styrian Goldings
+  g: 24.0
+  alpha: 3.3
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges:
+- name: Tafelzucker
+  menge: 4000.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 20.0
+- name: Candiszucker
+  menge: 500.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 20.0
+- name: Irish Moss
+  menge: 30.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: W34/70
+gaertemperatur: 9-10
+annahmen:
+- '''Endvergaerungsgrad'' 6.25 als Restextrakt in °P gedeutet (= 60 % scheinbarer EVG).'
+import_datei: Hard_Sunset.json

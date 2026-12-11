@@ -1,0 +1,61 @@
+name: Rotkäppchen
+sorte: Nürnberger Rotbier
+status: abgefuellt
+braudatum: '2021-04-04'
+sud: 1
+nummer: 1081
+rezept: rezepte/angepasst/rotkaeppchen.yaml
+hefe: nicht notiert
+gaertemperatur: ''
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 11.9
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2021-04-04'
+    plato: 14.4
+    notiz: 15,0 °Brix (Refraktometer), vermutlich vor High Gravity
+  - datum: '2021-04-05'
+    plato: 11.9
+    notiz: 12,4 °Brix (Refraktometer), vermutlich nach High Gravity
+  - datum: '2021-04-22'
+    plato: 10.1
+    notiz: 11,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2021-04-22'
+    plato: 9.2
+    notiz: 10,6 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2021-04-28'
+    plato: 7.3
+    notiz: 9,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2021-05-23'
+    plato: 4.4
+    notiz: 8,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 4.4
+  abfuelldatum: '2021-05-23'
+  abfuell_l: null
+  zucker_g: null
+  flaschen: []
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Abgefüllte Menge nicht notiert.
+
+  Der Abfall von 15,0 auf 12,4 °Brix über Nacht wird als High Gravity (Verdünnung auf 28 L) gedeutet, nicht notiert. Für den 22.04. stehen zwei Werte auf dem Blatt.

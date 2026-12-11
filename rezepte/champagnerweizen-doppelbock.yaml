@@ -1,0 +1,75 @@
+# Importiert aus Champagnerweizen_Doppelbock.json – Originalrezept, nicht von Hand ändern.
+name: Champagnerweizen-Doppelbock
+sorte: Weizenbock
+autor: Hopfenflüsterer
+quelle: www.maischemalzundmehr.de
+datum: 05.07.2020
+beschreibung: Tolles ausgefallenes Bier, eignet sich hervorragend als Alternative beim Sektempfang. Schmeckt
+  ähnlich wie ein Wein-Bier Hybrid, Sektgeschmack wird durch die Sekthefe gut betont. Prickelt sehr angenehm.
+anmerkung: |-
+  Das Rezept wurde von der Seite "meinsudhaus" übernommen und sollte in diesem Archiv auf keinen Fall fehlen.
+
+  Die erste Gärung mit der WB06 wird bis zum Ende der Gäraktivität geführt (ca. 4-5 Tage). Für den ersten Gärungsdurchgang sollte hinsichtlich der Temperatur beachtet werden:
+
+  eine etwas höhere Anstelltemperatur fördert die Esterproduktion, verbessert somit das typische Weißbier-Aroma
+  eine etwas niedriegere Anstelltemperatur führt zu einer langsameren Gärung und somit zu einer besseren Klärung - weniger (inaktive) Weißbierhefe, wenn die Champagnerhefe arbeitet
+  Obtimal wäre eine höhere Anstelltemperatur von 22°C und ein Abkühlen auf ca. 17°C ab dem 3. Tag.
+
+  Je blanker das Jungbier nach der ersten Gärung ist, desto weniger WB06-Hefe nimmt man für die zweite Gärung mit. Auf Grund des hohen zu erwartenden Alkoholgehalts kann es zu Autolyse der WB06 kommen (die Hefezellen platzen auf) und das Weißbier erhält einen unangenehmen hefigen (Geläger-)Geschmack.
+
+  Nachdem Ende der ersten Gärung zieht man vorsichtig das Jungbier in einen 2. Gärbottich ab und gibt für die zweite Gärung die Champagnerhefe hinzu. Die Champagnerhefe ist alkohol-resistenter und vergärt den restlichen Zucker.
+ausschlag_l: 23.0
+sha: 65.0
+stammwuerze: 21.5
+ibu: 14.0
+ebc: 11.0
+alkohol: 8.5
+restextrakt: null
+co2: 5.5
+malze:
+- name: Weizenmalz hell
+  kg: 3.8
+- name: Pilsner Malz
+  kg: 3.5
+- name: Carahell
+  kg: 0.3
+maischen:
+  form: infusion
+  hauptguss_l: 18.0
+  einmaisch_c: 45.0
+  rasten:
+  - c: 55.0
+    min: 10.0
+  - c: 63.0
+    min: 40.0
+  - c: 72.0
+    min: 25.0
+  abmaisch_c: 78.0
+  nachguss_l: 13.0
+kochzeit_min: 75.0
+hopfen:
+- sorte: Perle
+  g: 15.0
+  alpha: 10.0
+  typ: kochen
+  min: 70.0
+- sorte: Mittelfrüh
+  g: 12.0
+  alpha: 8.0
+  typ: kochen
+  min: 5.0
+stopfhopfen: []
+sonstiges:
+- name: Rohrzucker
+  menge: 550.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+- name: Kitzinger Sekt Trockenhefe
+  menge: 10.0
+  einheit: g
+  zeitpunkt: gaerung
+hefe: WB 06
+gaertemperatur: 17-20
+annahmen: []
+import_datei: Champagnerweizen_Doppelbock.json

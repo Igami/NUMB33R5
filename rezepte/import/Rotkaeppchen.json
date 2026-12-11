@@ -1,0 +1,98 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Rotk\u00e4ppchen",
+    "Datum": "16.04.2019",
+    "Sorte": "N\u00fcrnberger Rotbier",
+    "Autor": "scooterama",
+    "Ausschlagwuerze": 20,
+    "Sudhausausbeute": 61.1,
+    "Stammwuerze": 13,
+    "Bittere": 22,
+    "Farbe": 22,
+    "Alkohol": 5,
+    "Kurzbeschreibung": "Fr\u00e4nkisches Rotbier aus verschiedenen Quellen entwickelt. Sch\u00f6ner Rot-Ton und etwas S\u00fc\u00dfe bei geringer Mastigkeit. Deshalb sehr s\u00fcffig. ",
+    "Malze": [
+        {
+            "Name": "Pilsener Malz",
+            "Menge": 2.3,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Wiener Malz",
+            "Menge": 1.2,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Carared",
+            "Menge": 0.43,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Melanoidinmalz",
+            "Menge": 0.43,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 16,
+    "Einmaischtemperatur": 61,
+    "Rasten": [
+        {
+            "Temperatur": 62,
+            "Zeit": 35
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 20
+        },
+        {
+            "Temperatur": 76,
+            "Zeit": 9
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 12,
+    "Kochzeit_Wuerze": 90,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Hallertauer Tradition",
+            "Menge": 5,
+            "Alpha": 6.2,
+            "Zeit": 90,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Magnum",
+            "Menge": 3.7,
+            "Alpha": 15,
+            "Zeit": 70,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Hallertauer Tradition",
+            "Menge": 10,
+            "Alpha": 6.2,
+            "Zeit": 70,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Perle",
+            "Menge": 6,
+            "Alpha": 9.6,
+            "Zeit": 10,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Mittelfr\u00fcher",
+            "Menge": 5,
+            "Alpha": 4.3,
+            "Zeit": 10,
+            "Typ": "Standard"
+        }
+    ],
+    "Hefe": "Danstar Diamond oder W308",
+    "Gaertemperatur": "8",
+    "Karbonisierung": 4.6,
+    "Anmerkung_Autor": "Die Danstar Diamond trockenhefe stammt von der Weihenstephan 308 ab. D.h. auch die WLP838 oder Wyeast 2308 w\u00e4ren geeignete Klassiker.\r\n\r\nWasser wie bei allen UG-Bieren eher sehr weich einstellen - dies tr\u00e4gt auch erheblich zur Rotf\u00e4rbung bei. Ich nehme 80-90% Osmoseumkehrwasser sowohl bei HG als auch NG und f\u00fclle mit sehr hartem Schw\u00e4bische-Albwasser auf. \r\n\r\nIch gebe immer Nachguss, bis ich 1,5 bis 2 Plato unter dem Zielwert bin. Das haut ganz gut hin bis \"Pfanne voll\" mit einer Verdunstungsrate von ca. 15% beim Kochen. Am Ende, d.h. nach dem Kochen sollte es dann Zielstammw\u00fcrze haben. Wenn nicht macht euch nicht verr\u00fcckt, bei mir schwankt das auch immer 0,5 Plato. Schmecken tut das allemal. Der kleine Brauhelfer errechnet die Zugabe von Verd\u00fcnnungswasser, ist aber meistens nicht n\u00f6tig. \r\n\r\nDie W308 (Diamond) kann man sehr kalt anstellen (eher am unteren Ende) und ich bleibe dann meistens bis zum Ende dabei. sEVG bei mir meist 75%\r\n\r\nEmpfehlung: Cold Crash f\u00fcr 36h, abf\u00fcllen (bei Flascheng\u00e4rung) dann Nachg\u00e4rung 2 Tage bei Zimmertemperatur (19-21\u00b0) zum Diacetylabbau, dann wieder bei 8-9\u00b0 in die K\u00fchlung (Faustregel NG so lange, wie die HG). Nach gem\u00fctlichen 8 Wochen in der Reifung bei 0-2\u00b0 ergibt das einen herrlich roten, frischen fr\u00e4nkischen Klassiker. "
+}

@@ -1,0 +1,108 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Hard Sunset",
+    "Datum": "02.06.2020",
+    "Sorte": "Dunkles Lager",
+    "Autor": "markus.nogara",
+    "Ausschlagwuerze": 150,
+    "Sudhausausbeute": 59,
+    "Stammwuerze": 15.5,
+    "Bittere": 20,
+    "Farbe": 16,
+    "Alkohol": 6.3,
+    "Kurzbeschreibung": "Ein Traum von einem Bier. Inspiriert von der belgischen Braukunst. Adaptiert auf den Sommer 2020.\r\n\r\nHard Sunset, DAS rote Lagerbier ist mild gehopft, unterg\u00e4rig vergoren und hat eine sehr hohe drinkability. Sein Anspruch ist einzig und allein, dir zu gefallen. \r\nSein leichter aber ausdrucksstarker K\u00f6rper kommt bernsteinfarben bis kupferrot daher. Der erste Schluck l\u00e4sst deine Sinne aufhorchen und das Erlebnis \u00abBier\u00bb neu erfahren. \r\n\r\nErlesene, farbgebende Malze geben ihm seine unverkennbare Farbe. Drei edle Hopfen \r\nschmeicheln deinem Gaumen in einer zur\u00fcckhaltenden Art. \r\n\r\nAntrunk:\r\nDas milde Geschmacksprofil im Antrunk mit einer ausgewogenen Rests\u00fcsse lassen ein vollmundiges Aromabouquet entstehen. Es erreicht deine Geschmacksrezeptoren in einer vollen Breite, doch ohne wuchtig daherzukommen.\r\n\r\nSein Bouquet ist voll und erhaben und l\u00e4sst einen Hauch von lauen Sommerabenden und guten Freundschaften aufkommen.\r\n\r\nDas Bouquet bleibt im Nachtrunk lange erhaltenmund l\u00e4sst die Vorfreude auf den\r\nn\u00e4chsten Schluck langsam -aber konstant entstehen.\r\n",
+    "Malze": [
+        {
+            "Name": "Best Red X",
+            "Menge": 12,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Weizenmalz Hell",
+            "Menge": 4,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Cara Red",
+            "Menge": 1.2,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Caraamber",
+            "Menge": 1.2,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 105,
+    "Einmaischtemperatur": 69,
+    "Rasten": [
+        {
+            "Temperatur": 65,
+            "Zeit": 60
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 10
+        }
+    ],
+    "Abmaischtemperatur": 72,
+    "Nachguss": 170,
+    "Kochzeit_Wuerze": 80,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Amarillo",
+            "Menge": 60,
+            "Alpha": 8.9,
+            "Zeit": 80,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Vic Secret",
+            "Menge": 15,
+            "Alpha": 15.5,
+            "Zeit": 80,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Amarillo",
+            "Menge": 22,
+            "Alpha": 8.9,
+            "Zeit": 10,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Styrian Goldings",
+            "Menge": 24,
+            "Alpha": 3.3,
+            "Zeit": 10,
+            "Typ": "Standard"
+        }
+    ],
+    "Gewuerze_etc": [
+        {
+            "Name": "Tafelzucker",
+            "Menge": 4000,
+            "Einheit": "g",
+            "Kochzeit": 20
+        },
+        {
+            "Name": "Candiszucker",
+            "Menge": 500,
+            "Einheit": "g",
+            "Kochzeit": 20
+        },
+        {
+            "Name": "Irish Moss",
+            "Menge": 30,
+            "Einheit": "g",
+            "Kochzeit": 15
+        }
+    ],
+    "Hefe": "W34\/70",
+    "Gaertemperatur": "9-10",
+    "Endvergaerungsgrad": 6.25,
+    "Karbonisierung": 5.5,
+    "Anmerkung_Autor": "PH_Wert Maische nach 15 min:  5.3 (sonst korrigieren)"
+}

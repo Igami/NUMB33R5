@@ -1,0 +1,92 @@
+# Von Hand gepflegte Fassung zum Sud vom 04.04.2021 (Sud 01/2021).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Rotkäppchen
+sorte: Nürnberger Rotbier
+autor: scooterama
+quelle: www.maischemalzundmehr.de
+datum: 16.04.2019
+beschreibung: Fränkisches Rotbier aus verschiedenen Quellen entwickelt. Schöner Rot-Ton und etwas Süße
+  bei geringer Mastigkeit. Deshalb sehr süffig.
+anmerkung: "Die Danstar Diamond trockenhefe stammt von der Weihenstephan 308 ab. D.h. auch die WLP838\
+  \ oder Wyeast 2308 wären geeignete Klassiker.\n\nWasser wie bei allen UG-Bieren eher sehr weich einstellen\
+  \ - dies trägt auch erheblich zur Rotfärbung bei. Ich nehme 80-90% Osmoseumkehrwasser sowohl bei HG\
+  \ als auch NG und fülle mit sehr hartem Schwäbische-Albwasser auf. \n\nIch gebe immer Nachguss, bis\
+  \ ich 1,5 bis 2 Plato unter dem Zielwert bin. Das haut ganz gut hin bis \"Pfanne voll\" mit einer Verdunstungsrate\
+  \ von ca. 15% beim Kochen. Am Ende, d.h. nach dem Kochen sollte es dann Zielstammwürze haben. Wenn nicht\
+  \ macht euch nicht verrückt, bei mir schwankt das auch immer 0,5 Plato. Schmecken tut das allemal. Der\
+  \ kleine Brauhelfer errechnet die Zugabe von Verdünnungswasser, ist aber meistens nicht nötig. \n\n\
+  Die W308 (Diamond) kann man sehr kalt anstellen (eher am unteren Ende) und ich bleibe dann meistens\
+  \ bis zum Ende dabei. sEVG bei mir meist 75%\n\nEmpfehlung: Cold Crash für 36h, abfüllen (bei Flaschengärung)\
+  \ dann Nachgärung 2 Tage bei Zimmertemperatur (19-21°) zum Diacetylabbau, dann wieder bei 8-9° in die\
+  \ Kühlung (Faustregel NG so lange, wie die HG). Nach gemütlichen 8 Wochen in der Reifung bei 0-2° ergibt\
+  \ das einen herrlich roten, frischen fränkischen Klassiker."
+ausschlag_l: 28.0
+sha: 61.0
+stammwuerze: 13.0
+ibu: 21.2
+ebc: null
+alkohol: null
+restextrakt: null
+co2: 4.6
+malze:
+- name: Pilsner Malz
+  kg: 2.9
+- name: Wiener Malz
+  kg: 1.68
+- name: Münchner Malz
+  kg: 0.56
+- name: Carared
+  kg: 0.506
+- name: Sauermalz
+  kg: 0.32
+maischen:
+  form: infusion
+  hauptguss_l: 22.4
+  einmaisch_c: 61.0
+  rasten:
+  - c: 62.0
+    min: 35.0
+  - c: 72.0
+    min: 20.0
+  - c: 76.0
+    min: 9.0
+  abmaisch_c: 78.0
+  nachguss_l: 16.8
+kochzeit_min: 90.0
+hopfen:
+- sorte: Hallertauer Tradition
+  g: 6.0
+  alpha: 7.0
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Magnum
+  g: 6.0
+  alpha: 12.7
+  typ: kochen
+  min: 70.0
+- sorte: Hallertauer Tradition
+  g: 12.0
+  alpha: 7.0
+  typ: kochen
+  min: 70.0
+- sorte: Perle
+  g: 10.0
+  alpha: 7.7
+  typ: kochen
+  min: 10.0
+- sorte: Mittelfrüher
+  g: 6.0
+  alpha: 4.9
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges: []
+hefe: Danstar Diamond oder W308
+gaertemperatur: '8'
+annahmen: []
+import_datei: Rotkaeppchen.json
+aenderungen:
+- Notiert sind 20 L bei 61 % Sudhausausbeute; Schüttung und Hopfen entsprechen aber rund dem 1,4-Fachen,
+  also 28 L. Wassermengen entsprechend × 1,4, Rasten, Hopfenzeiten und Hefe aus dem Rezept übernommen.
+- 'Schüttung: Melanoidinmalz durch Münchner ersetzt, 320 g Pilsner durch Sauermalz; Carared 506 g.'
+- Hopfen nach Alphasäure angepasst.

@@ -1,0 +1,52 @@
+name: Champagnerweizen-Doppelbock
+sorte: Weizenbock
+status: abgefuellt
+braudatum: '2021-05-24'
+sud: 2
+nummer: 1318
+rezept: rezepte/angepasst/champagnerweizen-doppelbock.yaml
+hefe: WB-06, dann CBC-1
+gaertemperatur: 17-20
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 22.7
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2021-05-24'
+    plato: 22.7
+    notiz: 23,6 °Brix (Refraktometer)
+  - datum: '2021-05-27'
+    plato: 9.9
+    notiz: 15,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; Cold Crash auf 1 °C
+  - datum: '2021-06-04'
+    plato: 7.0
+    notiz: 14,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; 251 g Zucker zugegeben
+  restextrakt: 7.0
+  abfuelldatum: '2021-06-04'
+  abfuell_l: null
+  zucker_g: 251
+  flaschen: []
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  27.05.: Cold Crash auf 1 °C. 30.05.: zusätzlich CBC-1 zugegeben.
+
+  Abfülldatum 04.06. aus der Zuckergabe geschlossen, Menge nicht notiert.
