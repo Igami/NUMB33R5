@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brauprotokoll {{ r.name }}</title>
+<style>
+  @page { size: A4; margin: 12mm 12mm 12mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Liberation Sans", Arial, sans-serif; font-size: 9.5pt; color: #000; margin: 0; }
+  .blatt { max-width: 186mm; margin: 0 auto; }
+  h1 { font-family: "Liberation Serif", serif; font-size: 18pt; margin: 0; }
+  h2 { font-size: 10.5pt; margin: 4mm 0 1.5mm; padding-bottom: .5mm; border-bottom: 1.2pt solid #000;
+       text-transform: uppercase; letter-spacing: .04em; break-after: avoid; }
+  .kopf { display: flex; justify-content: space-between; align-items: flex-end; gap: 4mm; }
+  .kopf .meta { text-align: right; font-size: 9pt; }
+  .eck { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; border: .6pt solid #000; margin-top: 2mm; }
+  .eck div { padding: 1mm 1.5mm; border-right: .6pt solid #000; }
+  .eck div:last-child { border-right: 0; }
+  .eck b { display: block; font-size: 7pt; text-transform: uppercase; color: #444; font-weight: normal; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: .6pt solid #000; padding: .8mm 1.5mm; text-align: left; vertical-align: middle; height: 6.5mm; }
+  th { font-size: 7.5pt; font-weight: normal; text-transform: uppercase; color: #333; background: #eee; height: auto; }
+  td.soll { width: 34%; }
+  td.ist { background: #fff; }
+  td.z { text-align: right; white-space: nowrap; }
+  .hinweis { font-size: 7.5pt; color: #444; }
+  .zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .box { border: .6pt solid #000; min-height: 22mm; padding: 1mm 1.5mm; }
+  .check { display: inline-block; width: 3mm; height: 3mm; border: .6pt solid #000; vertical-align: -.4mm; margin-right: 1mm; }
+  .seitenumbruch { break-before: page; }
+  .klein td, .klein th { height: 6mm; }
+  @media screen { body { background: #ddd; } .blatt { background: #fff; padding: 12mm; margin: 6mm auto; } }
+</style>
+</head>
+<body>
+<div class="blatt">
+
+<div class="kopf">
+  <div>
+    <h1>{{ r.name }}</h1>
+    <div>{{ r.sorte }}{% if r.autor %} · Rezept: {{ r.autor }}{% endif %}{% if r.quelle %} ({{ r.quelle }}){% endif %}</div>
+  </div>
+  <div class="meta">
+    Sud-Nr. <b>{{ "%02d"|format(bier.sud) if bier and bier.sud else "____" }}</b> &nbsp;
+    Braudatum <b>{{ datum or "__________" }}</b><br>
+    #ℕUMB33R5 Brauprotokoll
+  </div>
+</div>
+
+<div class="eck">
+  <div><b>Ausschlag</b>{{ zahl(r.ausschlag_l) }} L</div>
+  <div><b>Stammwürze</b>{{ zahl(r.stammwuerze) }} °P</div>
+  <div><b>Bittere</b>{{ zahl(k.ibu, 0) }} IBU</div>
+  <div><b>Farbe</b>{{ zahl(k.ebc, 0) if k.ebc else "–" }} EBC</div>
+  <div><b>Alkohol</b>{{ zahl(k.alkohol) if k.alkohol else "–" }} %</div>
+  <div><b>SHA</b>{{ zahl(r.sha, 0) }} %</div>
+</div>
+
+<h2>Zutaten bereitlegen</h2>
+<div class="zwei">
+  <table>
+    <tr><th>Malz</th><th class="z">kg</th><th>✓</th></tr>
+    {% for m in r.malze %}<tr><td>{{ m.name }}</td><td class="z">{{ zahl(m.kg, 2) }}</td><td style="width:8mm"></td></tr>{% endfor %}
+    <tr><td><b>Summe</b></td><td class="z"><b>{{ zahl(schuettung, 2) }}</b></td><td></td></tr>
+  </table>
+  <table>
+    <tr><th>Hopfen / Hefe / Sonstiges</th><th class="z">Menge</th><th>✓</th></tr>
+    {% for h in hopfen_summe %}<tr><td>{{ h.name }}{% if h.alpha %} <span class="hinweis">α {{ zahl(h.alpha) }} %</span>{% endif %}</td><td class="z">{{ zahl(h.g, 0) }} g</td><td style="width:8mm"></td></tr>{% endfor %}
+    <tr><td>Hefe {{ r.hefe }}</td><td class="z">{{ r.hefe_packungen or 1 }} Pck.</td><td></td></tr>
+    {% for s in r.sonstiges %}<tr><td>{{ s.name }}</td><td class="z">{{ zahl(s.menge, 1) }} {{ s.einheit }}</td><td></td></tr>{% endfor %}
+  </table>
+</div>
+
+<h2>Maischen</h2>
+<table>
+  <tr><th></th><th>Soll</th><th>Ist</th></tr>
+  <tr><td>Hauptguss</td><td class="soll">{{ zahl(r.maischen.hauptguss_l) }} L</td><td class="ist">L &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; °C &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pH</td></tr>
+  <tr><td>Einmaischen</td><td class="soll">{{ zahl(r.maischen.einmaisch_c, 0) }} °C</td><td class="ist">Uhrzeit</td></tr>
+</table>
+<table style="margin-top:1.5mm">
+  <tr><th style="width:12%">Rast</th><th style="width:22%">Soll</th><th>Beginn</th><th>Temp. Ist</th><th>Ende</th><th>Jodprobe / Notiz</th></tr>
+  {% for rast in r.maischen.rasten %}<tr><td>{{ loop.index }}</td><td>{{ zahl(rast.c, 0) }} °C · {{ zahl(rast.min, 0) }} min</td><td></td><td></td><td></td><td></td></tr>{% endfor %}
+  <tr><td>Abmaischen</td><td>{{ zahl(r.maischen.abmaisch_c, 0) }} °C</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>Läutern</h2>
+<table>
+  <tr><th></th><th>Soll</th><th>Ist</th></tr>
+  <tr><td>Nachguss</td><td class="soll">{{ zahl(r.maischen.nachguss_l) }} L · 78 °C</td><td class="ist">L &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; °C</td></tr>
+  <tr><td>Vorderwürze</td><td class="soll"></td><td class="ist">°P</td></tr>
+  <tr><td>Pfannevollwürze</td><td class="soll">{% if r.pfannevoll_l %}{{ zahl(r.pfannevoll_l) }} L{% endif %}</td><td class="ist">L &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; °P</td></tr>
+</table>
+
+<h2>Kochen · {{ zahl(r.kochzeit_min, 0) }} min</h2>
+<table>
+  <tr><th>Gabe</th><th>Hopfen / Zutat</th><th class="z">Menge</th><th class="z">Alpha %</th><th>gegeben um</th></tr>
+  {% for h in r.hopfen %}<tr>
+    <td>{% if h.typ == "vorderwuerze" %}Vorderwürze{% elif h.typ == "whirlpool" %}Whirlpool{% else %}{{ zahl(h.min, 0) }} min vor Ende{% endif %}</td>
+    <td>{{ h.sorte }}</td><td class="z">{{ zahl(h.g, 0) }} g</td><td class="z">{{ zahl(h.alpha) if h.alpha else "" }}</td><td></td></tr>{% endfor %}
+  {% for s in r.sonstiges if s.zeitpunkt == "kochen" %}<tr><td>{{ zahl(s.min, 0) }} min vor Ende</td><td>{{ s.name }}</td><td class="z">{{ zahl(s.menge, 1) }} {{ s.einheit }}</td><td></td><td></td></tr>{% endfor %}
+  <tr><td>Kochbeginn</td><td colspan="4"></td></tr>
+</table>
+
+<h2>Ausschlagen &amp; Anstellen</h2>
+<table>
+  <tr><th></th><th>Soll</th><th>Ist</th></tr>
+  <tr><td>Ausschlagwürze</td><td class="soll">{{ zahl(r.ausschlag_l) }} L · {{ zahl(r.stammwuerze) }} °P</td><td class="ist">L &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; °P</td></tr>
+  <tr><td>Anstellen</td><td class="soll">{{ r.hefe }} · {{ r.gaertemperatur }} °C</td><td class="ist">°C &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Uhrzeit &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Charge</td></tr>
+</table>
+
+<div class="seitenumbruch"></div>
+<div class="kopf"><div><h1 style="font-size:14pt">{{ r.name }} – Gärung &amp; Abfüllung</h1></div>
+  <div class="meta">Sud-Nr. <b>{{ "%02d"|format(bier.sud) if bier and bier.sud else "____" }}</b></div></div>
+
+<h2>Gärverlauf · Ziel {{ r.gaertemperatur }} °C{% if r.restextrakt %} · Restextrakt ≈ {{ zahl(r.restextrakt) }} °P{% endif %}</h2>
+<table class="klein">
+  <tr><th style="width:16%">Datum</th><th style="width:10%">Uhrzeit</th><th style="width:11%">Temp. °C</th><th style="width:13%">°P / SG</th><th>Notiz (Kräusen, Geruch, Stopfen …)</th></tr>
+  {% for i in range(18) %}<tr><td></td><td></td><td></td><td></td><td></td></tr>{% endfor %}
+</table>
+
+{% if r.stopfhopfen or gaer_sonstiges %}
+<h2>Stopfen / Zugaben Gärung</h2>
+<table>
+  <tr><th>Zutat</th><th class="z">Menge</th><th>gegeben am</th><th>entnommen am</th></tr>
+  {% for h in r.stopfhopfen %}<tr><td>{{ h.sorte }}</td><td class="z">{{ zahl(h.g, 0) }} g</td><td></td><td></td></tr>{% endfor %}
+  {% for s in gaer_sonstiges %}<tr><td>{{ s.name }}</td><td class="z">{{ zahl(s.menge, 1) }} {{ s.einheit }}</td><td></td><td></td></tr>{% endfor %}
+</table>
+{% endif %}
+
+<h2>Abfüllen</h2>
+<table>
+  <tr><th></th><th>Soll</th><th>Ist</th></tr>
+  <tr><td>Datum</td><td class="soll"></td><td class="ist"></td></tr>
+  <tr><td>Restextrakt</td><td class="soll">{% if r.restextrakt %}≈ {{ zahl(r.restextrakt) }} °P{% endif %}</td><td class="ist">°P</td></tr>
+  <tr><td>Jungbier</td><td class="soll"></td><td class="ist">L</td></tr>
+  <tr><td>Zucker (Karbonisierung)</td><td class="soll">{% if k.zucker_g_pro_l %}{{ zahl(k.zucker_g_pro_l) }} g/L für {{ zahl(r.co2) }} g/L CO₂ ({{ zahl(k.zucker_g, 0) }} g bei {{ zahl(r.ausschlag_l) }} L){% endif %}</td><td class="ist">g</td></tr>
+  <tr><td>Flaschen</td><td class="soll"></td><td class="ist">× 0,33 L &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; × 0,5 L &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; × ___ L</td></tr>
+</table>
+
+<h2>Notizen</h2>
+<div class="box" style="min-height:40mm"></div>
+<p class="hinweis">Ist-Werte danach in <code>data/biere/…yaml</code> unter <code>messwerte:</code> eintragen (gleiche Reihenfolge wie hier).
+  Erzeugt {{ heute }} aus {{ quelle }}.</p>
+
+</div>
+</body>
+</html>

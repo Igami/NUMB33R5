@@ -1,0 +1,24 @@
+site_name: "#ℕUMB33R5 Hausbrauerei"
+site_description: Brauplanung, Rezepte, Zutatendepot und Ausrüstung
+docs_dir: docs
+theme:
+  name: material
+  language: de
+  palette:
+    - scheme: default
+      primary: amber
+      toggle: {icon: material/weather-night, name: Dunkel}
+    - scheme: slate
+      primary: amber
+      toggle: {icon: material/weather-sunny, name: Hell}
+  features: [navigation.instant, navigation.top, search.suggest]
+markdown_extensions:
+  - attr_list
+  - tables
+  - admonition
+nav:
+  - Start: index.md
+  - Biere: biere/index.md
+  - Rezepte: rezepte/index.md
+  - Zutatendepot: lager.md
+  - Ausrüstung: ausruestung.md
