@@ -1,0 +1,79 @@
+# Von Hand gepflegte Fassung zum Sud vom 26.06.2022 (Sud 04/2022).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Triticum Wormatia Crystallus (Sud 04/2022)
+sorte: Helles Hefeweizen
+autor: Gambrinus zu Borbetomagus
+quelle: www.maischemalzundmehr.de
+datum: 29.11.2012
+beschreibung: Dieses Weizenbier zielt auf Bananenaromen ab. Auch für jeden Anfänger ein schönes Weizen,
+  das mit Sicherheit gelingt.
+anmerkung: Das Maischverfahren wurde einfach gehalten, mit ansteigender Infusion. Die Weizenrast wurde
+  bewußt weg gelassen, um wenig bis keine Nelkenaroman zu produzieren. Alles Banane... Ihr werdet schon
+  in der HG einen starken Bananengeruch bemerken. Wenn ihr dann einmal probiert, bekommt ihr das volle
+  Bananenbrett, fast schon zuviel. Das wird sich aber nach der NG ein wenig legen. Deutliche Bananenester
+  werdet ihr dennoch schmecken können, genau richtig dosiert. Rundum ein süffiges Weizen das jedem schmeckt,
+  auch meine Frau ist begesitert. Mein bisher bestes Weizen.
+ausschlag_l: 28.0
+sha: 54.0
+stammwuerze: 13.0
+ibu: 15.9
+ebc: null
+alkohol: null
+restextrakt: null
+co2: 6.5
+malze:
+- name: Weizenmalz hell
+  kg: 3.5
+- name: Wiener Malz
+  kg: 1.75
+- name: Pilsner Malz
+  kg: 1.03
+- name: Sauermalz
+  kg: 0.72
+maischen:
+  form: infusion
+  hauptguss_l: 28.0
+  einmaisch_c: 57.0
+  rasten:
+  - c: 55.0
+    min: 15.0
+  - c: 62.0
+    min: 50.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 21.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Saphir
+  g: 37.4
+  alpha: 4.1
+  typ: kochen
+  min: 90.0
+- sorte: Saphir
+  g: 19.9
+  alpha: 4.1
+  typ: kochen
+  min: 15.0
+- sorte: Saphir
+  g: 17.5
+  alpha: 4.1
+  typ: kochen
+  min: 0.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moss
+  menge: 5.6
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: M20
+gaertemperatur: 20-22
+annahmen: []
+import_datei: Triticum_Wormatia.json
+aenderungen:
+- Von 24 L / 54,1 % auf 28 L Ausschlagwürze bei 54 % Sudhausausbeute umgerechnet; Wassermengen, Rasten
+  und Kochzeiten sind nicht notiert und daraus übernommen.
+- 'Schüttung: 720 g Pilsner durch Sauermalz ersetzt.'
+- 'Saphir mit 4,1 % Alpha: 37,4 g, 19,9 g und 17,5 g.'
+- Irish Moss 5,6 g (15 min) ergänzt; Hefe M20 statt WLP300.
