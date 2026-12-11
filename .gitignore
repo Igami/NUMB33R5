@@ -7,3 +7,6 @@ site/
 docs/
 .~lock.*#
 build/
+
+# Rezepte anderer Autoren, nur zur privaten Auswertung – nicht veröffentlichen
+mmum-archiv/
