@@ -7,7 +7,7 @@ from pathlib import Path
 from . import berechnung as b
 from . import daten, lager
 
-STATUS = ("idee", "geplant", "gebraut", "abgefuellt", "getrunken")
+STATUS = ("idee", "geplant", "gebraut", "abgefuellt", "getrunken", "vernichtet")
 
 
 def messwerte_vorlage() -> dict:

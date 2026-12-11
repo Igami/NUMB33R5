@@ -12,7 +12,7 @@ from .bier import STATUS, alle, rezept_von, werte
 
 HOPFEN_PLAN = {"vorderwuerze": "Vorderwürze", "aroma": "Aroma", "stopfen": "Stopfen"}
 STATUS_TEXT = {"idee": "💡 Idee", "geplant": "📅 geplant", "gebraut": "🍺 gebraut",
-               "abgefuellt": "🍾 abgefüllt", "getrunken": "✅ getrunken"}
+               "abgefuellt": "🍾 abgefüllt", "getrunken": "✅ getrunken", "vernichtet": "🗑 vernichtet"}
 
 
 MESSWERTE = {
