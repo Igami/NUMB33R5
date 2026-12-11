@@ -28,13 +28,13 @@ messwerte:
     plato: 16.5
     notiz: 17,2 °Brix (Refraktometer)
   - datum: '2024-02-09'
-    plato: 8.9
+    plato: 12.9
     notiz: 14,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
   - datum: '2024-02-10'
-    plato: 6.6
+    plato: 8.6
     notiz: 12,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
   - datum: '2024-02-11'
-    plato: 5.9
+    plato: 7.3
     notiz: 11,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; Kakao-Nibs zugegeben
   - datum: '2024-02-18'
     c: 7.5

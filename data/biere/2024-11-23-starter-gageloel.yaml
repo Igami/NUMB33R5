@@ -28,10 +28,10 @@ messwerte:
     plato: 10.2
     notiz: 10,6 °Brix (Refraktometer)
   - datum: '2024-11-26'
-    plato: 3.6
+    plato: 3.8
     notiz: 6,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
   - datum: '2024-12-27'
-    plato: 3.4
+    plato: 3.5
     notiz: 6,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
   - datum: '2024-12-29'
     plato: 3.3

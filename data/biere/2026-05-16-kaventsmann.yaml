@@ -33,16 +33,16 @@ messwerte:
     plato: 24.8
     notiz: 25,8 °Brix (Refraktometer)
   - datum: '2026-05-20'
-    plato: 10.3
+    plato: 13.5
     notiz: 18,6 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt
   - datum: '2026-05-23'
-    plato: 8.2
+    plato: 9.5
     notiz: 16,0 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt; auf 1 °C eingestellt
   - datum: '2026-05-25'
-    plato: 8.2
+    plato: 9.5
     notiz: 16,0 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt; gestopft mit 120 g Summit
   - datum: '2026-05-28'
-    plato: 8.2
+    plato: 9.5
     notiz: 16,0 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt; auf 3 °C eingestellt, ins Fass
       auf 80 g Cognacfass-Holzchips
   - datum: '2026-10-25'
