@@ -1,0 +1,86 @@
+# Importiert aus Schleich_di.json – Originalrezept, nicht von Hand ändern.
+name: Schleich di, du Oaschloch!
+sorte: Wiener Lager
+autor: hopload
+quelle: www.maischemalzundmehr.de
+datum: 01.11.2022
+beschreibung: Sehr süffiges, malzbetontes bersteinfarbenes Lager mit toastigen und leicht karamelligen
+  Malznoten sowie ausgeglichener und runder Bittere.
+anmerkung: |-
+  Malz:
+  Ich empfehle Wiener Malz mit toastigem Geschmack, z.B. Ireks.
+
+
+  Hefe: Generell bietet sich jede eher malzbetonte Lagerhefe an. Entweder mit frischer Erntehefe oder großem dekantiertem Starter anstellen bei 9-10 Grad. Gegen Ende der Gärung Temperatur auf ca. 18 Grad kommen lassen und für 3 Tage dort belassen, danach Cold Crash und Abfüllung.
+
+  Wasser:
+  Ziel sind ca. 80ppm Sulfat und 60ppm Chlorid bei ~0 Restalkalität. Maische pH sollte ca 5.35 betragen.
+
+  Mein Wasserprofil beträgt: 80ppm Sulfat, 60ppm Chlorid, 75ppm Calcium, 3ppm Magnesium, 12ppm Natrium, 70ppm Hydrogencarbonat.
+
+  Bei zu hartem Wasser sollte entsalzt/teilentsalzt werden oder mit destilliertem Wasser verschnitten werden.
+
+  Prozess: Für dieses Rezept bietet sich auch eine einfache Dekoktion an. Dafür nach der ersten Rast 1/3 Dickmaische ziehen und ca. 15 Minuten kochen und dann wieder zur Maische hinzugeben.
+
+  Nach dem Kochen zügig runterkühlen.
+
+  Ich habe das Bier in einer rezirkulierten 1 Kessel BIAB Anlage gebraut und nach dem auspressen des Maischesacks den Sack nochmal mit 5 Liter Nachguss in einem Eimer gemischt um die Ausbeute zu erhöhen.
+
+
+  Das Bier kann eine Lagerung von 6 Wochen vertragen, schmeckt aber auch schon nach 2-3 Wochen sehr gut.
+
+  Link zu Brewfather: https://share.brewfather.app/NYPr9gaWXSrXHo
+ausschlag_l: 23.0
+sha: 59.0
+stammwuerze: 12.7
+ibu: 29.0
+ebc: 18.0
+alkohol: 5.3
+restextrakt: 2.8
+co2: 4.8
+malze:
+- name: Wiener Malz
+  kg: 4.7
+- name: Melanoidin
+  kg: 0.25
+- name: Caraaroma (400 EBC)
+  kg: 0.06
+maischen:
+  form: infusion
+  hauptguss_l: 25.1
+  einmaisch_c: 66.0
+  rasten:
+  - c: 63.0
+    min: 25.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 72.0
+  nachguss_l: 5.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Saaz (DE)
+  g: 30.0
+  alpha: 4.0
+  typ: kochen
+  min: 70.0
+- sorte: Herkules
+  g: 7.0
+  alpha: 16.4
+  typ: kochen
+  min: 70.0
+- sorte: Saaz (DE)
+  g: 15.0
+  alpha: 4.0
+  typ: kochen
+  min: 10.0
+- sorte: Saaz (DE)
+  g: 20.0
+  alpha: 4.0
+  typ: kochen
+  min: 0.0
+stopfhopfen: []
+sonstiges: []
+hefe: Imperial L26 Pilgrimage (Andechser Stamm)
+gaertemperatur: '10'
+annahmen: []
+import_datei: Schleich_di.json

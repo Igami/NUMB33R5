@@ -1,0 +1,57 @@
+name: Schleich di
+sorte: Wiener Lager
+status: abgefuellt
+braudatum: '2023-11-12'
+sud: 5
+nummer: 1738
+rezept: rezepte/angepasst/schleich-di-du-oaschloch.yaml
+hefe: WLP802
+gaertemperatur: '10'
+anlass: ''
+messwerte:
+  hauptguss_l: 24
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 13
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 13.1
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2023-11-12'
+    plato: 13.1
+    notiz: 13,6 °Brix (Refraktometer), nach High Gravity
+  - datum: '2023-11-14'
+    plato: 12.5
+    notiz: 13,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2023-11-16'
+    plato: 12.1
+    notiz: 13,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2023-12-14'
+    plato: 3.8
+    notiz: 7,6 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 3.8
+  abfuelldatum: '2023-12-15'
+  abfuell_l: 23
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 69
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  High Gravity: 5 L Wasser zugegeben, 16,6 → 13,6 °Brix (daraus rund 27,7 L).
+
+  Flaschenzahl aus 23 L ÷ 330 ml berechnet.

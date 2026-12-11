@@ -1,0 +1,61 @@
+# Importiert aus Postillion_Alt.json – Originalrezept, nicht von Hand ändern.
+name: Postillion Alt
+sorte: Altbier
+autor: Braukommune
+quelle: www.maischemalzundmehr.de
+datum: 20.11.2014
+beschreibung: Angenehm fruchtiges Alt mit feinen Röstaromen.
+anmerkung: ''
+ausschlag_l: 70.0
+sha: 61.1
+stammwuerze: 13.0
+ibu: 40.0
+ebc: 43.0
+alkohol: 4.5
+restextrakt: 5.7
+co2: 5.0
+malze:
+- name: Münchner Malz
+  kg: 8.2
+- name: Wiener Malz
+  kg: 4.5
+- name: Carared
+  kg: 2.2
+- name: Carafa Spezial II
+  kg: 0.15
+maischen:
+  form: infusion
+  hauptguss_l: 47.0
+  einmaisch_c: 60.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 63.0
+    min: 60.0
+  - c: 73.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 57.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Spalter Select
+  g: 21.7
+  alpha: 6.2
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Herkules
+  g: 43.4
+  alpha: 17.6
+  typ: kochen
+  min: 80.0
+- sorte: Brewers Gold
+  g: 43.4
+  alpha: 7.6
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges: []
+hefe: Colonia (Malzwerkstatt)
+gaertemperatur: '19'
+annahmen: []
+import_datei: Postillion_Alt.json

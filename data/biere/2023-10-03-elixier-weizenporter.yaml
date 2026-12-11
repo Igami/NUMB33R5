@@ -1,0 +1,57 @@
+name: Elixier Weizenporter
+sorte: Porter
+status: abgefuellt
+braudatum: '2023-10-03'
+sud: 4
+nummer: 595
+rezept: rezepte/angepasst/elixier-weizenporter.yaml
+hefe: Danstar Nottingham
+gaertemperatur: '19'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 12.7
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2023-10-03'
+    plato: 12.7
+    notiz: 13,2 °Brix (Refraktometer)
+  - datum: '2023-10-06'
+    plato: 7.2
+    notiz: 9,6 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2023-11-06'
+    plato: 5.0
+    notiz: 8,6 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2023-11-12'
+    plato: 4.6
+    notiz: 8,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 4.6
+  abfuelldatum: '2023-11-12'
+  abfuell_l: 24
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 72
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Karbonisierung: 2,1 bar bei 21 °C, 1 bar bei 7 °C.
+
+  Flaschenzahl aus 24 L ÷ 330 ml berechnet.

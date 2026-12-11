@@ -1,0 +1,66 @@
+# Importiert aus Elixier_Weizenporter.json – Originalrezept, nicht von Hand ändern.
+name: Elixier Weizenporter
+sorte: Robust Porter
+autor: uli74
+quelle: www.maischemalzundmehr.de
+datum: 25.05.2016
+beschreibung: "In Anlehnung an Dicks Elixier, diskutiert auf Hobbybrauer.de\r\n\r\n\r\n\r\nEin Bier schwärzer\
+  \ wie Cola, sämiger hellbrauner Schaum. Geschmacklich einfach WOW!"
+anmerkung: Die Haferflocken (großblättrig, kernig) wurden im Backofen bei 150° C unter gelegentlichem
+  Wenden goldbraun getoastet. Dabei bitte aufpassen, der Übergang vom "Weihnachtsplätzchengeruch" zu brenzlig
+  geschieht recht abrupt!
+ausschlag_l: 64.0
+sha: 65.2
+stammwuerze: 16.5
+ibu: 24.0
+ebc: 120.0
+alkohol: 6.1
+restextrakt: 6.2
+co2: 5.0
+malze:
+- name: Weizenmalz hell
+  kg: 5.58
+- name: Münchner Malz
+  kg: 4.65
+- name: Wiener Malz
+  kg: 3.73
+- name: Caramünch II
+  kg: 0.83
+- name: Caraaroma
+  kg: 0.83
+- name: Haferflocken
+  kg: 0.56
+- name: Carafa Spezial II
+  kg: 0.42
+maischen:
+  form: infusion
+  hauptguss_l: 48.0
+  einmaisch_c: 60.0
+  rasten:
+  - c: 67.0
+    min: 70.0
+  abmaisch_c: 78.0
+  nachguss_l: 58.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Super Styrian Aurora
+  g: 50.3
+  alpha: 10.3
+  typ: kochen
+  min: 90.0
+- sorte: Super Styrian Aurora
+  g: 50.3
+  alpha: 10.3
+  typ: kochen
+  min: 10.0
+- sorte: Super Styrian Aurora
+  g: 50.3
+  alpha: 10.3
+  typ: kochen
+  min: 5.0
+stopfhopfen: []
+sonstiges: []
+hefe: Danstar Nottingham
+gaertemperatur: '19'
+annahmen: []
+import_datei: Elixier_Weizenporter.json

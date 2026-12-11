@@ -1,0 +1,73 @@
+# Von Hand gepflegte Fassung zum Sud vom 22.04.2023 (Sud 01/2023).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Postillion Alt
+sorte: Altbier
+autor: Braukommune
+quelle: www.maischemalzundmehr.de
+datum: 20.11.2014
+beschreibung: Angenehm fruchtiges Alt mit feinen Röstaromen.
+anmerkung: ''
+ausschlag_l: 28.0
+sha: 60.0
+stammwuerze: 13.0
+ibu: 35.4
+ebc: 43.0
+alkohol: null
+restextrakt: 5.7
+co2: 5.0
+malze:
+- name: Münchner Malz
+  kg: 3.34
+- name: Wiener Malz
+  kg: 1.83
+- name: Carared
+  kg: 0.9
+- name: Carafa Spezial II
+  kg: 0.06
+maischen:
+  form: infusion
+  hauptguss_l: 18.8
+  einmaisch_c: 60.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 63.0
+    min: 60.0
+  - c: 73.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 22.8
+kochzeit_min: 90.0
+hopfen:
+- sorte: Spalter Select
+  g: 14.0
+  alpha: 3.9
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Herkules
+  g: 20.0
+  alpha: 15.2
+  typ: kochen
+  min: 80.0
+- sorte: Northern Brewer
+  g: 21.0
+  alpha: 6.1
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moss
+  menge: 5.6
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: OGA9
+gaertemperatur: '19'
+annahmen: []
+import_datei: Postillion_Alt.json
+aenderungen:
+- Von 70 L / 61,1 % auf 28 L Ausschlagwürze bei 60 % Sudhausausbeute umgerechnet (Faktor selbst berechnet).
+  Schüttung, Wassermengen und Rasten sind nicht notiert und aus der Umrechnung übernommen.
+- 'Hopfen nach Alphasäure angepasst: Spalter Select 14 g, Herkules 20 g, 10 min Northern Brewer 21 g statt
+  Brewers Gold.'
+- Irish Moss 5,6 g (15 min) ergänzt; Hefe OGA9 statt Colonia.

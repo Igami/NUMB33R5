@@ -1,0 +1,113 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Mango Milkshake IPA ",
+    "Datum": "29.12.2020",
+    "Sorte": "India Pale Ale (NEIPA)",
+    "Autor": "ollinator2000",
+    "Ausschlagwuerze": 20,
+    "Sudhausausbeute": 66,
+    "Stammwuerze": 13.1,
+    "Bittere": 40,
+    "Farbe": 9,
+    "Alkohol": 5.3,
+    "Kurzbeschreibung": "Eine Fruchtbombe durch und durch . Trinkfertig nach 14 Tagen inkl. der Lagerzeit auf der Mango. Cremiges Mundgef\u00fchl, Frisch , Fruchtig und knackig. Die Bittere gleicht die Frucht hervorragend aus.  Man muss echt aufpassen dass man es nicht wie ein Soft Drink runter kippt.. ;-)   \r\nBei mir gebraut mit NoSparge ( Kein Nachguss ) in BIAB",
+    "Malze": [
+        {
+            "Name": "Pilsener",
+            "Menge": 3.4,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "M\u00fcnchner",
+            "Menge": 0.9,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Weizen",
+            "Menge": 0.4,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Weizenflocken",
+            "Menge": 176,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Haferflocken",
+            "Menge": 450,
+            "Einheit": "g"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 30,
+    "Einmaischtemperatur": 69,
+    "Rasten": [
+        {
+            "Temperatur": 67,
+            "Zeit": 60
+        }
+    ],
+    "Abmaischtemperatur": 67,
+    "Kochzeit_Wuerze": 60,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Saphir",
+            "Menge": 10.3,
+            "Alpha": 4,
+            "Zeit": 60,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Citra",
+            "Menge": 25.5,
+            "Alpha": 13,
+            "Zeit": 10,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Citra",
+            "Menge": 30,
+            "Alpha": 12.3,
+            "Zeit": 0,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Citra",
+            "Menge": 30,
+            "Alpha": 12.3,
+            "Zeit": 0,
+            "Typ": "Whirlpool"
+        }
+    ],
+    "Gewuerze_etc": [
+        {
+            "Name": "Milchzucker ( Lactose )",
+            "Menge": 500,
+            "Einheit": "g",
+            "Kochzeit": 10
+        }
+    ],
+    "Stopfhopfen": [
+        {
+            "Sorte": "Citra",
+            "Menge": 30
+        },
+        {
+            "Sorte": "Mosaic",
+            "Menge": 100
+        }
+    ],
+    "WeitereZutatGaerung": [
+        {
+            "Name": "Mango ( gefroren )",
+            "Menge": 1100,
+            "Einheit": "g"
+        }
+    ],
+    "Hefe": "VOSS Kveik ( Whitelabs )",
+    "Gaertemperatur": "34",
+    "Endvergaerungsgrad": 75,
+    "Karbonisierung": 5.5,
+    "Anmerkung_Autor": "Die Angaben hier sind f\u00fcr NoSparge BrewInABag Verfahren. Diese k\u00f6nnen nat\u00fcrlich auf alle anderen Anlagen umgerechnet werden. Ich hatte noch 2 verschiedene Citra Hopfen und Saphir , daher die Werte und die Vorderw\u00fcrze Hopfung. ( letzteres ist aber nicht n\u00f6tig ) \r\nDer Stopfhopfen teilt sich in 10g Citra und 10g Mosaic an Tag 3 ( um Hepburn zu verhindern ) und den Rest an Tag 6 .  Die Mangos kommen in ein Hopfensack und ebenfalls an Tag 6 mit hinzu . Und G\u00e4rtemp bei 34 Grad C da Kveik Hefe. Ihr k\u00f6nnt auch bei Zimmertemperatur verg\u00e4ren , dann wird nur nicht so viel Frucht Esther freigesetzt. \r\n\r\n"
+}

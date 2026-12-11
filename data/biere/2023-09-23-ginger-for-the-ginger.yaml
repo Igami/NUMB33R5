@@ -1,0 +1,47 @@
+name: Ginger for the Ginger
+sorte: Ingwerbier
+status: abgefuellt
+braudatum: '2023-09-23'
+sud: 3
+nummer: 766
+rezept: rezepte/angepasst/ginger-for-the-ginger.yaml
+hefe: Danstar Nottingham
+gaertemperatur: '24'
+anlass: ''
+messwerte:
+  hauptguss_l: 5
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 8
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 6.5
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2023-09-23'
+    plato: 6.5
+    notiz: 6,8 °Brix (Refraktometer)
+  - datum: '2023-10-02'
+    plato: 1.2
+    notiz: 2,9 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 1.2
+  abfuelldatum: '2023-10-26'
+  abfuell_l: null
+  zucker_g: null
+  flaschen: []
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Notizen teilweise nicht mehr verständlich: Hauptguss „3 L + 2 L“; Maischen „100 °C 10 min, 40 °C 5 min“; Kochen (1) Ingwer, Sultaninen, Rosinen, (2) Limettensaft.

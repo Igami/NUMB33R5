@@ -1,0 +1,74 @@
+# Von Hand gepflegte Fassung zum Sud vom 23.09.2023 (Sud 03/2023).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Ginger for the Ginger
+sorte: Ingwerbier/Ginger beer
+autor: Benni
+quelle: www.maischemalzundmehr.de
+datum: 11.08.2017
+beschreibung: Fruchtiges Ingwerale mit leichter Zitrus- und Trockenfruchtnote (glutenfrei)
+anmerkung: "Liebe Braugemeinde,\ndas Ingwerale schmeckt erstaunlich bier/aleähnlich, ist frei von Gluten,\
+  \ hat eine leichte Note von Zitrus und getrockneten Früchten und ein deutliches Ingweraroma im Abgang\
+  \ (inkl. leichter Ingwerschärfe). Kalt serviert, genau das richtige für heiße Sommertage. \n\nUm Verwirrungen\
+  \ vorzubeugen, alle Zutaten wurden zusammen für 45 Minuten gekocht. Die drei Testsude habe ich mit Danstar\
+  \ Munich Wheat, US-05 und der Notti vergoren. Letzterer gefällt mich mir mit Abstand am besten. \n\n\
+  Lasst es mich wissen ob es euch geschmeckt hat."
+ausschlag_l: 11.0
+sha: 90.1
+stammwuerze: 6.0
+ibu: 0.0
+ebc: 15.0
+alkohol: 2.0
+restextrakt: 2.5
+co2: 5.5
+malze:
+- name: Rohrohrzucker
+  kg: 0.3
+- name: Honig
+  kg: 0.3
+- name: Vollrohrzucker
+  kg: 0.2
+maischen:
+  form: infusion
+  hauptguss_l: 5.0
+  einmaisch_c: 100.0
+  rasten:
+  - c: 100.0
+    min: 10.0
+  - c: 40.0
+    min: 5.0
+  abmaisch_c: 100.0
+  nachguss_l: 8.0
+kochzeit_min: 45.0
+hopfen: []
+stopfhopfen: []
+sonstiges:
+- name: Ingwer (1)
+  menge: 600.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 45.0
+- name: Sultaninen (1)
+  menge: 200.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 45.0
+- name: Rosinen (1)
+  menge: 300.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 45.0
+- name: Limettensaft (2)
+  menge: 250.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 45.0
+hefe: Danstar Nottingham
+gaertemperatur: '24'
+annahmen: []
+import_datei: Ginger_for_the_Ginger.json
+aenderungen:
+- 'Mengen wie notiert: 300 g Rohrohrzucker, 200 g Vollrohrzucker, 300 g Honig (Original 500 g brauner
+  Zucker, 250 g Honig).'
+- Hauptguss 3 + 2 L, Nachguss 8 L; 10 min bei 100 °C, 5 min bei 40 °C.
+- 'Kochen: (1) 600 g Ingwer, 200 g Sultaninen, 300 g Rosinen; (2) 250 g Limettensaft. Die Bedeutung von
+  (1) und (2) ist nicht mehr bekannt, die Kochzeit ist die des Originals.'

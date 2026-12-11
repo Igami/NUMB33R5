@@ -1,0 +1,59 @@
+# Importiert aus Ginger_for_the_Ginger.json – Originalrezept, nicht von Hand ändern.
+name: Ginger for the Ginger
+sorte: Ingwerbier/Ginger beer
+autor: Benni
+quelle: www.maischemalzundmehr.de
+datum: 11.08.2017
+beschreibung: Fruchtiges Ingwerale mit leichter Zitrus- und Trockenfruchtnote (glutenfrei)
+anmerkung: "Liebe Braugemeinde,\ndas Ingwerale schmeckt erstaunlich bier/aleähnlich, ist frei von Gluten,\
+  \ hat eine leichte Note von Zitrus und getrockneten Früchten und ein deutliches Ingweraroma im Abgang\
+  \ (inkl. leichter Ingwerschärfe). Kalt serviert, genau das richtige für heiße Sommertage. \n\nUm Verwirrungen\
+  \ vorzubeugen, alle Zutaten wurden zusammen für 45 Minuten gekocht. Die drei Testsude habe ich mit Danstar\
+  \ Munich Wheat, US-05 und der Notti vergoren. Letzterer gefällt mich mir mit Abstand am besten. \n\n\
+  Lasst es mich wissen ob es euch geschmeckt hat."
+ausschlag_l: 11.0
+sha: 90.1
+stammwuerze: 6.0
+ibu: 1.0
+ebc: 15.0
+alkohol: 2.0
+restextrakt: 2.5
+co2: 5.5
+malze:
+- name: Brauner Zucker
+  kg: 0.5
+- name: Honig
+  kg: 0.25
+maischen:
+  form: infusion
+  hauptguss_l: 10.0
+  einmaisch_c: 100.0
+  rasten:
+  - c: 100.0
+    min: 45.0
+  abmaisch_c: 100.0
+  nachguss_l: 3.0
+kochzeit_min: 45.0
+hopfen:
+- sorte: Grobgeriebener Ingwer
+  g: 600.0
+  alpha: 1.0
+  typ: kochen
+  min: 45.0
+- sorte: Rosinen
+  g: 500.0
+  alpha: 1.0
+  typ: kochen
+  min: 45.0
+- sorte: Limettensaft
+  g: 250.0
+  alpha: 1.0
+  typ: kochen
+  min: 45.0
+stopfhopfen: []
+sonstiges: []
+hefe: Danstar Nottingham
+gaertemperatur: '24'
+annahmen:
+- 'Sudhausausbeute fehlte – aus Schüttung/Stammwürze/Volumen berechnet: 90.1 %.'
+import_datei: Ginger_for_the_Ginger.json

@@ -1,0 +1,97 @@
+# Von Hand gepflegte Fassung zum Sud vom 12.11.2023 (Sud 05/2023).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Schleich di, du Oaschloch!
+sorte: Wiener Lager
+autor: hopload
+quelle: www.maischemalzundmehr.de
+datum: 01.11.2022
+beschreibung: Sehr süffiges, malzbetontes bersteinfarbenes Lager mit toastigen und leicht karamelligen
+  Malznoten sowie ausgeglichener und runder Bittere.
+anmerkung: |-
+  Malz:
+  Ich empfehle Wiener Malz mit toastigem Geschmack, z.B. Ireks.
+
+
+  Hefe: Generell bietet sich jede eher malzbetonte Lagerhefe an. Entweder mit frischer Erntehefe oder großem dekantiertem Starter anstellen bei 9-10 Grad. Gegen Ende der Gärung Temperatur auf ca. 18 Grad kommen lassen und für 3 Tage dort belassen, danach Cold Crash und Abfüllung.
+
+  Wasser:
+  Ziel sind ca. 80ppm Sulfat und 60ppm Chlorid bei ~0 Restalkalität. Maische pH sollte ca 5.35 betragen.
+
+  Mein Wasserprofil beträgt: 80ppm Sulfat, 60ppm Chlorid, 75ppm Calcium, 3ppm Magnesium, 12ppm Natrium, 70ppm Hydrogencarbonat.
+
+  Bei zu hartem Wasser sollte entsalzt/teilentsalzt werden oder mit destilliertem Wasser verschnitten werden.
+
+  Prozess: Für dieses Rezept bietet sich auch eine einfache Dekoktion an. Dafür nach der ersten Rast 1/3 Dickmaische ziehen und ca. 15 Minuten kochen und dann wieder zur Maische hinzugeben.
+
+  Nach dem Kochen zügig runterkühlen.
+
+  Ich habe das Bier in einer rezirkulierten 1 Kessel BIAB Anlage gebraut und nach dem auspressen des Maischesacks den Sack nochmal mit 5 Liter Nachguss in einem Eimer gemischt um die Ausbeute zu erhöhen.
+
+
+  Das Bier kann eine Lagerung von 6 Wochen vertragen, schmeckt aber auch schon nach 2-3 Wochen sehr gut.
+
+  Link zu Brewfather: https://share.brewfather.app/NYPr9gaWXSrXHo
+ausschlag_l: 28.0
+sha: 59.0
+stammwuerze: 12.7
+ibu: 26.9
+ebc: null
+alkohol: 5.3
+restextrakt: 2.8
+co2: 4.8
+malze:
+- name: Wiener Malz
+  kg: 5.43
+- name: Münchner Malz
+  kg: 0.3
+- name: Sauermalz
+  kg: 0.29
+- name: Caraaroma
+  kg: 0.073
+maischen:
+  form: infusion
+  hauptguss_l: 24.0
+  einmaisch_c: 66.0
+  rasten:
+  - c: 63.0
+    min: 25.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 72.0
+  nachguss_l: 13.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Herkules
+  g: 18.0
+  alpha: 16.4
+  typ: kochen
+  min: 70.0
+- sorte: Tettnanger
+  g: 21.0
+  alpha: 3.4
+  typ: kochen
+  min: 10.0
+- sorte: Tettnanger
+  g: 28.0
+  alpha: 3.4
+  typ: kochen
+  min: 0.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moos
+  menge: 5.6
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: WLP802
+gaertemperatur: '10'
+annahmen: []
+import_datei: Schleich_di.json
+aenderungen:
+- Mit MMuM von 23 L auf 28 L Ausschlagwürze bei 59 % Sudhausausbeute umgerechnet; Hauptguss 24 L, Nachguss
+  13 L.
+- 'Schüttung: 290 g Wiener durch Sauermalz, Melanoidin durch 300 g Münchner ersetzt.'
+- 'Hopfen: 70 min Herkules 18 g, 10 min Tettnanger 21 g, 0 min Tettnanger 28 g (statt Saaz).'
+- Irish Moos 5,6 g (15 min).
+- Hefe WLP802 statt Imperial L26.
+- High Gravity 5 L.

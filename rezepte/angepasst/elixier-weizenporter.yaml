@@ -1,0 +1,83 @@
+# Von Hand gepflegte Fassung zum Sud vom 03.10.2023 (Sud 04/2023).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Elixier Weizenporter
+sorte: Robust Porter
+autor: uli74
+quelle: www.maischemalzundmehr.de
+datum: 25.05.2016
+beschreibung: "In Anlehnung an Dicks Elixier, diskutiert auf Hobbybrauer.de\r\n\r\n\r\n\r\nEin Bier schwärzer\
+  \ wie Cola, sämiger hellbrauner Schaum. Geschmacklich einfach WOW!"
+anmerkung: Die Haferflocken (großblättrig, kernig) wurden im Backofen bei 150° C unter gelegentlichem
+  Wenden goldbraun getoastet. Dabei bitte aufpassen, der Übergang vom "Weihnachtsplätzchengeruch" zu brenzlig
+  geschieht recht abrupt!
+ausschlag_l: 28.0
+sha: 65.0
+stammwuerze: 16.5
+ibu: 26.9
+ebc: 120.0
+alkohol: 6.1
+restextrakt: 6.2
+co2: 5.0
+malze:
+- name: Weizenmalz hell
+  kg: 2.45
+- name: Münchner Malz
+  kg: 2.04
+- name: Wiener Malz
+  kg: 1.64
+- name: Caramünch II
+  kg: 0.36
+- name: Caraaroma
+  kg: 0.36
+- name: Haferflocken
+  kg: 0.25
+- name: Carafa Spezial II
+  kg: 0.18
+maischen:
+  form: infusion
+  hauptguss_l: 21.0
+  einmaisch_c: 60.0
+  rasten:
+  - c: 67.0
+    min: 70.0
+  abmaisch_c: 78.0
+  nachguss_l: 25.4
+kochzeit_min: 90.0
+hopfen:
+- sorte: Northern Brewer
+  g: 37.0
+  alpha: 6.1
+  typ: kochen
+  min: 90.0
+- sorte: Cascade
+  g: 31.0
+  alpha: 5.5
+  typ: kochen
+  min: 10.0
+- sorte: Styrian Golding
+  g: 45.0
+  alpha: 2.5
+  typ: kochen
+  min: 10.0
+- sorte: Saazer
+  g: 50.0
+  alpha: 3.9
+  typ: kochen
+  min: 5.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moos
+  menge: 5.6
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: Danstar Nottingham
+gaertemperatur: '19'
+annahmen: []
+import_datei: Elixier_Weizenporter.json
+aenderungen:
+- Mit MMuM von 64 L / 65,2 % auf 28 L Ausschlagwürze bei 65 % Sudhausausbeute umgerechnet; Schüttung,
+  Wasser und Rasten wie umgerechnet.
+- 'Hopfen statt Super Styrian Aurora: 90 min Northern Brewer 37 g, 10 min Cascade 31 g + Styrian Golding
+  45 g, 5 min Saazer 50 g.'
+- Irish Moos 5,6 g (15 min).

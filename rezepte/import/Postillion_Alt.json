@@ -1,0 +1,84 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Postillion Alt",
+    "Datum": "20.11.2014",
+    "Sorte": "Altbier",
+    "Autor": "Braukommune",
+    "Ausschlagwuerze": 70,
+    "Sudhausausbeute": 61.1,
+    "Stammwuerze": 13,
+    "Bittere": 40,
+    "Farbe": 43,
+    "Alkohol": 4.5,
+    "Kurzbeschreibung": "Angenehm fruchtiges Alt mit feinen R\u00f6staromen.",
+    "Malze": [
+        {
+            "Name": "M\u00fcnchner Malz",
+            "Menge": 8.2,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Wiener Malz",
+            "Menge": 4.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Carared",
+            "Menge": 2.2,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Carafa Spezial II",
+            "Menge": 150,
+            "Einheit": "g"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 47,
+    "Einmaischtemperatur": 60,
+    "Rasten": [
+        {
+            "Temperatur": 57,
+            "Zeit": 10
+        },
+        {
+            "Temperatur": 63,
+            "Zeit": 60
+        },
+        {
+            "Temperatur": 73,
+            "Zeit": 20
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 57,
+    "Kochzeit_Wuerze": 90,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Spalter Select",
+            "Menge": 21.7,
+            "Alpha": 6.2,
+            "Zeit": 90,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Herkules",
+            "Menge": 43.4,
+            "Alpha": 17.6,
+            "Zeit": 80,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Brewers Gold",
+            "Menge": 43.4,
+            "Alpha": 7.6,
+            "Zeit": 10,
+            "Typ": "Standard"
+        }
+    ],
+    "Hefe": "Colonia (Malzwerkstatt)",
+    "Gaertemperatur": "19",
+    "Endvergaerungsgrad": 56,
+    "Karbonisierung": 5
+}

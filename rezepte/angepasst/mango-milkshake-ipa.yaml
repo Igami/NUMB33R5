@@ -1,0 +1,95 @@
+# Von Hand gepflegte Fassung zum Sud vom 17.06.2023 (Sud 02/2023).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Mango Milkshake IPA
+sorte: India Pale Ale (NEIPA)
+autor: ollinator2000
+quelle: www.maischemalzundmehr.de
+datum: 29.12.2020
+beschreibung: "Eine Fruchtbombe durch und durch . Trinkfertig nach 14 Tagen inkl. der Lagerzeit auf der\
+  \ Mango. Cremiges Mundgefühl, Frisch , Fruchtig und knackig. Die Bittere gleicht die Frucht hervorragend\
+  \ aus.  Man muss echt aufpassen dass man es nicht wie ein Soft Drink runter kippt.. ;-)   \r\nBei mir\
+  \ gebraut mit NoSparge ( Kein Nachguss ) in BIAB"
+anmerkung: "Die Angaben hier sind für NoSparge BrewInABag Verfahren. Diese können natürlich auf alle anderen\
+  \ Anlagen umgerechnet werden. Ich hatte noch 2 verschiedene Citra Hopfen und Saphir , daher die Werte\
+  \ und die Vorderwürze Hopfung. ( letzteres ist aber nicht nötig ) \nDer Stopfhopfen teilt sich in 10g\
+  \ Citra und 10g Mosaic an Tag 3 ( um Hepburn zu verhindern ) und den Rest an Tag 6 .  Die Mangos kommen\
+  \ in ein Hopfensack und ebenfalls an Tag 6 mit hinzu . Und Gärtemp bei 34 Grad C da Kveik Hefe. Ihr\
+  \ könnt auch bei Zimmertemperatur vergären , dann wird nur nicht so viel Frucht Esther freigesetzt."
+ausschlag_l: 28.0
+sha: 66.0
+stammwuerze: 13.1
+ibu: 20.8
+ebc: null
+alkohol: null
+restextrakt: 3.3
+co2: 5.5
+malze:
+- name: Pilsner Malz
+  kg: 3.98
+- name: Münchner Malz
+  kg: 1.26
+- name: Sauermalz
+  kg: 0.78
+- name: Haferflocken
+  kg: 0.63
+- name: Weizen (unvermälzt)
+  kg: 0.56
+- name: Emmerflocken
+  kg: 0.25
+maischen:
+  form: infusion
+  hauptguss_l: 32.0
+  einmaisch_c: 69.0
+  rasten:
+  - c: 67.0
+    min: 60.0
+  abmaisch_c: 67.0
+  nachguss_l: 10.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Hallertauer Mittelfrüh
+  g: 11.0
+  alpha: 4.9
+  typ: vorderwuerze
+  min: 60.0
+- sorte: Citra
+  g: 43.0
+  alpha: 12.8
+  typ: kochen
+  min: 10.0
+- sorte: Willamette
+  g: 120.0
+  alpha: 5.0
+  typ: kochen
+  min: 0.0
+- sorte: Citra
+  g: 40.0
+  alpha: 12.8
+  typ: kochen
+  min: 0.0
+stopfhopfen:
+- sorte: Mosaic
+  g: 50.0
+- sorte: Nugget
+  g: 90.0
+sonstiges:
+- name: Milchzucker ( Lactose )
+  menge: 700.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 10.0
+- name: Mango ( gefroren )
+  menge: 1540.0
+  einheit: g
+  zeitpunkt: gaerung
+hefe: VOSS Kveik ( Whitelabs )
+gaertemperatur: '34'
+annahmen: []
+import_datei: Mango_Milkshake_IPA.json
+aenderungen:
+- Mit MMuM von 20 L auf 28 L Ausschlagwürze bei 66 % Sudhausausbeute umgerechnet; Hauptguss 32 L, Nachguss
+  10 L.
+- 'Schüttung: 780 g Pilsner durch Sauermalz, Weizenmalz durch unvermälzten Weizen, Weizenflocken durch
+  Emmerflocken ersetzt.'
+- 'Hopfen: Vorderwürze Mittelfrüh 11 g, 10 min Citra 43 g, 0 min Willamette 120 g (Alpha 5 % angenommen,
+  notiert „12,8 %?“) + Citra 40 g; Stopfen Mosaic 50 g + Nugget 90 g.'

@@ -1,0 +1,66 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Ginger for the Ginger",
+    "Datum": "11.08.2017",
+    "Sorte": "Ingwerbier\/Ginger beer",
+    "Autor": "Benni",
+    "Ausschlagwuerze": 11,
+    "Stammwuerze": 6,
+    "Bittere": 1,
+    "Farbe": 15,
+    "Alkohol": 2,
+    "Kurzbeschreibung": "Fruchtiges Ingwerale mit leichter Zitrus- und Trockenfruchtnote (glutenfrei)",
+    "Malze": [
+        {
+            "Name": "Brauner Zucker",
+            "Menge": 0.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Honig",
+            "Menge": 0.25,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 10,
+    "Einmaischtemperatur": 100,
+    "Rasten": [
+        {
+            "Temperatur": 100,
+            "Zeit": 45
+        }
+    ],
+    "Abmaischtemperatur": 100,
+    "Nachguss": 3,
+    "Kochzeit_Wuerze": 45,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Grobgeriebener Ingwer",
+            "Menge": 600,
+            "Alpha": 1,
+            "Zeit": 45,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Rosinen ",
+            "Menge": 500,
+            "Alpha": 1,
+            "Zeit": 45,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Limettensaft",
+            "Menge": 250,
+            "Alpha": 1,
+            "Zeit": 45,
+            "Typ": "Standard"
+        }
+    ],
+    "Hefe": "Danstar Nottingham",
+    "Gaertemperatur": "24",
+    "Endvergaerungsgrad": 58.3,
+    "Karbonisierung": 5.5,
+    "Anmerkung_Autor": "Liebe Braugemeinde,\r\ndas Ingwerale schmeckt erstaunlich bier\/ale\u00e4hnlich, ist frei von Gluten, hat eine leichte Note von Zitrus und getrockneten Fr\u00fcchten und ein deutliches Ingweraroma im Abgang (inkl. leichter Ingwersch\u00e4rfe). Kalt serviert, genau das richtige f\u00fcr hei\u00dfe Sommertage. \r\n\r\nUm Verwirrungen vorzubeugen, alle Zutaten wurden zusammen f\u00fcr 45 Minuten gekocht. Die drei Testsude habe ich mit Danstar Munich Wheat, US-05 und der Notti vergoren. Letzterer gef\u00e4llt mich mir mit Abstand am besten. \r\n\r\nLasst es mich wissen ob es euch geschmeckt hat."
+}
