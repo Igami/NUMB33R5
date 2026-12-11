@@ -1,0 +1,72 @@
+# Von Hand gepflegte Fassung zum Sud vom 31.08.2024 (Sud 07/2024).
+name: Ich wollte, es wäre Nacht (Sud 07/2024)
+sorte: '...außer Kategorie'
+autor: jemo
+quelle: www.maischemalzundmehr.de
+datum: 04.09.2015
+beschreibung: Preußisches Kartoffelbier. Darf südlich des Mains nicht gebraut werden! ;-)
+anmerkung: "Die Kartoffeln waschen, Fehlstellen entfernen und mit Schale fein reiben. Nicht auspressen,\
+  \ sondern mit dem Kartoffelsaft einmaischen. Da Kartoffeln zu ca. 80% aus Wasser bestehen, muß der Hauptguss\
+  \ entsprechend angepasst werden. Im Rezept ist das bereits berücksichtigt, d.h. 13,8 Liter Wasser +\
+  \ geriebene Kartoffeln ergibt Pi-mal-Daumen 17 Liter Hauptguss.\nDas Läutern klappt problemlos. \nMehlige\
+  \ Kartoffeln enthalten mehr Stäke als festkochende Kartoffeln, die Ausbeute dürfte damit etwas höher\
+  \ sein."
+ausschlag_l: 20.0
+sha: 39.3
+stammwuerze: 12.0
+ibu: 23.6
+ebc: 18.0
+alkohol: 4.8
+restextrakt: null
+co2: 5.0
+malze:
+- name: Pilsner Malz
+  kg: 1.51
+- name: Sauermalz
+  kg: 0.805
+- name: Wiener Malz
+  kg: 0.77
+- name: Kartoffeln
+  kg: 3.08
+maischen:
+  form: infusion
+  hauptguss_l: 10.6
+  einmaisch_c: 40.0
+  rasten:
+  - c: 65.0
+    min: 30.0
+  - c: 72.0
+    min: 30.0
+  - c: 78.0
+    min: 5.0
+  abmaisch_c: 78.0
+  nachguss_l: 13.1
+kochzeit_min: 70.0
+hopfen:
+- sorte: Hallertauer Mittelfrüh
+  g: 19.0
+  alpha: 4.9
+  typ: vorderwuerze
+  min: 70.0
+- sorte: Hallertauer Mittelfrüh
+  g: 19.0
+  alpha: 4.9
+  typ: kochen
+  min: 70.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moos
+  menge: 4.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: Wyeast 1007 German Ale
+gaertemperatur: '20'
+annahmen: []
+import_datei: Ich_wollte__es_w_re_Nacht___.json
+aenderungen:
+- Von 26 L / 39,3 % auf 20 L Ausschlagwürze bei 39,3 % Sudhausausbeute umgerechnet; Wasser und Rasten
+  wie umgerechnet.
+- 'Schüttung: 805 g Pilsner durch Sauermalz ersetzt.'
+- 'Hopfen: Mittelfrüh 4,9 % Alpha, 2 × 19 g.'
+- Irish Moos 4 g (15 min).

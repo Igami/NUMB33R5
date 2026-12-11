@@ -1,0 +1,81 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "40-Niner",
+    "Datum": "04.09.2017",
+    "Sorte": "California common",
+    "Autor": "grindoctor",
+    "Ausschlagwuerze": 25,
+    "Sudhausausbeute": 50.7,
+    "Stammwuerze": 14,
+    "Bittere": 30,
+    "Farbe": 17,
+    "Alkohol": 5.4,
+    "Kurzbeschreibung": "Inspiriert von Anchor Steambeer, ein sueffiges, kupferfarbendes Dampfbier mit feinem, leicht minzigem Hopfenaroma! Perfektes BBQ-Bier!",
+    "Malze": [
+        {
+            "Name": "Pale",
+            "Menge": 5.6,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Muenchner II",
+            "Menge": 0.7,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Carared",
+            "Menge": 0.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Melanoidin",
+            "Menge": 0.2,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 22,
+    "Einmaischtemperatur": 72,
+    "Rasten": [
+        {
+            "Temperatur": 67,
+            "Zeit": 70
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 15
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 15,
+    "Kochzeit_Wuerze": 70,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Northern Brewer",
+            "Menge": 32,
+            "Alpha": 6.5,
+            "Zeit": 60,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Northern Brewer",
+            "Menge": 32,
+            "Alpha": 6.5,
+            "Zeit": 15,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Northern Brewer",
+            "Menge": 35,
+            "Alpha": 6.5,
+            "Zeit": 0,
+            "Typ": "Standard"
+        }
+    ],
+    "Hefe": "Mangrove Jack's M54 Californian Lager",
+    "Gaertemperatur": "17,5",
+    "Endvergaerungsgrad": 73,
+    "Karbonisierung": 7.5,
+    "Anmerkung_Autor": "Die M54-Hefe ist einfach klasse! Meiner Erfahrung nach besser als die Frischhefevarianten, und guenstiger! 40-Niner Steambeer schmeckt schon nach zwei Wochen Flaschenkarbonierung, wird aber erst nach 8-10 Wochen Lagerung richtig gut! Vertr\u00e6gt auch l\u00e6ngerer Lagerung: ein paar \"vergessene\" Flaschen, schmeckten auch noch nach einem Jahr ausgezeichnet!\r\nPS: Mit der Karbonierung ist im Rezept oben Zucker per Liter gemeint!"
+}

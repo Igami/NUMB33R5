@@ -1,0 +1,59 @@
+name: Starter-Gageløl
+sorte: Kräuterbier
+status: abgefuellt
+braudatum: '2024-11-23'
+sud: 8
+nummer: 811
+rezept: rezepte/angepasst/gageloel.yaml
+hefe: Safale S-04
+gaertemperatur: 18-21
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 10.2
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2024-11-23'
+    plato: 10.2
+    notiz: 10,6 °Brix (Refraktometer)
+  - datum: '2024-11-26'
+    plato: 3.6
+    notiz: 6,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2024-12-27'
+    plato: 3.4
+    notiz: 6,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2024-12-29'
+    plato: 3.3
+    notiz: 6,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 3.3
+  abfuelldatum: '2024-12-12'
+  abfuell_l: 18
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 54
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Haferflocken vergessen: mit 5,5 L Wasser und 150 g Pilsner bei 67 °C 60 min gemaischt und durch den alten Treber geläutert, danach 20 min gekocht.
+
+  Unter Druck vergoren.
+
+  Flaschenzahl aus 18 L ÷ 330 ml berechnet.

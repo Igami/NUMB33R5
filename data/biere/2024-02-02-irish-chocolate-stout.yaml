@@ -1,0 +1,63 @@
+name: Irish Chocolate Stout
+sorte: Stout
+status: abgefuellt
+braudatum: '2024-02-02'
+sud: 1
+nummer: 1393
+rezept: rezepte/angepasst/irish-chocolate-stout.yaml
+hefe: 'WYEAST #1007 German Ale'
+gaertemperatur: 18-20
+anlass: ''
+messwerte:
+  hauptguss_l: 20
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 9
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 16.5
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2024-02-02'
+    plato: 16.5
+    notiz: 17,2 °Brix (Refraktometer)
+  - datum: '2024-02-09'
+    plato: 8.9
+    notiz: 14,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2024-02-10'
+    plato: 6.6
+    notiz: 12,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2024-02-11'
+    plato: 5.9
+    notiz: 11,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; Kakao-Nibs zugegeben
+  - datum: '2024-02-18'
+    c: 7.5
+    notiz: ins Keg umgefüllt, 7,5 °C
+  - datum: '2024-02-24'
+    plato: 4.1
+    notiz: 9,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 4.1
+  abfuelldatum: '2024-02-25'
+  abfuell_l: 17.2
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 52
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  High Gravity: 1,8 L Wasser zugegeben.
+
+  Abgefüllte Menge aus 52 × 330 ml berechnet.

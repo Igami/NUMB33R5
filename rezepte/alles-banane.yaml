@@ -1,0 +1,77 @@
+# Importiert aus Alles_Banane.json – Originalrezept, nicht von Hand ändern.
+name: Alles Banane?
+sorte: Helles Hefeweizen
+autor: tiffinsky
+quelle: www.maischemalzundmehr.de
+datum: 05.07.2020
+beschreibung: Helles Hefeweizen mit maximaler Bananigkeit. Diese wird noch durch Whirlpoolhopfung mit
+  Yellow Sub (Amarillo Ersatz) mit leichten Fruchtnoten unterstützt. Dezente Bittere im Abgang.
+anmerkung: "Dieses Weizen ist nach dem Hermannverfahren (auch Maltaseverfahren) gemaischt: die Hälfte\
+  \ der Schüttung wird mit der Hälfte des Hauptgusses bei 66°C eingemaischt, die erste Rast erfolgt dann\
+  \ bei 62°C für 40 Minuten. Folgend wird die zweite Hälfte der Schüttung und es Hauptgusses dazugegeben.\
+  \ Bei etwa Zimmertemperatur ergibt sich eine perfekte Temperatur für die nun folgende Weizenrast bei\
+  \ 41°C. Ab diesem Schritt das Maischeprogramm wieder Standard.\nDas Hermannverfahren sorgt dafür, dass\
+  \ in der Maische mehr Ethylacetat und Isoamylacetat vorhanden ist, beides wird während der Weizenrast\
+  \ gebildet aber nur, wenn ausreichend Glucose vorhanden ist. Das Enzym Maltase ist in der Lage Maltose\
+  \ in Glucose zu spalten, allerdings bei niedrigeren Temperaturen. Deshalb hilft es, wenn ein Teil der\
+  \ Maische zunächst der Maltoserast unterzogen wird um dann folgend mit der übrigen Schüttung und dem\
+  \ übrigen Hauptguss bei niedrigeren Temperaturen in die Weizenrast geht.\nInspiriert hat mich Jan Brücklmeiers\
+  \ \"Bier Brauen\" in dem das Verfahren beschrieben ist. \nDie Schüttung führt zu einer schönen Farbe\
+  \ und hat durch den Wiener-Anteil einen angenehmen Körper. \nDie Vorderwürze-Hopfung führt zu einer\
+  \ dezenten Bittere, die die Süße gut kontert. Der Whirlpoolhopfen bringt noch etwas tropische Früchte\
+  \ ins Bier. Passt meiner Meinung nach sehr gut zur Banane.\nDamit die Bananenaromen voll zur Geltung\
+  \ kommen habe ich eine Gutmann-Hefe gestrippt und damit bei rund 18°C angestellt. Danach habe ich zwangsläufig\
+  \ die Temperatur erhöht - ich habe keine Kühlung und muss bei Zimmertemperatur gären. Die Hefe kam schnell\
+  \ an und hat zügig vergoren. \nDas Wasser habe ich auf eine Restalkalität von 0°dH eingestellt.\n\n\
+  Das erste mal probiert: krass viel Banane in der Nase, fast schon zu viel. Nach rund zwei Wochen Lagerung\
+  \ ist das Bananenaroma immer noch sehr präsent aber gut eingebunden. \nDie Karbonisierung könnte evtl.\
+  \ noch etwas höher liegen und damit stiltypisch etwas spritziger sein. Das würde ich beim nächsten mal\
+  \ ändern."
+ausschlag_l: 11.0
+sha: 50.7
+stammwuerze: 12.1
+ibu: 17.0
+ebc: 8.0
+alkohol: 5.3
+restextrakt: 3.1
+co2: 5.0
+malze:
+- name: Weizenmalz Hell
+  kg: 1.5
+- name: Pilsener Malz
+  kg: 0.6
+- name: Wiener Malz
+  kg: 0.6
+maischen:
+  form: infusion
+  hauptguss_l: 12.4
+  einmaisch_c: 66.0
+  rasten:
+  - c: 62.0
+    min: 40.0
+  - c: 41.0
+    min: 40.0
+  - c: 62.0
+    min: 30.0
+  - c: 72.0
+    min: 30.0
+  abmaisch_c: 78.0
+  nachguss_l: 2.1
+kochzeit_min: 70.0
+hopfen:
+- sorte: Yellow Sub
+  g: 7.5
+  alpha: 7.9
+  typ: vorderwuerze
+  min: 70.0
+- sorte: Yellow Sub
+  g: 10.0
+  alpha: 7.9
+  typ: whirlpool
+  min: 0.0
+stopfhopfen: []
+sonstiges: []
+hefe: Gutmann Strip
+gaertemperatur: 18-23
+annahmen: []
+import_datei: Alles_Banane.json

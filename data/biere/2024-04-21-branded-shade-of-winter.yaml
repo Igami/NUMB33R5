@@ -1,0 +1,56 @@
+name: Branded Shade of Winter
+sorte: Belgisches Dunkel
+status: abgefuellt
+braudatum: '2024-04-21'
+sud: 4
+nummer: 1858
+rezept: rezepte/angepasst/winterbier-brand-2019.yaml
+hefe: S-33
+gaertemperatur: ''
+anlass: ''
+messwerte:
+  hauptguss_l: 14.5
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 11.5
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 13.6
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2024-04-21'
+    plato: 13.6
+    notiz: 14,1 °Brix (Refraktometer)
+  - datum: '2024-04-26'
+    plato: 4.9
+    notiz: 9,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2024-06-01'
+    plato: 4.5
+    notiz: 8,6 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 4.5
+  abfuelldatum: '2024-06-01'
+  abfuell_l: 16
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 48
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Beim Öffnen starkes Überschäumen.
+
+  High Gravity: 3 L Wasser zugegeben. Rezept auf 11 L angepasst.
+
+  Flaschenzahl aus 16 L ÷ 330 ml berechnet.

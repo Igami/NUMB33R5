@@ -1,0 +1,86 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Whale - Whisky Ale",
+    "Datum": "11.12.2017",
+    "Sorte": "Strong Ale",
+    "Autor": "posty",
+    "Ausschlagwuerze": 13,
+    "Sudhausausbeute": 52.9,
+    "Stammwuerze": 18.5,
+    "Bittere": 35,
+    "Farbe": 40,
+    "Alkohol": 8.5,
+    "Kurzbeschreibung": "Ein starkes Ale mit Fassaromen -> Holzchips gestopft auf Biskuit Malz und East Kent Goldings Basis ",
+    "Malze": [
+        {
+            "Name": "Pale Ale Malz",
+            "Menge": 3.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Biskuit \/ Melanoidin",
+            "Menge": 1,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Cara Red",
+            "Menge": 0.2,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 14.5,
+    "Einmaischtemperatur": 57,
+    "Rasten": [
+        {
+            "Temperatur": 57,
+            "Zeit": 10
+        },
+        {
+            "Temperatur": 63,
+            "Zeit": 45
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 20
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 8.5,
+    "Kochzeit_Wuerze": 90,
+    "Hopfenkochen": [
+        {
+            "Sorte": "East Kent Golding",
+            "Menge": 10,
+            "Alpha": 5.1,
+            "Zeit": 90,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Cascade",
+            "Menge": 20,
+            "Alpha": 7,
+            "Zeit": 90,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "East Kent Golding",
+            "Menge": 10,
+            "Alpha": 5.1,
+            "Zeit": 15,
+            "Typ": "Standard"
+        }
+    ],
+    "WeitereZutatGaerung": [
+        {
+            "Name": "Holzchips g\/l",
+            "Menge": 5,
+            "Einheit": ""
+        }
+    ],
+    "Hefe": "Danstar Nottingham Ale",
+    "Gaertemperatur": "17",
+    "Karbonisierung": 4.5,
+    "Anmerkung_Autor": "Nach der Hauptg\u00e4rung Holzchips zugeben. Hatte 5 g\/l f\u00fcr 5 Tage \"gestopft\" und dabei Tennessee Bourbon Chips eingesetzt. Am besten nach 2-3 Tagen t\u00e4glich probieren und solange drin lassen, bis es einem passt. "
+}

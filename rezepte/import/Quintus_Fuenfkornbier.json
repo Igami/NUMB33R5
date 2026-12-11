@@ -1,0 +1,91 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Quintus - F\u00fcnfkornbier",
+    "Datum": "10.09.2018",
+    "Sorte": "Dinkel-, Emmer- oder Mehrkornbier",
+    "Autor": "Bergbock",
+    "Ausschlagwuerze": 23,
+    "Sudhausausbeute": 62.4,
+    "Stammwuerze": 12.9,
+    "Bittere": 25,
+    "Farbe": 25,
+    "Alkohol": 5,
+    "Kurzbeschreibung": "Sehr s\u00fcffiges F\u00fcnfkornbier (Gerste, Mais, Weizen, Dinkel & Hafer).\r\nAnstelle der unterg\u00e4rigen Variante mit der Saflager W34\/70 haben sich auch oberg\u00e4rige Typen wie Mangrove Jacks M44 (US West Coast) oder Fermentis Safale US-05 sehr bew\u00e4hrt. ",
+    "Malze": [
+        {
+            "Name": "Pilsnermalz",
+            "Menge": 1.1,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Red-X",
+            "Menge": 1.1,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Mais (Polenta)",
+            "Menge": 1,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Weizenmalz (hell)",
+            "Menge": 0.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Dinkelmalz",
+            "Menge": 0.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Hafermalz",
+            "Menge": 0.5,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Cara Aroma",
+            "Menge": 0.1,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 15,
+    "Einmaischtemperatur": 55,
+    "Rasten": [
+        {
+            "Temperatur": 53,
+            "Zeit": 10
+        },
+        {
+            "Temperatur": 62,
+            "Zeit": 45
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 30
+        }
+    ],
+    "Abmaischtemperatur": 76,
+    "Nachguss": 15,
+    "Kochzeit_Wuerze": 70,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Hersbrucker",
+            "Menge": 22.8,
+            "Alpha": 4.2,
+            "Zeit": 70,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Saphir",
+            "Menge": 20,
+            "Alpha": 7.8,
+            "Zeit": 70,
+            "Typ": "Vorderwuerze"
+        }
+    ],
+    "Hefe": "Saflager W34\/70",
+    "Gaertemperatur": "10",
+    "Anmerkung_Autor": "Wird der Mais als Polenta verwendet, kann er der Maische direkt zugegeben werden. Bei Maismehl empfehle ich separates Vorkochen mit einer HT-Amylase (z.B. Termamyl HT120L oder Beerzym Amyl-HT)."
+}

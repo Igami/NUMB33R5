@@ -1,0 +1,57 @@
+name: Whale – Whisky Ale
+sorte: Strong Ale
+status: abgefuellt
+braudatum: '2024-11-24'
+sud: 10
+nummer: 814
+rezept: rezepte/angepasst/whale-whisky-ale.yaml
+hefe: Danstar Nottingham Ale
+gaertemperatur: '17'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 18.8
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2024-11-24'
+    plato: 18.8
+    notiz: 19,6 °Brix (Refraktometer)
+  - datum: '2024-11-27'
+    plato: 6.0
+    notiz: 11,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2024-12-05'
+    notiz: 150 g Weber Whisky Holzchips zugegeben
+  - datum: '2024-12-29'
+    plato: 5.1
+    notiz: 10,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2025-03-11'
+    plato: 4.8
+    notiz: 10,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; nach dem Abfüllen
+  restextrakt: 4.8
+  abfuelldatum: '2025-03-01'
+  abfuell_l: 18
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 54
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Flaschenzahl aus 18 L ÷ 330 ml berechnet.

@@ -1,0 +1,51 @@
+name: Ich wollte, es wäre Nacht …
+sorte: Kartoffelbier
+status: abgefuellt
+braudatum: '2024-08-31'
+sud: 7
+nummer: 511
+rezept: rezepte/angepasst/ich-wollte-es-waere-nacht-2024-07.yaml
+hefe: Wyeast 1007 German Ale
+gaertemperatur: '20'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 12.5
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2024-08-31'
+    plato: 12.5
+    notiz: 13,0 °Brix (Refraktometer)
+  - datum: '2024-10-27'
+    plato: 3.8
+    notiz: 7,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 3.8
+  abfuelldatum: '2024-10-27'
+  abfuell_l: 7.33
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 22
+banderole:
+  name: Ich wollte, / es wäre Nacht …
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Dichtung der FermZilla defekt, daher viel Verlust: nur 7,33 L abgefüllt.
+
+  Flaschenzahl aus 7,33 L ÷ 330 ml berechnet.

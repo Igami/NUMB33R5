@@ -1,0 +1,72 @@
+# Importiert aus Winterbier_Brand_2019.json – Originalrezept, nicht von Hand ändern.
+name: Winterbier Brand 2019
+sorte: Belgisches Dunkel
+autor: Nurder
+quelle: www.maischemalzundmehr.de
+datum: 24.10.2023
+beschreibung: "Geklaut aus der Grainfather App\r\nAll Grain Rezept von Born de Vries\r\nSehr leckeres\
+  \ Winterbier\r\nBelgian Dark Strong Ale"
+anmerkung: |-
+  Gärung:
+  21 Grad für 14 Tage
+  22 Grad für 14 Tage
+  Coldcrash 5 Grad für 2 Tage
+ausschlag_l: 12.5
+sha: 75.0
+stammwuerze: 8.0
+ibu: 25.0
+ebc: 43.0
+alkohol: 6.0
+restextrakt: 1.0
+co2: 5.5
+malze:
+- name: Swaen Ale
+  kg: 2.2
+- name: Swaen Munich Dark
+  kg: 0.9
+- name: Golden Swaen Munich Light
+  kg: 0.8
+- name: Golden Swaen Brown
+  kg: 0.1
+- name: Special B1
+  kg: 0.1
+- name: Black Swaen Chocolate B
+  kg: 0.05
+- name: Zucker
+  kg: 0.3
+maischen:
+  form: infusion
+  hauptguss_l: 17.02
+  einmaisch_c: 62.0
+  rasten:
+  - c: 62.0
+    min: 40.0
+  - c: 72.0
+    min: 30.0
+  - c: 78.0
+    min: 5.0
+  abmaisch_c: 78.0
+  nachguss_l: 2.62
+kochzeit_min: 60.0
+hopfen:
+- sorte: Magnum
+  g: 12.0
+  alpha: 19.1
+  typ: vorderwuerze
+  min: 60.0
+- sorte: Chinook
+  g: 8.0
+  alpha: 5.84
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges:
+- name: Zimt gemahlen
+  menge: 32.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 60.0
+hefe: Mangrove Jack's New World Strong Ale M42
+gaertemperatur: '21'
+annahmen: []
+import_datei: Winterbier_Brand_2019.json

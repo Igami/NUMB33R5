@@ -1,0 +1,66 @@
+# Importiert aus Whale_Whisky_Ale.json – Originalrezept, nicht von Hand ändern.
+name: Whale - Whisky Ale
+sorte: Strong Ale
+autor: posty
+quelle: www.maischemalzundmehr.de
+datum: 11.12.2017
+beschreibung: Ein starkes Ale mit Fassaromen -> Holzchips gestopft auf Biskuit Malz und East Kent Goldings
+  Basis
+anmerkung: Nach der Hauptgärung Holzchips zugeben. Hatte 5 g/l für 5 Tage "gestopft" und dabei Tennessee
+  Bourbon Chips eingesetzt. Am besten nach 2-3 Tagen täglich probieren und solange drin lassen, bis es
+  einem passt.
+ausschlag_l: 13.0
+sha: 52.9
+stammwuerze: 18.5
+ibu: 35.0
+ebc: 40.0
+alkohol: 8.5
+restextrakt: null
+co2: 4.5
+malze:
+- name: Pale Ale Malz
+  kg: 3.5
+- name: Biskuit / Melanoidin
+  kg: 1.0
+- name: Cara Red
+  kg: 0.2
+maischen:
+  form: infusion
+  hauptguss_l: 14.5
+  einmaisch_c: 57.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 63.0
+    min: 45.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 8.5
+kochzeit_min: 90.0
+hopfen:
+- sorte: East Kent Golding
+  g: 10.0
+  alpha: 5.1
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Cascade
+  g: 20.0
+  alpha: 7.0
+  typ: kochen
+  min: 90.0
+- sorte: East Kent Golding
+  g: 10.0
+  alpha: 5.1
+  typ: kochen
+  min: 15.0
+stopfhopfen: []
+sonstiges:
+- name: Holzchips g/l
+  menge: 5.0
+  einheit: ''
+  zeitpunkt: gaerung
+hefe: Danstar Nottingham Ale
+gaertemperatur: '17'
+annahmen: []
+import_datei: Whale_Whisky_Ale.json

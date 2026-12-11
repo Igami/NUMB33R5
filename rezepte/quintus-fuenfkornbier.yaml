@@ -1,0 +1,65 @@
+# Importiert aus Quintus_Fuenfkornbier.json – Originalrezept, nicht von Hand ändern.
+name: Quintus - Fünfkornbier
+sorte: Dinkel-, Emmer- oder Mehrkornbier
+autor: Bergbock
+quelle: www.maischemalzundmehr.de
+datum: 10.09.2018
+beschreibung: "Sehr süffiges Fünfkornbier (Gerste, Mais, Weizen, Dinkel & Hafer).\r\nAnstelle der untergärigen\
+  \ Variante mit der Saflager W34/70 haben sich auch obergärige Typen wie Mangrove Jacks M44 (US West\
+  \ Coast) oder Fermentis Safale US-05 sehr bewährt."
+anmerkung: Wird der Mais als Polenta verwendet, kann er der Maische direkt zugegeben werden. Bei Maismehl
+  empfehle ich separates Vorkochen mit einer HT-Amylase (z.B. Termamyl HT120L oder Beerzym Amyl-HT).
+ausschlag_l: 23.0
+sha: 62.4
+stammwuerze: 12.9
+ibu: 25.0
+ebc: 25.0
+alkohol: 5.0
+restextrakt: null
+co2: null
+malze:
+- name: Pilsnermalz
+  kg: 1.1
+- name: Red-X
+  kg: 1.1
+- name: Mais (Polenta)
+  kg: 1.0
+- name: Weizenmalz (hell)
+  kg: 0.5
+- name: Dinkelmalz
+  kg: 0.5
+- name: Hafermalz
+  kg: 0.5
+- name: Cara Aroma
+  kg: 0.1
+maischen:
+  form: infusion
+  hauptguss_l: 15.0
+  einmaisch_c: 55.0
+  rasten:
+  - c: 53.0
+    min: 10.0
+  - c: 62.0
+    min: 45.0
+  - c: 72.0
+    min: 30.0
+  abmaisch_c: 76.0
+  nachguss_l: 15.0
+kochzeit_min: 70.0
+hopfen:
+- sorte: Hersbrucker
+  g: 22.8
+  alpha: 4.2
+  typ: vorderwuerze
+  min: 70.0
+- sorte: Saphir
+  g: 20.0
+  alpha: 7.8
+  typ: vorderwuerze
+  min: 70.0
+stopfhopfen: []
+sonstiges: []
+hefe: Saflager W34/70
+gaertemperatur: '10'
+annahmen: []
+import_datei: Quintus_Fuenfkornbier.json

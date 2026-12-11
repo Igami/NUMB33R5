@@ -1,0 +1,101 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Winterbier Brand 2019",
+    "Datum": "24.10.2023",
+    "Sorte": "Belgisches Dunkel",
+    "Autor": "Nurder",
+    "Ausschlagwuerze": 12.5,
+    "Sudhausausbeute": 75,
+    "Stammwuerze": 8,
+    "Bittere": 25,
+    "Farbe": 43,
+    "Alkohol": 6,
+    "Kurzbeschreibung": "Geklaut aus der Grainfather App\r\nAll Grain Rezept von Born de Vries\r\nSehr leckeres Winterbier\r\nBelgian Dark Strong Ale",
+    "Malze": [
+        {
+            "Name": "Swaen Ale",
+            "Menge": 2.2,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Swaen Munich Dark",
+            "Menge": 0.9,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Golden Swaen Munich Light",
+            "Menge": 0.8,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Golden Swaen Brown",
+            "Menge": 0.1,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Special B1",
+            "Menge": 0.1,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Black Swaen Chocolate B",
+            "Menge": 0.05,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Zucker",
+            "Menge": 0.3,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 17.02,
+    "Einmaischtemperatur": 62,
+    "Rasten": [
+        {
+            "Temperatur": 62,
+            "Zeit": 40
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 30
+        },
+        {
+            "Temperatur": 78,
+            "Zeit": 5
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 2.62,
+    "Kochzeit_Wuerze": 60,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Magnum",
+            "Menge": 12,
+            "Alpha": 19.1,
+            "Zeit": 60,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Chinook",
+            "Menge": 8,
+            "Alpha": 5.84,
+            "Zeit": 10,
+            "Typ": "Standard"
+        }
+    ],
+    "Gewuerze_etc": [
+        {
+            "Name": "Zimt gemahlen",
+            "Menge": 32,
+            "Einheit": "g",
+            "Kochzeit": 60
+        }
+    ],
+    "Hefe": "Mangrove Jack's New World Strong Ale M42",
+    "Gaertemperatur": "21",
+    "Endvergaerungsgrad": 87,
+    "Karbonisierung": 5.5,
+    "Anmerkung_Autor": "G\u00e4rung:\r\n21 Grad f\u00fcr 14 Tage\r\n22 Grad f\u00fcr 14 Tage\r\nColdcrash 5 Grad f\u00fcr 2 Tage"
+}

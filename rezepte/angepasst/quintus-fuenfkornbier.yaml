@@ -1,0 +1,79 @@
+# Von Hand gepflegte Fassung zum Sud vom 30.05.2024 (Sud 05/2024).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Quintus - Fünfkornbier
+sorte: Dinkel-, Emmer- oder Mehrkornbier
+autor: Bergbock
+quelle: www.maischemalzundmehr.de
+datum: 10.09.2018
+beschreibung: "Sehr süffiges Fünfkornbier (Gerste, Mais, Weizen, Dinkel & Hafer).\r\nAnstelle der untergärigen\
+  \ Variante mit der Saflager W34/70 haben sich auch obergärige Typen wie Mangrove Jacks M44 (US West\
+  \ Coast) oder Fermentis Safale US-05 sehr bewährt."
+anmerkung: Wird der Mais als Polenta verwendet, kann er der Maische direkt zugegeben werden. Bei Maismehl
+  empfehle ich separates Vorkochen mit einer HT-Amylase (z.B. Termamyl HT120L oder Beerzym Amyl-HT).
+ausschlag_l: 28.0
+sha: 62.4
+stammwuerze: 12.9
+ibu: 29.4
+ebc: 25.0
+alkohol: 5.0
+restextrakt: null
+co2: null
+malze:
+- name: Pilsner Malz
+  kg: 1.34
+- name: Carared
+  kg: 1.34
+- name: Polenta
+  kg: 1.32
+- name: Haferflocken
+  kg: 0.7
+- name: Weizenmalz hell
+  kg: 0.61
+- name: Dinkelflocken
+  kg: 0.5
+- name: Caramünch
+  kg: 0.12
+maischen:
+  form: infusion
+  hauptguss_l: 18.3
+  einmaisch_c: 55.0
+  rasten:
+  - c: 53.0
+    min: 10.0
+  - c: 62.0
+    min: 45.0
+  - c: 72.0
+    min: 30.0
+  abmaisch_c: 76.0
+  nachguss_l: 18.3
+kochzeit_min: 70.0
+hopfen:
+- sorte: Strisselspalter
+  g: 47.7
+  alpha: 2.8
+  typ: vorderwuerze
+  min: 70.0
+- sorte: Spalter Select
+  g: 48.0
+  alpha: 3.9
+  typ: vorderwuerze
+  min: 70.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moos
+  menge: 4.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: Saflager W34/70
+gaertemperatur: '10'
+annahmen: []
+import_datei: Quintus_Fuenfkornbier.json
+aenderungen:
+- Mit MMuM von 23 L / 62,4 % auf 28 L Ausschlagwürze bei 62,4 % Sudhausausbeute umgerechnet; Wasser und
+  Rasten wie umgerechnet.
+- 'Schüttung: CaraRed statt Red-X, Dinkel- und Haferflocken statt Malz, Caramünch statt Cara Aroma, Polenta
+  1,32 kg.'
+- 'Hopfen: Vorderwürze Strisselspalter 47,7 g + Spalter Select 48 g (statt Hersbrucker und Saphir).'
+- Irish Moos 4 g (15 min).
+- High Gravity 1 L.

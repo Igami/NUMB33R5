@@ -1,0 +1,91 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Irish Chocolate Stout",
+    "Datum": "07.12.2020",
+    "Sorte": "Stout",
+    "Autor": "ingmar",
+    "Ausschlagwuerze": 20,
+    "Sudhausausbeute": 55,
+    "Stammwuerze": 16.5,
+    "Bittere": 30,
+    "Farbe": 140,
+    "Alkohol": 6.5,
+    "Kurzbeschreibung": "Irish Extra Stout mit deutlichen Schokoladennoten. Passend zur kalten Jahreszeit. Ausgewogene Bitterkeit. Gebraut mit dem Speidel Braumeister 20+",
+    "Malze": [
+        {
+            "Name": "Maris Otter",
+            "Menge": 2.54,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Pilsner",
+            "Menge": 2.54,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "CaraAmber",
+            "Menge": 0.29,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "CaraRye",
+            "Menge": 0.29,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Roasted Barley",
+            "Menge": 0.43,
+            "Einheit": "kg"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 25,
+    "Einmaischtemperatur": 55,
+    "Rasten": [
+        {
+            "Temperatur": 55,
+            "Zeit": 10
+        },
+        {
+            "Temperatur": 68,
+            "Zeit": 60
+        },
+        {
+            "Temperatur": 78,
+            "Zeit": 10
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 3.7,
+    "Kochzeit_Wuerze": 60,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Denali",
+            "Menge": 17.9,
+            "Alpha": 14.2,
+            "Zeit": 60,
+            "Typ": "Standard"
+        }
+    ],
+    "Gewuerze_etc": [
+        {
+            "Name": "Irish Moss",
+            "Menge": 5,
+            "Einheit": "g",
+            "Kochzeit": 5
+        }
+    ],
+    "WeitereZutatGaerung": [
+        {
+            "Name": "Bio Kakao Nibs",
+            "Menge": 400,
+            "Einheit": "g"
+        }
+    ],
+    "Hefe": "WYEAST #1007 German Ale",
+    "Gaertemperatur": "18-20",
+    "Endvergaerungsgrad": 75,
+    "Karbonisierung": 4.5,
+    "Anmerkung_Autor": "Sehr leckeres Chocolate Stout. Die Kakao Nibs wurden nach 10 Tagen G\u00e4rung zum G\u00e4rfass hinzugef\u00fcgt und f\u00fcr 14 Tage dort gelagert. Eine auftretende harsche Bitterkeit verschwindet nach 3-4 Wochen Lagerung bei 3\u00b0C. Als Hopfen kann jeder verf\u00fcgbare Hopfen verwendet werden. "
+}

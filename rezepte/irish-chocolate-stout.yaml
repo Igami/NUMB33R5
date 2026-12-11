@@ -1,0 +1,65 @@
+# Importiert aus Irish_Chocolate_Stout.json – Originalrezept, nicht von Hand ändern.
+name: Irish Chocolate Stout
+sorte: Stout
+autor: ingmar
+quelle: www.maischemalzundmehr.de
+datum: 07.12.2020
+beschreibung: Irish Extra Stout mit deutlichen Schokoladennoten. Passend zur kalten Jahreszeit. Ausgewogene
+  Bitterkeit. Gebraut mit dem Speidel Braumeister 20+
+anmerkung: Sehr leckeres Chocolate Stout. Die Kakao Nibs wurden nach 10 Tagen Gärung zum Gärfass hinzugefügt
+  und für 14 Tage dort gelagert. Eine auftretende harsche Bitterkeit verschwindet nach 3-4 Wochen Lagerung
+  bei 3°C. Als Hopfen kann jeder verfügbare Hopfen verwendet werden.
+ausschlag_l: 20.0
+sha: 55.0
+stammwuerze: 16.5
+ibu: 30.0
+ebc: 140.0
+alkohol: 6.5
+restextrakt: 4.1
+co2: 4.5
+malze:
+- name: Maris Otter
+  kg: 2.54
+- name: Pilsner
+  kg: 2.54
+- name: CaraAmber
+  kg: 0.29
+- name: CaraRye
+  kg: 0.29
+- name: Roasted Barley
+  kg: 0.43
+maischen:
+  form: infusion
+  hauptguss_l: 25.0
+  einmaisch_c: 55.0
+  rasten:
+  - c: 55.0
+    min: 10.0
+  - c: 68.0
+    min: 60.0
+  - c: 78.0
+    min: 10.0
+  abmaisch_c: 78.0
+  nachguss_l: 3.7
+kochzeit_min: 60.0
+hopfen:
+- sorte: Denali
+  g: 17.9
+  alpha: 14.2
+  typ: kochen
+  min: 60.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moss
+  menge: 5.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 5.0
+- name: Bio Kakao Nibs
+  menge: 400.0
+  einheit: g
+  zeitpunkt: gaerung
+hefe: 'WYEAST #1007 German Ale'
+gaertemperatur: 18-20
+annahmen: []
+import_datei: Irish_Chocolate_Stout.json

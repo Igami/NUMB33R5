@@ -1,0 +1,52 @@
+name: 40-Niner
+sorte: California Common
+status: abgefuellt
+braudatum: '2024-03-17'
+sud: 3
+nummer: 770
+rezept: rezepte/angepasst/40-niner.yaml
+hefe: M54
+gaertemperatur: 17,5
+anlass: ''
+messwerte:
+  hauptguss_l: 17.5
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 13.5
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 13.7
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2024-03-17'
+    plato: 13.7
+    notiz: 14,2 °Brix (Refraktometer), nach High Gravity
+  - datum: '2024-03-20'
+    plato: 5.9
+    notiz: 10,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2024-05-31'
+    plato: 4.5
+    notiz: 8,6 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; nach dem Abfüllen
+  restextrakt: 4.5
+  abfuelldatum: '2024-05-28'
+  abfuell_l: null
+  zucker_g: null
+  flaschen: []
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  High Gravity: 4 L Wasser zugegeben, 17,8 → 14,2 °Brix (daraus rund 19,8 L).
+
+  Karbonisierung: 3,2 bar bei 17,5 °C, 1,46 bar bei 1 °C, 2,4 bar bei 10 °C.

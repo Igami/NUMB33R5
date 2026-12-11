@@ -1,0 +1,51 @@
+name: Polar Pils
+sorte: Pils
+status: abgefuellt
+braudatum: '2024-11-23'
+sud: 9
+nummer: 1053
+rezept: rezepte/angepasst/polar-pils-2024-09.yaml
+hefe: S-189
+gaertemperatur: ''
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 12.5
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2024-11-23'
+    plato: 12.5
+    notiz: 13,0 °Brix (Refraktometer)
+  - datum: '2024-12-16'
+    plato: 4.1
+    notiz: 7,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 4.1
+  abfuelldatum: '2025-02-02'
+  abfuell_l: 16
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 48
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  High Gravity: 2,5 L Wasser zugegeben.
+
+  Flaschenzahl aus 16 L ÷ 330 ml berechnet.

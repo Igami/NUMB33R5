@@ -1,0 +1,85 @@
+# Von Hand gepflegte Fassung zum Sud vom 21.04.2024 (Sud 04/2024).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Winterbier Brand 2019
+sorte: Belgisches Dunkel
+autor: Nurder
+quelle: www.maischemalzundmehr.de
+datum: 24.10.2023
+beschreibung: "Geklaut aus der Grainfather App\r\nAll Grain Rezept von Born de Vries\r\nSehr leckeres\
+  \ Winterbier\r\nBelgian Dark Strong Ale"
+anmerkung: |-
+  Gärung:
+  21 Grad für 14 Tage
+  22 Grad für 14 Tage
+  Coldcrash 5 Grad für 2 Tage
+ausschlag_l: 17.0
+sha: 51.0
+stammwuerze: 13.6
+ibu: 32.1
+ebc: null
+alkohol: null
+restextrakt: 4.5
+co2: 5.5
+malze:
+- name: Pale Ale Malz
+  kg: 2.33
+- name: Münchner Malz
+  kg: 1.82
+- name: Chocolate Malz
+  kg: 0.15
+- name: Caramünch
+  kg: 0.105
+- name: Sauermalz
+  kg: 0.07
+- name: Rohrohrzucker
+  kg: 0.32
+maischen:
+  form: infusion
+  hauptguss_l: 14.5
+  einmaisch_c: 62.0
+  rasten:
+  - c: 62.0
+    min: 40.0
+  - c: 72.0
+    min: 30.0
+  - c: 78.0
+    min: 5.0
+  abmaisch_c: 78.0
+  nachguss_l: 11.5
+kochzeit_min: 60.0
+hopfen:
+- sorte: Magnum
+  g: 17.0
+  alpha: 12.4
+  typ: vorderwuerze
+  min: 60.0
+- sorte: Chinook
+  g: 4.0
+  alpha: 11.1
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges:
+- name: Zimt gemahlen
+  menge: 28.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 60.0
+- name: Knorpeltang (Irish Moos)
+  menge: 2.2
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: S-33
+gaertemperatur: '21'
+annahmen: []
+import_datei: Winterbier_Brand_2019.json
+aenderungen:
+- Menge, Sudhausausbeute und Stammwürze sind aus den tatsächlichen Werten geschätzt; die Angaben auf MMuM
+  (8 °P bei 6 % Alkohol) passen nicht zusammen.
+- Mengen mit MMuM bei 62 % Sudhausausbeute berechnet und auf 11 L angepasst.
+- 'Schüttung: Pale Ale 2,33 kg, Münchner 1,82 kg, Chocolate 150 g, Caramünch 105 g, Sauermalz 70 g, Rohrohrzucker
+  320 g.'
+- 'Hopfen: Vorderwürze 17 g mit 12,4 %, 10 min 4 g mit 11,1 % (Magnum, Chinook).'
+- Hefe S-33 statt M42.
+- High Gravity 3 L.

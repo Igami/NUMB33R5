@@ -1,0 +1,67 @@
+# Importiert aus Gageloel.json – Originalrezept, nicht von Hand ändern.
+name: Gageløl
+sorte: Frucht-, Gewürz- und Kräuterbiere
+autor: integrator
+quelle: www.maischemalzundmehr.de
+datum: 03.12.2017
+beschreibung: Goldgelbes, leicht trübes und nicht zu bitteres Bier, der Gagel bringt eine würzige Note
+  rein die ganz leicht nach Minze schmeckt. Massentauglicher Pilsersatz.
+anmerkung: |-
+  Mein Freund (O-Raily) trat mit der Idee an mich ran, in seinem Garten Gagel anzubauen und davon ein Bier zu brauen. Nach einigen Tage des lesens haben wir den Gagel zwar angebaut aber für das erste Bier hier http://www.wildfoods.ca/store/brewery-supplies/sweet-gale bestellt. Nach lesen diverser Rezeptvorschläge habe ich diese kombiniert.
+  Wir haben das Bier nur leicht gebittert damit der Gagel ein Chance hat sein Aroma und Geschmack zu Geltung zu bringen. Die 22 IBU sind ohne den Gagel.
+
+  Brauen im Grainfather - Restalkalität 3,4°dH - Nachisomisierung 15 min.
+ausschlag_l: 26.0
+sha: 56.9
+stammwuerze: 13.0
+ibu: 22.0
+ebc: 7.0
+alkohol: 4.9
+restextrakt: 3.4
+co2: 5.0
+malze:
+- name: Pale Ale Malz
+  kg: 4.0
+- name: Hafer Malz
+  kg: 2.0
+maischen:
+  form: infusion
+  hauptguss_l: 19.7
+  einmaisch_c: 57.0
+  rasten:
+  - c: 55.0
+    min: 10.0
+  - c: 63.0
+    min: 30.0
+  - c: 73.0
+    min: 30.0
+  abmaisch_c: 78.0
+  nachguss_l: 17.6
+kochzeit_min: 90.0
+hopfen:
+- sorte: Saphir
+  g: 34.0
+  alpha: 4.2
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Hallertauer Mittelfrüh
+  g: 42.0
+  alpha: 3.1
+  typ: kochen
+  min: 0.0
+stopfhopfen: []
+sonstiges:
+- name: Gagel
+  menge: 8.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+- name: Gagel
+  menge: 8.0
+  einheit: g
+  zeitpunkt: kochen
+  min: 0.0
+hefe: Safale S-04
+gaertemperatur: 18-21
+annahmen: []
+import_datei: Gageloel.json

@@ -1,0 +1,74 @@
+# Von Hand gepflegte Fassung zum Sud vom 24.02.2024 (Sud 02/2024).
+name: Heicardo Hell I. (Sud 02/2024)
+sorte: Kölsch
+autor: Ricardo
+quelle: www.maischemalzundmehr.de
+datum: 11.10.2014
+beschreibung: frisches Kölsch (bzw. Wiess) mit einem Hauch Citrus-Aroma
+anmerkung: |-
+  Unser Wasser passen wir mit etwas Milchsäure an, um auf ca. 4-5° dH zu kommen.
+
+  Alternativ können auch die Hefen Colonia F, S-33 benutzt werden. Wir waren mit der Notti aber am meisten zufrieden.
+  [Ergänzung Frühling 2016: Die SAFALE K-97 ist nun unser Favorit für dieses Bier]
+
+  Mittlerweile klären wir unser Heicardo Hell I. auch mit Irish Moss (10 min vor Kochende), was in Verbindung mit der Notti sehr gut funktioniert.
+  Die dritte Ausbaustufe war bei uns die Zwangscarbonisierung. Eine Woche nach der Hauptgärung (und Zwangskarbonisierung) schmeckte es nach unserem Geschmack noch nicht ausgereift, übliche Biertrinker konnten aber keinen Unterschied feststellen.
+
+  Wir haben unser Heicardo Hell I. zur "5. blinde Hobbybrauerverkostung" vom Hobbybrauer-Forum (insb. Philipp) eingeschickt. Mit insgesamt 40,7 Punkten konnte dieses Bier die meisten Tester überzeugen. Die Nachfrage nach dem Rezept beantworte ich nun hiermit ;-)
+ausschlag_l: 28.0
+sha: 59.0
+stammwuerze: 13.0
+ibu: 19.3
+ebc: null
+alkohol: 5.2
+restextrakt: null
+co2: 5.5
+malze:
+- name: Pilsner Malz
+  kg: 4.284
+- name: Sauermalz
+  kg: 0.812
+- name: Wiener Malz
+  kg: 0.63
+- name: Weizenmalz hell
+  kg: 0.504
+maischen:
+  form: infusion
+  hauptguss_l: 22.0
+  einmaisch_c: 60.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 67.0
+    min: 60.0
+  abmaisch_c: 78.0
+  nachguss_l: 22.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Tradition
+  g: 36.0
+  alpha: 7.0
+  typ: kochen
+  min: 50.0
+- sorte: Cascade
+  g: 18.0
+  alpha: 5.1
+  typ: whirlpool
+  min: 0.0
+stopfhopfen: []
+sonstiges:
+- name: Irish Moos
+  menge: 5.6
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+hefe: K-97
+gaertemperatur: '18'
+annahmen: []
+import_datei: Heicardo_Hell_I.json
+aenderungen:
+- Auf 20 L bei 59 % Sudhausausbeute umgerechnet, dann alles × 1,4 auf 28 L erhöht.
+- 'Schüttung: Pilsner 3,06 + 1,224 kg, Sauermalz 580 + 232 g, Wiener 450 + 180 g, Weizen 360 + 144 g (notiert
+  1440 g, Faktor 1,4 ergibt 144 g). Malz mit 125 g Wasser konditioniert.'
+- 'Hopfen: 50 min Tradition 36 g (notiert 3,6 g, umgerechnet 36 g), Whirlpool Cascade 18 g.'
+- Irish Moos 5,6 g (15 min).

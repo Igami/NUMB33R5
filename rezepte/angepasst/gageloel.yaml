@@ -1,0 +1,80 @@
+# Von Hand gepflegte Fassung zum Sud vom 23.11.2024 (Sud 08/2024).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Gageløl
+sorte: Frucht-, Gewürz- und Kräuterbiere
+autor: integrator
+quelle: www.maischemalzundmehr.de
+datum: 03.12.2017
+beschreibung: Goldgelbes, leicht trübes und nicht zu bitteres Bier, der Gagel bringt eine würzige Note
+  rein die ganz leicht nach Minze schmeckt. Massentauglicher Pilsersatz.
+anmerkung: |-
+  Mein Freund (O-Raily) trat mit der Idee an mich ran, in seinem Garten Gagel anzubauen und davon ein Bier zu brauen. Nach einigen Tage des lesens haben wir den Gagel zwar angebaut aber für das erste Bier hier http://www.wildfoods.ca/store/brewery-supplies/sweet-gale bestellt. Nach lesen diverser Rezeptvorschläge habe ich diese kombiniert.
+  Wir haben das Bier nur leicht gebittert damit der Gagel ein Chance hat sein Aroma und Geschmack zu Geltung zu bringen. Die 22 IBU sind ohne den Gagel.
+
+  Brauen im Grainfather - Restalkalität 3,4°dH - Nachisomisierung 15 min.
+ausschlag_l: 20.0
+sha: 56.9
+stammwuerze: 13.0
+ibu: 14.7
+ebc: 7.0
+alkohol: 4.9
+restextrakt: 3.4
+co2: 5.0
+malze:
+- name: Pale Ale Malz
+  kg: 2.61
+- name: Haferflocken
+  kg: 1.5
+- name: Sauermalz
+  kg: 0.51
+- name: Pilsner Malz
+  kg: 0.15
+maischen:
+  form: infusion
+  hauptguss_l: 15.2
+  einmaisch_c: 57.0
+  rasten:
+  - c: 55.0
+    min: 10.0
+  - c: 63.0
+    min: 30.0
+  - c: 73.0
+    min: 30.0
+  abmaisch_c: 78.0
+  nachguss_l: 13.5
+kochzeit_min: 90.0
+hopfen:
+- sorte: Chinook
+  g: 10.0
+  alpha: 11.1
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Spalter Select
+  g: 25.0
+  alpha: 3.9
+  typ: kochen
+  min: 0.0
+stopfhopfen: []
+sonstiges:
+- name: Gagel
+  menge: 7.5
+  einheit: g
+  zeitpunkt: kochen
+  min: 15.0
+- name: Gagel
+  menge: 7.5
+  einheit: g
+  zeitpunkt: kochen
+  min: 0.0
+hefe: Safale S-04
+gaertemperatur: 18-21
+annahmen: []
+import_datei: Gageloel.json
+aenderungen:
+- Mit MMuM von 26 L / 56,9 % auf 20 L Ausschlagwürze bei 56,9 % Sudhausausbeute umgerechnet; Wasser und
+  Rasten wie umgerechnet.
+- 'Schüttung: Pale Ale 2,61 kg, Sauermalz 0,51 kg, Haferflocken 1,5 kg statt Hafermalz.'
+- 'Haferflocken vergessen: nachträglich mit 5,5 L Wasser und 150 g Pilsner 60 min bei 67 °C gemaischt,
+  durch den alten Treber geläutert, danach 20 min gekocht.'
+- 'Hopfen: Vorderwürze Chinook 10 g (statt Saphir), 0 min Spalter Select 25 g (statt Mittelfrüh); Gagel
+  7,5 g bei 15 min und 7,5 g bei 0 min.'
