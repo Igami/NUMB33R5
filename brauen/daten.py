@@ -69,6 +69,7 @@ def speichere(pfad: Path, inhalt: Any, kopf: str | None = None) -> None:
 def slug(text: str) -> str:
     t = text.replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
     t = t.replace("Ä", "Ae").replace("Ö", "Oe").replace("Ü", "Ue")
+    t = t.replace("ø", "oe").replace("Ø", "Oe")
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode()
     t = re.sub(r"[^A-Za-z0-9]+", "-", t).strip("-").lower()
     return t or "ohne-name"

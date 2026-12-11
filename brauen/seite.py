@@ -257,6 +257,14 @@ def erzeuge(docs: Path | None = None) -> Path:
             _schreibe(docs / "rezepte" / f"{rp.stem}.md", rezept_md(r))
         _schreibe(docs / "rezepte" / f"{rp.stem}-original.md", rezept_md(r))
         rezepte.append((rp.stem, r, angepasst.exists()))
+    # Weitere Fassungen (z. B. mehrfach gebraute Rezepte): angepasst/ ohne gleichnamiges Original
+    for ap in sorted((daten.REZEPTE / "angepasst").glob("*.yaml")):
+        if (daten.REZEPTE / ap.name).exists():
+            continue
+        r = daten.lade(ap)
+        _schreibe(docs / "protokolle" / f"{ap.stem}.html", protokoll_html(str(ap))[0])
+        _schreibe(docs / "rezepte" / f"{ap.stem}.md", rezept_md(r, f"../protokolle/{ap.stem}.html"))
+        rezepte.append((ap.stem, r, True))
     _schreibe(docs / "rezepte" / "index.md", "# Rezepte\n\n" + _tabelle(
         ["Rezept", "Sorte", "Stammwürze", "IBU", "angepasst"],
         [[f"[{r['name']}]({s}.md)", r.get("sorte"), _z(r.get("stammwuerze"), 1, "°P"), _z(r.get("ibu"), 0),
