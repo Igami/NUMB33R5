@@ -1,0 +1,77 @@
+name: Polar Pils
+sorte: Pils
+status: abgefuellt
+braudatum: '2026-08-29'
+sud: 5
+nummer: 1053
+rezept: rezepte/angepasst/polar-pils.yaml
+hefe: S-189
+gaertemperatur: '9'
+anlass: ''
+hopfen_geplant:
+  vorderwuerze:
+  - Perle
+  aroma:
+  - Mittelfrüh
+  stopfen:
+  - Polaris
+messwerte:
+  hauptguss_l: 13.5
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 11.25
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 12.5
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2026-08-31'
+    plato: 12.5
+    notiz: 13,0 °Brix (Refraktometer)
+  - datum: '2026-09-07'
+    plato: 7.5
+    notiz: 11,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2026-09-10'
+    plato: 5.0
+    notiz: 8,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2026-09-14'
+    plato: 5.0
+    notiz: 8,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2026-09-18'
+    plato: 4.8
+    notiz: 8,6 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2026-10-25'
+    plato: 4.0
+    notiz: 7,7 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 4.0
+  abfuelldatum: '2026-10-25'
+  abfuell_l: 12.5
+  zucker_g: 51.5
+  flaschen:
+  - ml: 330
+    anzahl: 38
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+notizen: |
+  Abgefüllte Menge aus 38 × 330 ml berechnet.
+
+  High Gravity: 3 L Wasser zugegeben.
+
+  Offen vergoren (wegen Stopfen).
+
+  Zucker ins Fass: 6,7 g/L − 2,8 = 3,9 g/L; 3,9 g/L × 13,2 L = 51,5 g. (Ziel 5,5 g/L CO₂, alle Angaben sind g/L Zucker)
+
+  Sauermalz mit dem MMuM-Tool ans eigene Wasser angepasst.
+
+  Druck im Fass aufgebaut, unter Druck abgefüllt.
+
+  Beim Kochen Tauchsieder verwendet, dadurch ungewollte Karamellisierung.

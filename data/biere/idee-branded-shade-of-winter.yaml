@@ -1,0 +1,43 @@
+name: Branded Shade of Winter
+sorte: Belgisches Dunkel
+status: idee
+braudatum: null
+sud: null
+nummer: null
+rezept: null
+hefe: M42
+gaertemperatur: '21'
+anlass: Marcel
+hopfen_geplant:
+  vorderwuerze:
+  - Magnum
+  aroma:
+  - Chinook
+  stopfen: []
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: null
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung: []
+  restextrakt: null
+  abfuelldatum: null
+  abfuell_l: null
+  zucker_g: null
+  flaschen: []
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+notizen: Aus Brauplan 2026.ods übernommen, 2026 nicht gebraut.

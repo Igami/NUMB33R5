@@ -1,0 +1,74 @@
+name: Kaventsmann
+sorte: Barley Wine
+status: abgefuellt
+braudatum: '2026-05-16'
+sud: 4
+nummer: 1049
+rezept: rezepte/angepasst/kaventsmann.yaml
+hefe: US-05
+gaertemperatur: 18..21
+anlass: Weihnachten
+hopfen_geplant:
+  vorderwuerze: []
+  aroma: []
+  stopfen:
+  - Summit
+messwerte:
+  hauptguss_l: 14.8
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 18.0
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 24.8
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2026-05-16'
+    plato: 24.8
+    notiz: 25,8 °Brix (Refraktometer)
+  - datum: '2026-05-20'
+    plato: 10.3
+    notiz: 18,6 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt
+  - datum: '2026-05-23'
+    plato: 8.2
+    notiz: 16,0 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt; auf 1 °C eingestellt
+  - datum: '2026-05-25'
+    plato: 8.2
+    notiz: 16,0 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt; gestopft mit 120 g Summit
+  - datum: '2026-05-28'
+    plato: 8.2
+    notiz: 16,0 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt; auf 3 °C eingestellt, ins Fass
+      auf 80 g Cognacfass-Holzchips
+  - datum: '2026-10-25'
+    plato: 7.2
+    notiz: 14,8 °Brix (Refraktometer), °P alkoholkorrigiert geschätzt; abgefüllt
+  restextrakt: 7.2
+  abfuelldatum: '2026-10-25'
+  abfuell_l: 12.2
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 37
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+notizen: |
+  Doppelmaische: Hauptguss 14,8 L, 1. Nachguss 5,6 L, 2. Nachguss nach dem zweiten Maischen 12,4 L.
+
+  Whirlpool 10 min nach Flameout, Hopfenseihen 40 min nach Whirlpool.
+
+  Hopfen von 2017.
+
+  Ab 28.05. im Fass auf 80 g Cognacfass-Holzchips gelagert; keine erneute Hefegabe notiert.
+
+  Unter Druck im Fass vergoren, Lagerung bei etwa 18 °C im Keller. Kein High Gravity.
+
+  Abgefüllte Menge aus 37 × 330 ml berechnet.

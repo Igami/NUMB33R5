@@ -1,0 +1,77 @@
+name: D|C Blue Brut IPA
+sorte: IPA
+status: abgefuellt
+braudatum: '2026-02-22'
+sud: 2
+nummer: 2141
+rezept: rezepte/angepasst/d-c-brut-ipa.yaml
+hefe: BE-134
+gaertemperatur: '22'
+anlass: Niels
+hopfen_geplant:
+  vorderwuerze: []
+  aroma:
+  - Lilly
+  - Galaxy
+  - Cascade
+  stopfen:
+  - Lilly
+  - Amarillo
+  - Simcoe
+  - Sorachi Ace
+messwerte:
+  hauptguss_l: 17
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: 20
+  nachguss_c: null
+  vorderwuerze_p: 17.1
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 13.1
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2026-02-23'
+    plato: 13.1
+    notiz: 13,6 °Brix (Refraktometer)
+    c: 22
+  - datum: '2026-02-25'
+    plato: 6.1
+    notiz: 10,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+    c: 22
+  - datum: '2026-02-28'
+    plato: 3.3
+    notiz: 7,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+    c: 22
+  - datum: '2026-03-03'
+    plato: 3.2
+    notiz: 6,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; gestopft
+    c: 22
+  - datum: '2026-03-05'
+    notiz: mit Zucker ins Fass gefüllt
+  restextrakt: 3.2
+  abfuelldatum: '2026-04-26'
+  abfuell_l: 23
+  zucker_g: 101
+  flaschen:
+  - ml: 330
+    anzahl: 70
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+notizen: |
+  Maischen: nicht jodnormal. +30 min, danach +100 g Pilsner für 60 min, danach +200 g Pilsner für 60 min, danach über Nacht bei 65 °C, immer noch nicht jodnormal. 30 min bei 72 °C, nicht jodnormal, bei 78 °C abgemaischt. Vermutung: Polenta muss vorher aufgekocht werden.
+
+  5× vorschießen, 20 min Läuterruhe. Nachguss bis 17,8 °Brix Vorderwürze (Wortlaut der Notiz).
+
+  Verdampfung 5,3 L/h. Whirlpool 10 min nach Flameout, Hopfenseihen 20 min nach Whirlpool.
+
+  Zucker ins Fass: 6,4 g/L − 2,0 (Restzucker) = 4,4 g/L; 4,4 g/L × 23 L = 101 g.
+
+  Cold Crash vor dem Abfüllen bei 0,8 bar und 1 °C.
