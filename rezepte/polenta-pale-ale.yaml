@@ -1,0 +1,54 @@
+# Importiert aus Polenta_Pale_Ale.json – Originalrezept, nicht von Hand ändern.
+name: Polenta Pale Ale
+sorte: Maisbier
+autor: Alt-Phex
+quelle: www.maischemalzundmehr.de
+datum: 14.05.2020
+beschreibung: Helles, süffiges Sommerbierchen mit 40% Polenta/Maisgries und dem erfrischenden Aroma des
+  Azacca
+anmerkung: "Sehr erfrischendes Sommerbier das durch seinen schlanken Körper, den hohen Vergärungsgrad\
+  \ und den Zitrusaromen des Azacca ein bißchen an ein belgisches Wit erinnert. \n\nWer diesen exotischen\
+  \ Hopfen nicht zur Hand hat nimmt einfach Citra, Cascade oder einen ähnlichen C-Hopfen. Aber die 2g/L\
+  \ nicht überschreiten, weniger ist oft mehr. Der Bitterhopfen kann natürlich auch beliebig ersetzt werden."
+ausschlag_l: 25.0
+sha: 59.2
+stammwuerze: 12.0
+ibu: 25.0
+ebc: 5.0
+alkohol: 5.5
+restextrakt: 2.4
+co2: 5.5
+malze:
+- name: Pilsener Malz
+  kg: 3.0
+- name: Polenta / Maisgries
+  kg: 2.0
+- name: Carapils
+  kg: 0.1
+maischen:
+  form: infusion
+  hauptguss_l: 15.0
+  einmaisch_c: 73.0
+  rasten:
+  - c: 67.0
+    min: 60.0
+  abmaisch_c: 67.0
+  nachguss_l: 15.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Bravo
+  g: 17.0
+  alpha: 16.0
+  typ: vorderwuerze
+  min: 60.0
+- sorte: Azacca
+  g: 50.0
+  alpha: 12.7
+  typ: whirlpool
+  min: 0.0
+stopfhopfen: []
+sonstiges: []
+hefe: S-04
+gaertemperatur: '16'
+annahmen: []
+import_datei: Polenta_Pale_Ale.json

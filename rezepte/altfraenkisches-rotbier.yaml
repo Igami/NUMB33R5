@@ -1,0 +1,75 @@
+# Importiert aus Altfraenkisches_Rotbier.json – Originalrezept, nicht von Hand ändern.
+name: Altfränkisches Rotbier
+sorte: Nürnberger Rotbier
+autor: Bergbrauerbierbräu
+quelle: www.maischemalzundmehr.de
+datum: 25.12.2019
+beschreibung: traditionelles, Rotbier wie es (vielleicht) schon im Mittelalter gebraut wurde.
+anmerkung: |-
+  In Nürnberg wurde das Original Nürnberger Rotbier bereits seit dem frühen Mittelalter nach eigenen Braugesetzen gebraut.
+  Im Mittelalter war Rotbier weit verbreitet, geriet dann aber nahezu in Vergessenheit. Bis zum Beginn der Industrialisierung, Mitte des 19. Jh. war das Rotbier das meistgebraute Bier in Nürnberg.  Hier mein Versuch diese  Spezialität wiederzubeleben.  Bei der Karbonisierung sollte man Vorsicht walten lassen!
+ausschlag_l: 31.0
+sha: 70.6
+stammwuerze: 13.5
+ibu: 29.0
+ebc: 24.0
+alkohol: 5.8
+restextrakt: 2.4
+co2: 4.0
+malze:
+- name: Wiener Malz
+  kg: 4.4
+- name: Carared
+  kg: 0.6
+- name: Melanoidinmalz
+  kg: 0.5
+- name: Rauchmalz
+  kg: 0.3
+- name: Haferflocken
+  kg: 0.2
+maischen:
+  form: infusion
+  hauptguss_l: 22.0
+  einmaisch_c: 42.0
+  rasten:
+  - c: 48.0
+    min: 30.0
+  - c: 64.0
+    min: 60.0
+  - c: 72.0
+    min: 30.0
+  abmaisch_c: 78.0
+  nachguss_l: 21.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Hallertauer Perle
+  g: 20.0
+  alpha: 6.7
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Hallertauer mittelfrüh
+  g: 20.0
+  alpha: 3.2
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Saazer Rohhopfen
+  g: 30.0
+  alpha: 3.5
+  typ: kochen
+  min: 70.0
+- sorte: Hallertauer mittelfrüh
+  g: 7.0
+  alpha: 3.2
+  typ: kochen
+  min: 10.0
+- sorte: Williamette
+  g: 10.0
+  alpha: 4.8
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges: []
+hefe: Mangrove Jacks Californian Lager M54
+gaertemperatur: '16'
+annahmen: []
+import_datei: Altfraenkisches_Rotbier.json

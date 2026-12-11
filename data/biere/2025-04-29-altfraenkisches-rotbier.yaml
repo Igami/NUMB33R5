@@ -1,0 +1,53 @@
+name: Altfränkisches Rotbier
+sorte: Nürnberger Rotbier
+status: abgefuellt
+braudatum: '2025-04-29'
+sud: 5
+nummer: 1187
+rezept: rezepte/angepasst/altfraenkisches-rotbier.yaml
+hefe: M54
+gaertemperatur: '16'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 12.5
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2025-04-29'
+    plato: 12.5
+    notiz: 13,0 °Brix (Refraktometer)
+  - datum: '2025-06-22'
+    plato: 3.8
+    notiz: 7,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; aus einer Flasche gemessen
+  restextrakt: 3.8
+  abfuelldatum: '2025-06-21'
+  abfuell_l: 16
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 48
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  High Gravity: 2 L Wasser zugegeben.
+
+  Whirlpool 10 min, Hopfenseihen 20 min.
+
+  Flaschenzahl aus 16 L ÷ 330 ml berechnet.

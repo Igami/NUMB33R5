@@ -1,0 +1,84 @@
+# Von Hand gepflegte Fassung zum Sud vom 29.04.2025 (Sud 05/2025).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Altfränkisches Rotbier
+sorte: Nürnberger Rotbier
+autor: Bergbrauerbierbräu
+quelle: www.maischemalzundmehr.de
+datum: 25.12.2019
+beschreibung: traditionelles, Rotbier wie es (vielleicht) schon im Mittelalter gebraut wurde.
+anmerkung: |-
+  In Nürnberg wurde das Original Nürnberger Rotbier bereits seit dem frühen Mittelalter nach eigenen Braugesetzen gebraut.
+  Im Mittelalter war Rotbier weit verbreitet, geriet dann aber nahezu in Vergessenheit. Bis zum Beginn der Industrialisierung, Mitte des 19. Jh. war das Rotbier das meistgebraute Bier in Nürnberg.  Hier mein Versuch diese  Spezialität wiederzubeleben.  Bei der Karbonisierung sollte man Vorsicht walten lassen!
+ausschlag_l: 20.0
+sha: 70.6
+stammwuerze: 13.5
+ibu: 26.1
+ebc: 24.0
+alkohol: 5.8
+restextrakt: 2.4
+co2: 4.0
+malze:
+- name: Wiener Malz
+  kg: 2.665
+- name: Carared
+  kg: 0.39
+- name: Münchner Malz
+  kg: 0.32
+- name: Rauchmalz
+  kg: 0.19
+- name: Sauermalz
+  kg: 0.175
+- name: Haferflocken
+  kg: 0.13
+maischen:
+  form: infusion
+  hauptguss_l: 14.2
+  einmaisch_c: 42.0
+  rasten:
+  - c: 48.0
+    min: 30.0
+  - c: 64.0
+    min: 60.0
+  - c: 72.0
+    min: 30.0
+  abmaisch_c: 78.0
+  nachguss_l: 13.5
+kochzeit_min: 90.0
+hopfen:
+- sorte: Perle
+  g: 11.0
+  alpha: 7.7
+  typ: vorderwuerze
+  min: 90.0
+  erntejahr: 2020
+- sorte: Spalter Select
+  g: 11.0
+  alpha: 3.9
+  typ: vorderwuerze
+  min: 90.0
+  erntejahr: 2018
+- sorte: Mandarina Bavaria
+  g: 8.0
+  alpha: 8.4
+  typ: kochen
+  min: 70.0
+  erntejahr: 2019
+- sorte: Spalter Select
+  g: 12.0
+  alpha: 3.9
+  typ: kochen
+  min: 10.0
+  erntejahr: 2018
+stopfhopfen: []
+sonstiges: []
+hefe: M54
+gaertemperatur: '16'
+annahmen: []
+import_datei: Altfraenkisches_Rotbier.json
+aenderungen:
+- Mit MMuM von 31 L / 70,6 % auf 20 L Ausschlagwürze bei 70,6 % Sudhausausbeute umgerechnet; Wasser und
+  Rasten wie umgerechnet.
+- 'Schüttung: 175 g Wiener durch Sauermalz und das Melanoidinmalz durch 320 g Münchner ersetzt.'
+- 'Hopfen: Vorderwürze Perle 2020 11 g + Spalter Select 2018 11 g, 70 min Mandarina Bavaria 2019 8 g,
+  10 min Spalter Select 2018 12 g. Pellets Typ 90 statt Rohhopfen mit 0,9 umgerechnet.'
+- High Gravity 2 L.

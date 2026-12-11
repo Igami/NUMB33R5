@@ -1,0 +1,61 @@
+# Importiert aus Sommerbier.json – Originalrezept, nicht von Hand ändern.
+name: Sommerbier
+sorte: Pale Ale
+autor: tauroplu
+quelle: www.maischemalzundmehr.de
+datum: 23.03.2011
+beschreibung: Sonnengelber und erfrischend herber Sommergenuss mit dem unvergleichlich citrischen Cascadearoma
+anmerkung: |-
+  Trotz des herben Cascadearomas ist das Bier süffig und abgerundet.
+  Die IBU Werte wurden mit Earls Hopfenrechner für Profis ermittelt. Ich verwende Pellets. - Nachisomerisierungszeit: 15 Min. -
+ausschlag_l: 26.0
+sha: 68.0
+stammwuerze: 13.0
+ibu: 30.0
+ebc: 13.0
+alkohol: 5.0
+restextrakt: 2.9
+co2: 5.3
+malze:
+- name: Pale Ale
+  kg: 2.0
+- name: Münchner Malz
+  kg: 1.5
+- name: Pilsner Malz
+  kg: 1.5
+maischen:
+  form: infusion
+  hauptguss_l: 20.0
+  einmaisch_c: 60.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 63.0
+    min: 35.0
+  - c: 73.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 13.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Cascade
+  g: 31.0
+  alpha: 5.0
+  typ: vorderwuerze
+  min: 90.0
+- sorte: Magnum
+  g: 5.0
+  alpha: 15.0
+  typ: kochen
+  min: 70.0
+- sorte: Cascade
+  g: 30.0
+  alpha: 5.0
+  typ: kochen
+  min: 10.0
+stopfhopfen: []
+sonstiges: []
+hefe: Danstar Nottingham Ale
+gaertemperatur: '20'
+annahmen: []
+import_datei: Sommerbier.json

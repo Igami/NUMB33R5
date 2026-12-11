@@ -1,0 +1,52 @@
+name: Sommerbier
+sorte: Pale Ale
+status: abgefuellt
+braudatum: '2025-08-09'
+sud: 7
+nummer: 89
+rezept: rezepte/angepasst/sommerbier.yaml
+hefe: Danstar Nottingham Ale
+gaertemperatur: '20'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 12.7
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2025-08-09'
+    c: 20
+    plato: 12.7
+    notiz: 13,2 °Brix (Refraktometer), nach High Gravity
+  - datum: '2025-12-05'
+    plato: 4.4
+    notiz: 8,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; abgefüllt
+  restextrakt: 4.4
+  abfuelldatum: '2025-12-05'
+  abfuell_l: null
+  zucker_g: null
+  flaschen: []
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  15 °Brix vor und 13,2 °Brix nach High Gravity (1 L).
+
+  Whirlpool 10 min nach Flameout, Hopfenseihen 20 min nach Whirlpool.
+
+  Gärung im Fass bei 20 °C und 2,2 bar.

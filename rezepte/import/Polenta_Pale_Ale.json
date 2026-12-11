@@ -1,0 +1,65 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Polenta Pale Ale",
+    "Datum": "14.05.2020",
+    "Sorte": "Maisbier",
+    "Autor": "Alt-Phex",
+    "Ausschlagwuerze": 25,
+    "Sudhausausbeute": 59.2,
+    "Stammwuerze": 12,
+    "Bittere": 25,
+    "Farbe": 5,
+    "Alkohol": 5.5,
+    "Kurzbeschreibung": "Helles, s\u00fcffiges Sommerbierchen mit 40% Polenta\/Maisgries und dem erfrischenden Aroma des Azacca",
+    "Malze": [
+        {
+            "Name": "Pilsener Malz",
+            "Menge": 3,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Polenta \/ Maisgries",
+            "Menge": 2,
+            "Einheit": "kg"
+        },
+        {
+            "Name": "Carapils",
+            "Menge": 100,
+            "Einheit": "g"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 15,
+    "Einmaischtemperatur": 73,
+    "Rasten": [
+        {
+            "Temperatur": 67,
+            "Zeit": 60
+        }
+    ],
+    "Abmaischtemperatur": 67,
+    "Nachguss": 15,
+    "Kochzeit_Wuerze": 60,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Bravo",
+            "Menge": 17,
+            "Alpha": 16,
+            "Zeit": 60,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Azacca",
+            "Menge": 50,
+            "Alpha": 12.7,
+            "Zeit": 0,
+            "Typ": "Whirlpool"
+        }
+    ],
+    "Hefe": "S-04",
+    "Gaertemperatur": "16",
+    "Endvergaerungsgrad": 80,
+    "Karbonisierung": 5.5,
+    "Anmerkung_Autor": "Sehr erfrischendes Sommerbier das durch seinen schlanken K\u00f6rper, den hohen Verg\u00e4rungsgrad und den Zitrusaromen des Azacca ein bi\u00dfchen an ein belgisches Wit erinnert. \r\n\r\nWer diesen exotischen Hopfen nicht zur Hand hat nimmt einfach Citra, Cascade oder einen \u00e4hnlichen C-Hopfen. Aber die 2g\/L nicht \u00fcberschreiten, weniger ist oft mehr. Der Bitterhopfen kann nat\u00fcrlich auch beliebig ersetzt werden.\r\n\r\n\r\n\r\n"
+}

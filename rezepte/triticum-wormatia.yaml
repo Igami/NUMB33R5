@@ -1,0 +1,66 @@
+# Importiert aus Triticum_Wormatia.json – Originalrezept, nicht von Hand ändern.
+name: Triticum Wormatia
+sorte: Helles Hefeweizen
+autor: Gambrinus zu Borbetomagus
+quelle: www.maischemalzundmehr.de
+datum: 29.11.2012
+beschreibung: Dieses Weizenbier zielt auf Bananenaromen ab. Auch für jeden Anfänger ein schönes Weizen,
+  das mit Sicherheit gelingt.
+anmerkung: Das Maischverfahren wurde einfach gehalten, mit ansteigender Infusion. Die Weizenrast wurde
+  bewußt weg gelassen, um wenig bis keine Nelkenaroman zu produzieren. Alles Banane... Ihr werdet schon
+  in der HG einen starken Bananengeruch bemerken. Wenn ihr dann einmal probiert, bekommt ihr das volle
+  Bananenbrett, fast schon zuviel. Das wird sich aber nach der NG ein wenig legen. Deutliche Bananenester
+  werdet ihr dennoch schmecken können, genau richtig dosiert. Rundum ein süffiges Weizen das jedem schmeckt,
+  auch meine Frau ist begesitert. Mein bisher bestes Weizen.
+ausschlag_l: 24.0
+sha: 54.1
+stammwuerze: 13.0
+ibu: 17.0
+ebc: 9.0
+alkohol: 5.6
+restextrakt: 4.5
+co2: 6.5
+malze:
+- name: Pilsener
+  kg: 1.5
+- name: Weizen Hell
+  kg: 3.0
+- name: Wiener
+  kg: 1.5
+maischen:
+  form: infusion
+  hauptguss_l: 24.0
+  einmaisch_c: 57.0
+  rasten:
+  - c: 55.0
+    min: 15.0
+  - c: 62.0
+    min: 50.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 18.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Saphir
+  g: 22.0
+  alpha: 5.0
+  typ: kochen
+  min: 90.0
+- sorte: Saphir
+  g: 12.0
+  alpha: 5.0
+  typ: kochen
+  min: 15.0
+- sorte: Saphir Wirlpool
+  g: 10.0
+  alpha: 5.0
+  typ: kochen
+  min: 0.0
+stopfhopfen: []
+sonstiges: []
+hefe: WLP300 oder Zyferm 33 oder Wyeast 3068
+gaertemperatur: 20-22
+annahmen:
+- '''Endvergaerungsgrad'' 4.5 als Restextrakt in °P gedeutet (= 65 % scheinbarer EVG).'
+import_datei: Triticum_Wormatia.json

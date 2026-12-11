@@ -1,0 +1,68 @@
+# Von Hand gepflegte Fassung zum Sud vom 22.03.2025 (Sud 03/2025).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Grubengold
+sorte: Stout
+autor: kurz.reini
+quelle: www.maischemalzundmehr.de
+datum: 16.09.2017
+beschreibung: Gebraut mit dem Speidel Braumeister
+anmerkung: Das Rezept stammt von "auftauer" und war das beste Stout, das ich bis jetzt probiert habe!
+ausschlag_l: 20.0
+sha: 63.7
+stammwuerze: 15.0
+ibu: 28.8
+ebc: 100.0
+alkohol: 5.4
+restextrakt: 4.2
+co2: 5.0
+malze:
+- name: Pilsner
+  kg: 2.4
+- name: Münchner
+  kg: 0.96
+- name: Chocolate
+  kg: 0.48
+- name: Gerstenflocken
+  kg: 0.48
+- name: Carared
+  kg: 0.28
+- name: Caramünch 2
+  kg: 0.2
+maischen:
+  form: infusion
+  hauptguss_l: 16.8
+  einmaisch_c: 66.0
+  rasten:
+  - c: 64.0
+    min: 55.0
+  - c: 71.0
+    min: 35.0
+  - c: 76.0
+    min: 15.0
+  - c: 78.0
+    min: 10.0
+  abmaisch_c: 78.0
+  nachguss_l: 8.8
+kochzeit_min: 80.0
+hopfen:
+- sorte: Nugget
+  g: 5.0
+  alpha: 14.2
+  typ: vorderwuerze
+  min: 80.0
+- sorte: Summit
+  g: 11.0
+  alpha: 17.0
+  typ: kochen
+  min: 70.0
+stopfhopfen: []
+sonstiges: []
+hefe: M42
+gaertemperatur: '18'
+annahmen: []
+import_datei: Grubengold.json
+aenderungen:
+- Mit MMuM von 25 L / 63,7 % auf 20 L Ausschlagwürze bei 63,7 % Sudhausausbeute umgerechnet; Schüttung,
+  Wasser und Rasten wie umgerechnet.
+- 'Hopfen: Vorderwürze Nugget 5 g, 70 min Summit 11 g (statt 13 g Nugget).'
+- High Gravity 2 L.

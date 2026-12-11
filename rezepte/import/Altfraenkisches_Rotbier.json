@@ -1,0 +1,104 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "Altfr\u00e4nkisches Rotbier",
+    "Datum": "25.12.2019",
+    "Sorte": "N\u00fcrnberger Rotbier",
+    "Autor": "Bergbrauerbierbr\u00e4u",
+    "Ausschlagwuerze": 31,
+    "Sudhausausbeute": 70.6,
+    "Stammwuerze": 13.5,
+    "Bittere": 29,
+    "Farbe": 24,
+    "Alkohol": 5.8,
+    "Kurzbeschreibung": "traditionelles, Rotbier wie es (vielleicht) schon im Mittelalter gebraut wurde. ",
+    "Malze": [
+        {
+            "Name": "Wiener Malz",
+            "Menge": 4400,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Carared",
+            "Menge": 600,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Melanoidinmalz",
+            "Menge": 500,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Rauchmalz",
+            "Menge": 300,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Haferflocken",
+            "Menge": 200,
+            "Einheit": "g"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 22,
+    "Einmaischtemperatur": 42,
+    "Rasten": [
+        {
+            "Temperatur": 48,
+            "Zeit": 30
+        },
+        {
+            "Temperatur": 64,
+            "Zeit": 60
+        },
+        {
+            "Temperatur": 72,
+            "Zeit": 30
+        }
+    ],
+    "Abmaischtemperatur": 78,
+    "Nachguss": 21,
+    "Kochzeit_Wuerze": 90,
+    "Hopfenkochen": [
+        {
+            "Sorte": "Hallertauer Perle",
+            "Menge": 20,
+            "Alpha": 6.7,
+            "Zeit": 90,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Hallertauer mittelfr\u00fch",
+            "Menge": 20,
+            "Alpha": 3.2,
+            "Zeit": 90,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "Saazer Rohhopfen",
+            "Menge": 30,
+            "Alpha": 3.5,
+            "Zeit": 70,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Hallertauer mittelfr\u00fch",
+            "Menge": 7,
+            "Alpha": 3.2,
+            "Zeit": 10,
+            "Typ": "Standard"
+        },
+        {
+            "Sorte": "Williamette",
+            "Menge": 10,
+            "Alpha": 4.8,
+            "Zeit": 10,
+            "Typ": "Standard"
+        }
+    ],
+    "Hefe": "Mangrove Jacks Californian Lager M54",
+    "Gaertemperatur": "16",
+    "Endvergaerungsgrad": 82,
+    "Karbonisierung": 4,
+    "Anmerkung_Autor": "In N\u00fcrnberg wurde das Original N\u00fcrnberger Rotbier bereits seit dem fr\u00fchen Mittelalter nach eigenen Braugesetzen gebraut.\r\nIm Mittelalter war Rotbier weit verbreitet, geriet dann aber nahezu in Vergessenheit. Bis zum Beginn der Industrialisierung, Mitte des 19. Jh. war das Rotbier das meistgebraute Bier in N\u00fcrnberg.  Hier mein Versuch diese  Spezialit\u00e4t wiederzubeleben.  Bei der Karbonisierung sollte man Vorsicht walten lassen!"
+}

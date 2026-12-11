@@ -1,0 +1,62 @@
+# Importiert aus Grubengold.json – Originalrezept, nicht von Hand ändern.
+name: Grubengold
+sorte: Stout
+autor: kurz.reini
+quelle: www.maischemalzundmehr.de
+datum: 16.09.2017
+beschreibung: Gebraut mit dem Speidel Braumeister
+anmerkung: Das Rezept stammt von "auftauer" und war das beste Stout, das ich bis jetzt probiert habe!
+ausschlag_l: 25.0
+sha: 63.7
+stammwuerze: 15.0
+ibu: 31.0
+ebc: 100.0
+alkohol: 5.4
+restextrakt: 4.2
+co2: 5.0
+malze:
+- name: Pilsner
+  kg: 3.0
+- name: Münchner
+  kg: 1.2
+- name: Chocolate
+  kg: 0.6
+- name: Gerstenflocken
+  kg: 0.6
+- name: Carared
+  kg: 0.35
+- name: Caramünch 2
+  kg: 0.25
+maischen:
+  form: infusion
+  hauptguss_l: 21.0
+  einmaisch_c: 66.0
+  rasten:
+  - c: 64.0
+    min: 55.0
+  - c: 71.0
+    min: 35.0
+  - c: 76.0
+    min: 15.0
+  - c: 78.0
+    min: 10.0
+  abmaisch_c: 78.0
+  nachguss_l: 11.0
+kochzeit_min: 80.0
+hopfen:
+- sorte: Nugget
+  g: 6.3
+  alpha: 15.0
+  typ: vorderwuerze
+  min: 80.0
+- sorte: Nugget
+  g: 16.0
+  alpha: 15.0
+  typ: kochen
+  min: 70.0
+stopfhopfen: []
+sonstiges: []
+hefe: Mangrove Jack's M42 - New World Strong Ale
+gaertemperatur: '18'
+annahmen: []
+import_datei: Grubengold.json

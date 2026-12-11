@@ -1,0 +1,65 @@
+# Von Hand gepflegte Fassung zum Sud vom 28.04.2025 (Sud 04/2025).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Polenta Pale Ale
+sorte: Maisbier
+autor: Alt-Phex
+quelle: www.maischemalzundmehr.de
+datum: 14.05.2020
+beschreibung: Helles, süffiges Sommerbierchen mit 40% Polenta/Maisgries und dem erfrischenden Aroma des
+  Azacca
+anmerkung: "Sehr erfrischendes Sommerbier das durch seinen schlanken Körper, den hohen Vergärungsgrad\
+  \ und den Zitrusaromen des Azacca ein bißchen an ein belgisches Wit erinnert. \n\nWer diesen exotischen\
+  \ Hopfen nicht zur Hand hat nimmt einfach Citra, Cascade oder einen ähnlichen C-Hopfen. Aber die 2g/L\
+  \ nicht überschreiten, weniger ist oft mehr. Der Bitterhopfen kann natürlich auch beliebig ersetzt werden."
+ausschlag_l: 20.0
+sha: 59.2
+stammwuerze: 12.0
+ibu: 29.4
+ebc: 5.0
+alkohol: 5.5
+restextrakt: 2.4
+co2: 5.5
+malze:
+- name: Pilsner Malz
+  kg: 1.89
+- name: Polenta
+  kg: 1.5
+- name: Sauermalz
+  kg: 0.61
+- name: Carapils
+  kg: 0.08
+maischen:
+  form: infusion
+  hauptguss_l: 12.0
+  einmaisch_c: 73.0
+  rasten:
+  - c: 67.0
+    min: 60.0
+  abmaisch_c: 78.0
+  nachguss_l: 12.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: Hallertauer Magnum
+  g: 18.0
+  alpha: 12.7
+  typ: vorderwuerze
+  min: 60.0
+  erntejahr: 2018
+- sorte: Vic Secret
+  g: 27.0
+  alpha: 18.6
+  typ: whirlpool
+  min: 0.0
+  erntejahr: 2020
+stopfhopfen: []
+sonstiges: []
+hefe: S-04
+gaertemperatur: '16'
+annahmen: []
+import_datei: Polenta_Pale_Ale.json
+aenderungen:
+- Mit MMuM von 25 L / 59,2 % auf 20 L Ausschlagwürze bei 59,2 % Sudhausausbeute umgerechnet; Wasser wie
+  umgerechnet, abgemaischt bei 78 °C.
+- 'Schüttung: Pilsner 1,89 kg, Polenta 1,5 kg, Sauermalz 0,61 kg, Carapils 80 g.'
+- 'Hopfen: Vorderwürze Magnum 2018 18 g (statt Bravo), Whirlpool Vic Secret 2020 27 g (statt Azacca).'
+- High Gravity 4 L.

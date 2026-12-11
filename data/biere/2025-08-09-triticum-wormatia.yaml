@@ -1,0 +1,57 @@
+name: Triticum Wormatia
+sorte: Weizen
+status: abgefuellt
+braudatum: '2025-08-09'
+sud: 6
+nummer: 257
+rezept: rezepte/angepasst/triticum-wormatia.yaml
+hefe: WLP300, M21 (dazu Wildhefe)
+gaertemperatur: ''
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 12.3
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2025-08-09'
+    plato: 12.3
+    notiz: 12,8 °Brix (Refraktometer), nach High Gravity
+  - datum: '2025-08-31'
+    plato: 4.2
+    notiz: 7,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet; abgefüllt
+  restextrakt: 4.2
+  abfuelldatum: '2025-08-31'
+  abfuell_l: 16.5
+  zucker_g: 170
+  flaschen:
+  - ml: 330
+    anzahl: 50
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  WLP300 kam nicht an, Wildhefe gesehen, M21 nachgekippt. Ist ein Sauerbier geworden.
+
+  14 °Brix vor und 12,8 °Brix nach High Gravity (1 L).
+
+  Whirlpool 10 min, Hopfenseihen 20 min.
+
+  Offen vergoren, mit Zucker in der Flasche: 16,5 L bei 20 °C, 10,3 g/L = 170 g, ergibt +0,6 Vol.-%.
+
+  Flaschenzahl aus 16,5 L ÷ 330 ml berechnet.

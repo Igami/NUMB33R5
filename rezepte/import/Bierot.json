@@ -1,0 +1,78 @@
+{
+    "Rezeptquelle": "www.maischemalzundmehr.de",
+    "ExportVersion": "2.0",
+    "Name": "B[ie]rot",
+    "Datum": "09.02.2024",
+    "Sorte": "Irish Ale",
+    "Autor": "Stuggbrew",
+    "Ausschlagwuerze": 15,
+    "Sudhausausbeute": 58,
+    "Stammwuerze": 11.9,
+    "Bittere": 20,
+    "Farbe": 29,
+    "Alkohol": 4.8,
+    "Kurzbeschreibung": "Wunderbares Irish Red Ale das im Zuge eines Kreativbierwettbewerbs mit 20% Brot in der Sch\u00fcttung versehen wurde. \r\nSch\u00f6nes Alltagsbier, leichte Noten von Malz und leichte Brot\/R\u00f6staromen gepaart mit EKG als Hopfen.",
+    "Malze": [
+        {
+            "Name": "Altes Brot",
+            "Menge": 1000,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Best Red X",
+            "Menge": 2500,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Cara Red",
+            "Menge": 500,
+            "Einheit": "g"
+        },
+        {
+            "Name": "Pale Ale",
+            "Menge": 500,
+            "Einheit": "g"
+        }
+    ],
+    "Maischform": "infusion",
+    "Hauptguss": 15,
+    "Einmaischtemperatur": 59,
+    "Rasten": [
+        {
+            "Temperatur": 64,
+            "Zeit": 30
+        },
+        {
+            "Temperatur": 69,
+            "Zeit": 15
+        },
+        {
+            "Temperatur": 74,
+            "Zeit": 15
+        }
+    ],
+    "Abmaischtemperatur": 74,
+    "Nachguss": 8,
+    "Kochzeit_Wuerze": 60,
+    "Hopfenkochen": [
+        {
+            "Sorte": "East Kent Golding",
+            "Menge": 15,
+            "Alpha": 6,
+            "Zeit": 60,
+            "Typ": "Vorderwuerze"
+        },
+        {
+            "Sorte": "East Kent",
+            "Menge": 10,
+            "Alpha": 6,
+            "Zeit": 0,
+            "Typ": "Standard"
+        }
+    ],
+    "Hefe": "Wyeast 1084 Irish Ale",
+    "Gaertemperatur": "17",
+    "Endvergaerungsgrad": 75,
+    "Karbonisierung": 5.2,
+    "Anmerkung_Autor": "Maische-pH wurde auf 5,4 eingestellt. Am Ende der Hauptg\u00e4rung habe ich noch 0,3g \/ l Salz dazugegeben. \r\n\r\nG\u00e4rung war nach rund 7 Tagen durch. Abf\u00fcllung in Flaschen und mit Haushaltszucker Karbonisiert. Danach f\u00fcr 3 Wochen Kaltreifung. "
+}

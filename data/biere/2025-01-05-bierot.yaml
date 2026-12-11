@@ -1,0 +1,49 @@
+name: B[ie]rot
+sorte: Irish Ale
+status: vernichtet
+braudatum: '2025-01-05'
+sud: 1
+nummer: 1927
+rezept: rezepte/angepasst/b-ie-rot.yaml
+hefe: Wyeast 1084
+gaertemperatur: '17'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 11.9
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2025-01-06'
+    plato: 11.9
+    notiz: 12,4 °Brix (Refraktometer)
+  - datum: '2025-01-12'
+    plato: 5.3
+    notiz: 9,0 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 5.3
+  abfuelldatum: '2025-03-15'
+  abfuell_l: 19
+  zucker_g: null
+  flaschen: []
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Viel Wildhefe, das Bier wurde vernichtet.
+
+  High Gravity: 3 L Wasser zugegeben.

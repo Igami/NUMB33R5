@@ -1,0 +1,76 @@
+# Von Hand gepflegte Fassung zum Sud vom 09.08.2025 (Sud 06/2025).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Triticum Wormatia
+sorte: Helles Hefeweizen
+autor: Gambrinus zu Borbetomagus
+quelle: www.maischemalzundmehr.de
+datum: 29.11.2012
+beschreibung: Dieses Weizenbier zielt auf Bananenaromen ab. Auch für jeden Anfänger ein schönes Weizen,
+  das mit Sicherheit gelingt.
+anmerkung: Das Maischverfahren wurde einfach gehalten, mit ansteigender Infusion. Die Weizenrast wurde
+  bewußt weg gelassen, um wenig bis keine Nelkenaroman zu produzieren. Alles Banane... Ihr werdet schon
+  in der HG einen starken Bananengeruch bemerken. Wenn ihr dann einmal probiert, bekommt ihr das volle
+  Bananenbrett, fast schon zuviel. Das wird sich aber nach der NG ein wenig legen. Deutliche Bananenester
+  werdet ihr dennoch schmecken können, genau richtig dosiert. Rundum ein süffiges Weizen das jedem schmeckt,
+  auch meine Frau ist begesitert. Mein bisher bestes Weizen.
+ausschlag_l: 20.0
+sha: 54.1
+stammwuerze: 13.0
+ibu: 14.0
+ebc: null
+alkohol: 5.6
+restextrakt: 4.5
+co2: 6.5
+malze:
+- name: Weizenmalz hell
+  kg: 2.5
+- name: Wiener Malz
+  kg: 1.25
+- name: Pilsner Malz
+  kg: 0.69
+- name: Sauermalz
+  kg: 0.56
+maischen:
+  form: infusion
+  hauptguss_l: 20.0
+  einmaisch_c: 57.0
+  rasten:
+  - c: 55.0
+    min: 15.0
+  - c: 62.0
+    min: 50.0
+  - c: 72.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 15.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Mandarina Bavaria
+  g: 11.0
+  alpha: 8.4
+  typ: kochen
+  min: 90.0
+  erntejahr: 2019
+- sorte: Mandarina Bavaria
+  g: 6.0
+  alpha: 8.4
+  typ: kochen
+  min: 15.0
+  erntejahr: 2019
+- sorte: Mandarina Bavaria
+  g: 5.0
+  alpha: 8.4
+  typ: whirlpool
+  min: 0.0
+  erntejahr: 2019
+stopfhopfen: []
+sonstiges: []
+hefe: WLP300
+gaertemperatur: 20-22
+annahmen: []
+import_datei: Triticum_Wormatia.json
+aenderungen:
+- Von 24 L auf 20 L Ausschlagwürze bei 54,1 % Sudhausausbeute umgerechnet; Wasser und Rasten wie umgerechnet.
+- 'Schüttung: Weizen 2,5 kg, Wiener 1,25 kg, Pilsner 0,69 kg, Sauermalz 0,56 kg (ersetzt Pilsner).'
+- 'Hopfen: Mandarina Bavaria 2019 statt Saphir – 90 min 11 g, 15 min 6 g, Whirlpool 5 g.'
+- High Gravity 1 L.

@@ -1,0 +1,57 @@
+name: Heicardo Hell I.
+sorte: Kölsch
+status: abgefuellt
+braudatum: '2025-03-22'
+sud: 2
+nummer: 420
+rezept: rezepte/angepasst/heicardo-hell-i.yaml
+hefe: K-97
+gaertemperatur: '18'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 13.1
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2025-03-22'
+    plato: 13.1
+    notiz: 13,6 °Brix (Refraktometer)
+  - datum: '2025-03-30'
+    plato: 5.2
+    notiz: 9,2 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2025-04-04'
+    plato: 4.0
+    notiz: 7,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2025-04-11'
+    plato: 4.0
+    notiz: 7,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 4.0
+  abfuelldatum: '2025-04-14'
+  abfuell_l: 15.8
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 48
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  Whirlpool 10 min, Hopfenseihen 20 min.
+
+  Abgefüllte Menge aus 48 × 330 ml berechnet.

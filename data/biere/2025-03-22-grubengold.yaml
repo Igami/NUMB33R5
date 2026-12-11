@@ -1,0 +1,59 @@
+name: Grubengold
+sorte: Stout
+status: abgefuellt
+braudatum: '2025-03-22'
+sud: 3
+nummer: 776
+rezept: rezepte/angepasst/grubengold.yaml
+hefe: M42
+gaertemperatur: '18'
+anlass: ''
+messwerte:
+  hauptguss_l: null
+  hauptguss_c: null
+  maische_ph: null
+  rasten: []
+  nachguss_l: null
+  nachguss_c: null
+  vorderwuerze_p: null
+  pfannevoll_l: null
+  pfannevoll_p: null
+  ausschlag_l: null
+  stammwuerze: 14.8
+  anstell_c: null
+  anstellzeit: null
+  hefe_charge: null
+  gaerung:
+  - datum: '2025-03-23'
+    plato: 14.8
+    notiz: 15,4 °Brix (Refraktometer)
+  - datum: '2025-03-30'
+    plato: 5.4
+    notiz: 9,8 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2025-04-04'
+    plato: 5.0
+    notiz: 9,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  - datum: '2025-04-11'
+    plato: 5.0
+    notiz: 9,4 °Brix (Refraktometer), °P alkoholkorrigiert berechnet
+  restextrakt: 5.0
+  abfuelldatum: '2025-04-14'
+  abfuell_l: 15.5
+  zucker_g: null
+  flaschen:
+  - ml: 330
+    anzahl: 47
+banderole:
+  name: null
+  sorte: null
+  zutaten: null
+  inspiriert: null
+  ibu: null
+  alkohol: null
+  stammwuerze: null
+notizen: |
+  High Gravity: 2 L Wasser zugegeben, 17,6 → 15,4 °Brix.
+
+  Whirlpool 10 min, Hopfenseihen 20 min.
+
+  Abgefüllte Menge aus 47 × 330 ml berechnet.

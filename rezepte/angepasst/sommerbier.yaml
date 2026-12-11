@@ -1,0 +1,80 @@
+# Von Hand gepflegte Fassung zum Sud vom 09.08.2025 (Sud 07/2025).
+# Nicht mit "brauen anpassen" neu erzeugen – das überschreibt diese Datei.
+name: Sommerbier
+sorte: Pale Ale
+autor: tauroplu
+quelle: www.maischemalzundmehr.de
+datum: 23.03.2011
+beschreibung: Sonnengelber und erfrischend herber Sommergenuss mit dem unvergleichlich citrischen Cascadearoma
+anmerkung: |-
+  Trotz des herben Cascadearomas ist das Bier süffig und abgerundet.
+  Die IBU Werte wurden mit Earls Hopfenrechner für Profis ermittelt. Ich verwende Pellets. - Nachisomerisierungszeit: 15 Min. -
+ausschlag_l: 20.0
+sha: 68.0
+stammwuerze: 13.0
+ibu: 29.0
+ebc: 13.0
+alkohol: 5.0
+restextrakt: 2.9
+co2: 5.3
+malze:
+- name: Pale Ale Malz
+  kg: 1.29
+- name: Münchner Malz
+  kg: 1.15
+- name: Pilsner Malz
+  kg: 1.15
+- name: Sauermalz
+  kg: 0.25
+maischen:
+  form: infusion
+  hauptguss_l: 15.4
+  einmaisch_c: 60.0
+  rasten:
+  - c: 57.0
+    min: 10.0
+  - c: 63.0
+    min: 35.0
+  - c: 73.0
+    min: 20.0
+  abmaisch_c: 78.0
+  nachguss_l: 10.0
+kochzeit_min: 90.0
+hopfen:
+- sorte: Cascade
+  g: 20.0
+  alpha: 5.1
+  typ: vorderwuerze
+  min: 90.0
+  erntejahr: 2018
+- sorte: Cascade
+  g: 4.0
+  alpha: 6.2
+  typ: vorderwuerze
+  min: 90.0
+  erntejahr: 2019
+- sorte: Magnum
+  g: 5.0
+  alpha: 12.7
+  typ: kochen
+  min: 70.0
+- sorte: Cascade
+  g: 19.0
+  alpha: 6.2
+  typ: kochen
+  min: 10.0
+  erntejahr: 2019
+stopfhopfen: []
+sonstiges: []
+hefe: Danstar Nottingham Ale
+gaertemperatur: '20'
+annahmen: []
+import_datei: Sommerbier.json
+aenderungen:
+- Mit MMuM von 26 L / 68 % auf 20 L Ausschlagwürze bei 68 % Sudhausausbeute umgerechnet; Wasser und Rasten
+  wie umgerechnet.
+- 'Schüttung: Pale Ale 1,29 kg (250 g durch Sauermalz ersetzt), Münchner 1,15 kg, Pilsner 1,15 kg, Sauermalz
+  0,25 kg.'
+- 'Hopfen: Vorderwürze Cascade 2018 20 g + Cascade 2019 4 g, 70 min Magnum 5 g, 10 min Cascade 2019 19
+  g.'
+- High Gravity 1 L.

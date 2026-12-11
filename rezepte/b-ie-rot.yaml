@@ -1,0 +1,60 @@
+# Importiert aus Bierot.json – Originalrezept, nicht von Hand ändern.
+name: B[ie]rot
+sorte: Irish Ale
+autor: Stuggbrew
+quelle: www.maischemalzundmehr.de
+datum: 09.02.2024
+beschreibung: "Wunderbares Irish Red Ale das im Zuge eines Kreativbierwettbewerbs mit 20% Brot in der\
+  \ Schüttung versehen wurde. \r\nSchönes Alltagsbier, leichte Noten von Malz und leichte Brot/Röstaromen\
+  \ gepaart mit EKG als Hopfen."
+anmerkung: "Maische-pH wurde auf 5,4 eingestellt. Am Ende der Hauptgärung habe ich noch 0,3g / l Salz\
+  \ dazugegeben. \n\nGärung war nach rund 7 Tagen durch. Abfüllung in Flaschen und mit Haushaltszucker\
+  \ Karbonisiert. Danach für 3 Wochen Kaltreifung."
+ausschlag_l: 15.0
+sha: 58.0
+stammwuerze: 11.9
+ibu: 20.0
+ebc: 29.0
+alkohol: 4.8
+restextrakt: 3.0
+co2: 5.2
+malze:
+- name: Altes Brot
+  kg: 1.0
+- name: Best Red X
+  kg: 2.5
+- name: Cara Red
+  kg: 0.5
+- name: Pale Ale
+  kg: 0.5
+maischen:
+  form: infusion
+  hauptguss_l: 15.0
+  einmaisch_c: 59.0
+  rasten:
+  - c: 64.0
+    min: 30.0
+  - c: 69.0
+    min: 15.0
+  - c: 74.0
+    min: 15.0
+  abmaisch_c: 74.0
+  nachguss_l: 8.0
+kochzeit_min: 60.0
+hopfen:
+- sorte: East Kent Golding
+  g: 15.0
+  alpha: 6.0
+  typ: vorderwuerze
+  min: 60.0
+- sorte: East Kent
+  g: 10.0
+  alpha: 6.0
+  typ: kochen
+  min: 0.0
+stopfhopfen: []
+sonstiges: []
+hefe: Wyeast 1084 Irish Ale
+gaertemperatur: '17'
+annahmen: []
+import_datei: Bierot.json
